@@ -13,7 +13,7 @@ Interested in developing a plug-in for JCrypTool and in becoming a part of the g
 See the [[ReleasePlan|Release Plan]] for an overview and the [[ReleaseInformation|Release Information]] for details about each of our releases.
 
 ## New Developers
-New JCrypTool developers must pay attention to the following pages (in addition to the pages listed at '''Experienced Developers''' below):
+New JCrypTool developers must pay attention to the following pages (in addition to the pages listed at **Experienced Developers** below):
 * [[gettingStartedDeveloper|Getting started as a JCrypTool Developer]]
 
 ## Experienced Developers
