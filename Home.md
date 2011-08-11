@@ -7,10 +7,10 @@ Have a look at our presentation [Getting started with JCrypTool](http://jcryptoo
 **Need help?** Visit us in our IRC channel **#jcryptool** on [freenode](http://freenode.net). We will be happy to assist you with any problem or question you might have!
 
 ## Project Ideas
-Interested in developing a plug-in for JCrypTool and in becoming a part of the growing JCrypTool community? Have a look at our [[CurrentDevelopment|Project Ideas]] page to see what's already going and where we are looking for help.
+Interested in developing a plug-in for JCrypTool and in becoming a part of the growing JCrypTool community? Have a look at our [[Project Ideas|ProjectIdeas]] page to see what's already going and where we are looking for help.
 
 ## Release Overview
-See the [[ReleasePlan|Release Plan]] for an overview and the [[ReleaseInformation|Release Information]] for details about each of our releases.
+See the [[Release Plan|ReleasePlan]] for an overview and the [[Release Information|ReleaseInformation]] for details about each of our releases.
 
 ## New Developers
 New JCrypTool developers must pay attention to the following pages (in addition to the pages listed at **Experienced Developers** below):
@@ -19,12 +19,12 @@ New JCrypTool developers must pay attention to the following pages (in addition 
 
 ## Experienced Developers
 Experienced JCrypTool developers must pay attention to the following pages (among the other available [[Documentation|Documentation]]):
-* [[StyleGuide|Style Guide]]
-* [[Subversion]]
-* [[TargetPlatform|Target Platform]]
-* [[UsedTools|Used Tools]]
+* [[Style Guide|StyleGuide]]
+* [[Git]]
+* [[Target Platform|TargetPlatform]]
+* [[Plug-ins|PlugIns]]
 
 ## Weekly Builds
-Interested in the latest JCrypTool version including the latest crypto plug-ins? JCrypTool weekly builds are available at http://www.cryptool.org/jcryptool/download. Please keep in mind that these builds are not really tested and often contain incomplete or brand new features that do not reach the quality of an official release yet. Of course your feedback (feature ideas, bug reports) is very welcome and appreciated!
+Interested in the latest JCrypTool version including the latest crypto plug-ins? JCrypTool weekly builds are available at [http://www.cryptool.org/jcryptool/download](http://www.cryptool.org/jcryptool/download). Please keep in mind that these builds are not really tested and often contain incomplete or brand new features that do not reach the quality of an official release yet. Of course your feedback (feature ideas, bug reports) is very welcome and appreciated!
 
 Weekly builds are normally updated on Saturday or Sunday without any other announcement. They are only available as direct download, not via our update site.
