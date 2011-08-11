@@ -19,6 +19,7 @@ New JCrypTool developers must pay attention to the following pages (in addition 
 
 ## Experienced Developers
 Experienced JCrypTool developers must pay attention to the following pages (among the other available [[Documentation|Documentation]]):
+
 * [[Style Guide|StyleGuide]]
 * [[Git]]
 * [[Target Platform|TargetPlatform]]
