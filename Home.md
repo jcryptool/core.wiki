@@ -15,7 +15,7 @@ See the [[ReleasePlan|Release Plan]] for an overview and the [[ReleaseInformatio
 ## New Developers
 New JCrypTool developers must pay attention to the following pages (in addition to the pages listed at **Experienced Developers** below):
 
-* [[GettingStarted|Getting started as a JCrypTool Developer]]
+* [[Getting started as a JCrypTool Developer|GettingStarted]]
 
 ## Experienced Developers
 Experienced JCrypTool developers must pay attention to the following pages (among the other available [[Documentation|Documentation]]):
