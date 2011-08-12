@@ -93,3 +93,31 @@ Open the file **jcryptool.product** file located in the **org.jcryptool.core** p
 JCrypTool will be launched in the language defined in your operating systems regional settings. Follow the instructions provided [[here|doc-Internationalization]] to switch the active language.
 
 **Important:** From time to time, new plug-ins or features will be added to the default JCrypTool configuration. After checking out those projects and/ or updating the corresponding features, you must use the **Launch an Eclipse application** link again to update your run entry configuration (otherwise the projects will be available in your workspace but won't be available during JCrypTool runtime). Remember to click the **Add required plug-ins** button after that.
+##Resources
+JCrypTool development requires Java, Eclipse and Git knowledge.
+###Eclipse
+
+* [Eclipse](http://www.eclipse.org)
+* [Eclipse Community Forums](http://www.eclipse.org/forums)
+* [Eclipse Live](http://live.eclipse.org/)
+* [Eclipse Resources](http://www.eclipse.org/resources/)
+* [Eclipse Wiki](http://wiki.eclipse.org/index.php/Main_Page)
+* [Eclipse Zone](http://eclipse.dzone.com/)
+
+###Git
+
+* [EGit](http://www.eclipse.org/egit)
+* [EGit User Guide](http://wiki.eclipse.org/EGit/User_Guide)
+* [Git](http://git-scm.com/)
+* [GitHub](https://github.com/)
+* [Git Community Book](http://book.git-scm.com/)
+* [Pro Git](http://progit.org/book/)
+
+###Java
+
+* [Java Technology](http://www.oracle.com/technetwork/java/index.html)
+
+###Conventions
+
+* [Eclipse Development Conventions and Guidelines](http://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines)
+* [Code Conventions for Java](http://www.oracle.com/technetwork/java/codeconv-138413.html)
