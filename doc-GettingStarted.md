@@ -12,4 +12,4 @@ In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 No other plug-ins are required, but there are a couple of other useful plug-ins which we do recommend.
 
 **Important:** You can use a newer Java version as 1.6, but all JCrypTool Core plug-ins have to be Java 1.6 compatible (set JavaSE-1.6 as Execution-Environment in the plug-in manifest as shown below). Plug-ins that require Java 1.7 or higher will not be shipped with the core release but will be available through our update site. So we recommend using Java 1.6 and to set Java 1.6 as minimum execution environment for your plug-in as shown below.
-![Execution Environment](../images/manifest_execution_environment.png)
+![Execution Environment](images/manifest_execution_environment.png)
