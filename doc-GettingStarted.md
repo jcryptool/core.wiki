@@ -94,7 +94,8 @@ JCrypTool will be launched in the language defined in your operating systems reg
 
 **Important:** From time to time, new plug-ins or features will be added to the default JCrypTool configuration. After checking out those projects and/ or updating the corresponding features, you must use the **Launch an Eclipse application** link again to update your run entry configuration (otherwise the projects will be available in your workspace but won't be available during JCrypTool runtime). Remember to click the **Add required plug-ins** button after that.
 ##Resources
-JCrypTool development requires Java, Eclipse and Git knowledge.
+JCrypTool development requires Java, Eclipse and Git knowledge. Use the following pages which provide additional information which we do not cover in the JCrypTool developers documentation.
+
 ###Eclipse
 
 * [Eclipse](http://www.eclipse.org)
