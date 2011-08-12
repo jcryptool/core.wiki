@@ -86,7 +86,7 @@ JCrypTool is developed on different platforms. It is important that all platform
 ##Starting JCrypTool in your Eclipse environment (IDE)
 Open the file **jcryptool.product** file located in the **org.jcryptool.core** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
 
-![Setting up the product configuration](images/setup_product_configuration.pngg)
+![Setting up the product configuration](images/setup_product_configuration.png)
 
 **This first run might stop with an error message.** To fix this, open the run menu and select the created run menu entry (normally named **jcryptool.product**). Switch to the **Plug-ins**  tab and click the **Add required plug-ins** button. This will add the platform dependent plug-ins to your configuration. This step is only required the first time.
 
