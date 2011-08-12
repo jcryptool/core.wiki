@@ -8,9 +8,9 @@ In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
 * A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 1.6 or newer.
 * [Eclipse Indigo](http://www.eclipse.org) - download the **Eclipse Classic** or **Eclipse for RCP and RAP Developers** package (other packages are not suitable for plug-in development without downloading additional plug-ins) in version 3.7.x.
-* Use the Eclipse update manager to install EGit/JGit via the Indigo update site as Git plug-in. 
+* Use the Eclipse update manager to install **EGit/JGit** via the Indigo update site as Git plug-in. 
 
-No other plug-ins are required, but there are a couple of other useful [[plug-ins|doc-PlugIns]] which we do recommend
+Install the Java Runtime, Eclipse and the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|doc-PlugIns]] which we do recommend.
 
 **Important:** You can use a newer Java version as 1.6, but all JCrypTool Core plug-ins have to be Java 1.6 compatible (set JavaSE-1.6 as Execution-Environment in the plug-in manifest as shown below). Plug-ins that require Java 1.7 or higher will not be shipped with the core release but will be available through our update site. So we recommend using Java 1.6 and to set Java 1.6 as minimum execution environment for your plug-in as shown below.
 
@@ -20,9 +20,9 @@ As JCrypTool actually consists of two projects, we do have two different reposit
 
 In case of any GitHub trouble have a look at the [GitHub help pages](http://help.github.com/).
 ###Creating a GitHub user
-In case you want to use a named user with or without write access you need to create one on [GitHub](https://github.com). And you need to provide a public key for this user.
+In case you want to use a named user with or without write access you need to create an account on [GitHub](https://github.com). And you need to provide a public key for this user.
 
-To create one, open the Eclipse preferences and switch to the **General - Network Connections - SSH2** page. Click the **Generate RSA Key...** button on the second tab. Feel free to enter any optional comment, but you must provide a passphrase! Do not use blanks in your passphrase. After that click on **Save Private Key...** and store the keys in the given directory. Copy the public key from the large text box and add it to your user on your [GitHub account page](http://help.github.com/mac-set-up-git/).
+To create a new public key, open the Eclipse preferences and switch to the **General - Network Connections - SSH2** page. Click the **Generate RSA Key...** button on the second tab. Feel free to enter any optional comment, but you must provide a passphrase! Do not use blanks in your passphrase. After that click on **Save Private Key...** and store the keys in the given directory. Copy the public key from the large text box and add it to your user on your [GitHub account page](http://help.github.com/mac-set-up-git/).
 
 ![Creating a SSH2 key](images/git_create_key.png)
 ###Preparing your Git environment
