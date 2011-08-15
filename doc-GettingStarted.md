@@ -15,6 +15,10 @@ Install the Java Runtime, Eclipse and the EGit plug-in. No other plug-ins are re
 **Important:** You can use a newer Java version as 1.6, but all JCrypTool Core plug-ins have to be Java 1.6 compatible (set JavaSE-1.6 as Execution-Environment in the plug-in manifest as shown below). Plug-ins that require Java 1.7 or higher will not be shipped with the core release but will be available through our update site. So we recommend using Java 1.6 and to set Java 1.6 as minimum execution environment for your plug-in as shown below.
 
 ![Execution Environment](images/manifest_execution_environment.png)
+##Setting up your workspace
+JCrypTool is developed on different platforms. It is important that all platforms use a common workspace encoding: which is **UTF-8**. Since this is not the Eclipse default you need to change this right away once for your workspace. Open the Eclipse **Preferences** and look for the **Workspace** page in the **General** section. Locate the **Text file encoding** group, select **Other** and choose **UTF-8** in the drop down box. Leave the preferences (click on **OK**).
+
+![Setting up the workspace encoding](images/setup_workspace_encoding.png)
 ##Obtaining the JCrypTool sources
 As JCrypTool actually consists of two projects, we do have two different repositories as well: JCrypTool Core and JCrypTool Crypto. Both offer anonymous read access. When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace.
 
@@ -79,10 +83,6 @@ In case you do not want to setup a target platform you might continue with the n
 ![Setting up the target platform](images/setup_target_platform.png)
 
 At this point, no build errors should be left. The two features **org.jcryptool.core.dependencies.feature** and **org.jcryptool.core.dependencies.nl_de.feature** should be clear, no warnings left. Otherwise redo the first two steps from the list above.
-##Setting up your workspace
-JCrypTool is developed on different platforms. It is important that all platforms use a common workspace encoding: which is **UTF-8**. Since this is not the Eclipse default you need to change this right away once for your workspace. Open the Eclipse **Preferences** and look for the **Workspace** page in the **General** section. Locate the **Text file encoding** group, select **Other** and choose **UTF-8** in the drop down box. Leave the preferences (click on **OK**).
-
-![Setting up the workspace encoding](images/setup_workspace_encoding.png)
 ##Starting JCrypTool in your Eclipse environment (IDE)
 Open the file **core.product** file located in the **org.jcryptool.core** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
 
