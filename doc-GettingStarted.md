@@ -118,6 +118,8 @@ JCrypTool development requires Java, Eclipse and Git knowledge. Use the followin
 * [EGit](http://www.eclipse.org/egit)
 * [EGit User Guide](http://wiki.eclipse.org/EGit/User_Guide)
 * [Git](http://git-scm.com/)
+* [Git Tutorial](http://www.vogella.de/articles/Git/article.html)
+* [Git with Eclipse (EGit) Tutorial](http://www.vogella.de/articles/EGit/article.html)
 * [GitHub](https://github.com/)
 * [Git Community Book](http://book.git-scm.com/)
 * [Pro Git](http://progit.org/book/)
