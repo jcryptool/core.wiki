@@ -7,7 +7,7 @@ Have a look at our presentation [Getting started with JCrypTool](http://jcryptoo
 **Need more help?** Visit us in our IRC channel **#jcryptool** on [freenode](http://freenode.net). Or join the [JCrypTool Users Group](http://groups.google.com/group/jcryptool-users) or [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers). We will be happy to assist you with any problem or question you might have!
 
 ## Project Ideas
-Interested in developing a plug-in for JCrypTool and in becoming a part of the growing JCrypTool community? Have a look at our [[Project Ideas|projects-ProjectIdeas]] page to see what's already going and where we are looking for help.
+Interested in developing a plug-in for JCrypTool and in becoming a part of the growing JCrypTool community? Have a look at our [[Project Ideas|project-Ideas]] page to see what's already going and where we are looking for help.
 
 ## Release Overview
 See the [[Release Plan|releases-ReleasePlan]] for an overview and the [[Release Information|releases-ReleaseInformation]] for details about each of our releases.
