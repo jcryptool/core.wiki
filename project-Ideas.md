@@ -1,6 +1,6 @@
 #Project Ideas
 
-The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related tasks, the second non-crypto related tasks. No matter which table you look at, a task is either **finished**, currently **active** or a suggested **idea**. More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Users Group](http://groups.google.com/group/jcryptool-users) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
+The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related tasks, the second non-crypto related tasks. No matter which table you look at, a task is either **finished**, currently **active** or a suggested **idea**. More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
 In case you are interested in implementing an active task, do not hesitate to contact us anyway; it might be possible to implement this task together with another team member. Tasks with status **idea** are waiting for an interested developer. Please contact us right away!
 
@@ -9,7 +9,7 @@ Nothing of interest available for you but you do like the JCrypTool project and 
 If you have questions or need more information about a possible development task, don't hesitate to ask any of the JCrypTool project members.
 
 ##Contact Options
-Please use our [http://lists.sourceforge.net/lists/listinfo/jcryptool-developers developers mailing list], our [http://sourceforge.net/apps/phpbb/jcryptool/ forum], or visit us in our IRC channel '''#jcryptool''' on [http://freenode.net freenode].
+Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or visit us in our IRC channel '''#jcryptool''' on [http://freenode.net freenode].
 
 ##Crypto related ideas
 
