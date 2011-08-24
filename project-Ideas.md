@@ -9,7 +9,7 @@ Nothing of interest available for you but you do like the JCrypTool project and 
 If you have questions or need more information about a possible development task, don't hesitate to ask any of the JCrypTool project members.
 
 ##Contact Options
-Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or visit us in our IRC channel '''#jcryptool''' on [http://freenode.net freenode].
+Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or visit us in our IRC channel **#jcryptool** [freenode](http://freenode.net).
 
 ##Crypto related ideas
 
