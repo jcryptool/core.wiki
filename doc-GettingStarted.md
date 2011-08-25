@@ -92,11 +92,11 @@ In case you do not want to setup a target platform you might continue with the n
 
 At this point, no build errors should be left. The two features **org.jcryptool.core.dependencies.feature** and **org.jcryptool.core.dependencies.nl_de.feature** should be clear, no warnings left. Otherwise redo the first two steps from the list above.
 ##Starting JCrypTool in your Eclipse environment (IDE)
-Open the file **core.product** file located in the **org.jcryptool.core** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
+Open the file **jcryptool.product** file located in the **org.jcryptool.repository** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
 
 ![Setting up the product configuration](images/setup_product_configuration.png)
 
-**This first run might stop with an error message.** To fix this, open the run menu and select the created run menu entry (normally named **core.product**). Switch to the **Plug-ins**  tab and click the **Add required plug-ins** button. This will add the platform dependent plug-ins to your configuration. This step is only required the first time.
+**This first run might stop with an error message.** To fix this, open the run menu and select the created run menu entry (normally named **jcryptool.product**). Switch to the **Plug-ins**  tab and click the **Add required plug-ins** button. This will add the platform dependent plug-ins to your configuration. This step is only required the first time.
 
 JCrypTool will be launched in the language defined in your operating systems regional settings. Follow the instructions provided [[here|doc-Internationalization]] to switch the active language.
 
