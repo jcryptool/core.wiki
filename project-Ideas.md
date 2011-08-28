@@ -13,6 +13,36 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 
 ##Crypto related ideas
 
+<table>
+  <tr>
+    <th>#</th>
+    <th>Title</th>
+    <th>Description</th>
+    <th>Developer</th>
+    <th>Start</th>
+    <th>End</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td>001</td>
+    <td>XML Security</td>
+    <td>Integration of the Eclipse XML Security Tools plug-in into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool.<br><strong>Required knowledge:</strong> basic cryptographic knowledge, good Java and Eclipse (plug-in, RCP) developer skills, English (German optional for translation)</td>
+    <td>Dominik Schadow</td>
+    <td>05/2011</td>
+    <td>on-going</td>
+    <td>active</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 {| border="1" cellpadding="2" cellspacing="0"
 |-
 !style="border-style: solid; border-width: 1px"| '''#'''
@@ -22,8 +52,6 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 !style="border-style: solid; border-width: 1px"| '''Start'''
 !style="border-style: solid; border-width: 1px"| '''End'''
 !style="border-style: solid; border-width: 1px"| '''Status'''
-|-
-| 001 || [[XMLSecurity|XML security]] || Integration of the Eclipse XML Security Tools plug-in into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool.<br>'''Required knowledge:''' basic cryptographic knowledge, good Java and Eclipse (plug-in, RCP) developer skills, English (German optional for translation) || Dominik Schadow || May 2011 || on-going || work in progress
 |-
 | 002 || [[CommandLine|Console View]] || Command line interface for crypto functionality || Dominik Schadow || May 2009 || January 2010 || finished
 |-
