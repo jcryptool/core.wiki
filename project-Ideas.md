@@ -87,7 +87,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>planned, pre-work exists</td>
+		<td>idea, pre-work exists</td>
 	</tr>
 	<tr>
 		<td>007</td>
@@ -99,7 +99,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>planned, pre-work exists</td>
+		<td>idea, pre-work exists</td>
 	</tr>
 	<tr>
 		<td>008</td>
@@ -152,7 +152,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>planned, pre-work exists</td>
+		<td>idea, pre-work exists</td>
 	</tr>
 	<tr>
 		<td>013</td>
@@ -224,7 +224,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>planned, pre-work exists</td>
+		<td>idea, pre-work exists</td>
 	</tr>
 	<tr>
 		<td>020</td>
@@ -309,7 +309,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>idea</td>, pre-work exists
+		<td>idea, pre-work exists
 	</tr>
 	<tr>
 		<td>027</td>
