@@ -40,11 +40,11 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 
 	<tr>
 		<td>002</td>
-		<td>[[CommandLine|Console View]]</td>
+		<td>Console View</td>
 		<td>Command line interface for crypto functionality</td>
 		<td>Dominik Schadow</td>
-		<td>May 2009</td>
-		<td>January 2010</td>
+		<td>05/2009</td>
+		<td>01/2010</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -53,8 +53,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Action history view with replay functionality (like a macro
 			recorder) for all algorithm operations (classic and modern)</td>
 		<td>Dominik Schadow</td>
-		<td>April 2009</td>
-		<td>January 2010</td>
+		<td>04/2009</td>
+		<td>01/2010</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -63,8 +63,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>An implementation of pairing based multi-partite key exchange
 			protocols</td>
 		<td>Cristina Onete, TU Eindhoven</td>
-		<td>Sep. 2008</td>
-		<td>Mar. 2009</td>
+		<td>09/2008</td>
+		<td>03/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -72,13 +72,13 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Visualization</td>
 		<td>Visualization of classic algorithms and its analysis</td>
 		<td>Simon Leischnig</td>
-		<td>Sep. 2008</td>
-		<td>End '09</td>
+		<td>09/2008</td>
+		<td>12/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
 		<td>006</td>
-		<td>[[SMIMEPGP|S/MIME & PGP]]</td>
+		<td>MIME & PGP</td>
 		<td>A demonstration of the interchangeability of PGP and S/MIME
 			formats.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -91,7 +91,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>007</td>
-		<td>[[SMIME|S/MIME]]</td>
+		<td>S/MIME</td>
 		<td>A demonstration of the S/MIME standard for secure e-mail.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -106,7 +106,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>NumberShark</td>
 		<td>Educational game for pupils</td>
 		<td></td>
-		<td>Aug. 2008</td>
+		<td>08/2008</td>
 		<td>on-going</td>
 		<td>work in progress
 	</tr>
@@ -115,8 +115,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Zero-Knowledge</td>
 		<td>A visualization of zero-knowledge proofs</td>
 		<td>David Hetzl</td>
-		<td>April 2008</td>
-		<td>May 2008</td>
+		<td>04/2008</td>
+		<td>05/2008</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -159,8 +159,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Dragon cipher</td>
 		<td>Implementation for this modern symmetric cipher</td>
 		<td>QUT, Brisbane</td>
-		<td>Sep. 2008</td>
-		<td>Feb. 2009</td>
+		<td>09/2008</td>
+		<td>02/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -168,8 +168,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>LFSR Cipher</td>
 		<td>Implementation for this modern symmetric cipher</td>
 		<td>QUT, Brisbane</td>
-		<td>Sep. 2008</td>
-		<td>Feb. 2009</td>
+		<td>09/2008</td>
+		<td>02/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -177,13 +177,13 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Stream cipher visual</td>
 		<td>Concept/Design study: Stream cipher for education</td>
 		<td>Christian Wagner, Uni MA</td>
-		<td>Nov. 2008</td>
-		<td>Mar. 2009</td>
+		<td>11/2008</td>
+		<td>03/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
 		<td>016</td>
-		<td>[[StreamCipher|Stream cipher]]</td>
+		<td>Stream cipher</td>
 		<td>Stream cipher visualization for education.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -195,7 +195,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>017</td>
-		<td>[[SideChannelAttacks|Side-channel attacks]]</td>
+		<td>Side-channel attacks</td>
 		<td>Design and prevention of SCA.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -210,8 +210,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>SHA3</td>
 		<td>Implement three of the SHA-3 proposals: ECHO, JH and Skein</td>
 		<td>FH Hagenberg</td>
-		<td>Oct. 2009</td>
-		<td>Mar. 2010</td>
+		<td>10/2009</td>
+		<td>03/2010</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -228,9 +228,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>020</td>
-		<td>[[Steganography|Steganography]]</td>
-		<td>Visualization of different methods of
-			[http://en.wikipedia.org/wiki/Steganography steganography].<br>
+		<td>Steganography</td>
+		<td>Visualization of different methods of steganography.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
@@ -241,7 +240,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>021</td>
-		<td>[[FPAdminTool|FlexiProvider Admin Tool]]</td>
+		<td>FlexiProvider Admin Tool</td>
 		<td>Admin tool (plug-in) to extract the meta data of the crypto
 			library FlexiProvider and to update the JCrypTool integration, so
 			that JCT adapts its menus and the dynamic wizards to match the new
@@ -256,7 +255,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>022</td>
-		<td>[[KeyStorage|Key storage]]</td>
+		<td>Key storage</td>
 		<td>Alternate password storage for non-FlexiProvider algorithms.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English
@@ -268,7 +267,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>023</td>
-		<td>[[Cryptanalysis|Cryptanalysis]]</td>
+		<td>Cryptanalysis</td>
 		<td>Various tools for analysis of already implemented
 			ciphers/protocols/formats.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -284,13 +283,13 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Grille cipher</td>
 		<td>Visualization of the grille cipher (Fleissner Schablone)</td>
 		<td>Patricia Quellmalz</td>
-		<td>Mar. 2009</td>
+		<td>03/2009</td>
 		<td></td>
 		<td>finished</td>
 	</tr>
 	<tr>
 		<td>025</td>
-		<td>[[HashesVisualization|Hashes visualization]]</td>
+		<td>Hashes visualization</td>
 		<td>Visualize hash sensitivity (analogue to CrypTool 1).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -302,7 +301,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>026</td>
-		<td>[[CertificateValidity|Certificate validity]]</td>
+		<td>Certificate validity</td>
 		<td>Visualize the certificate validity models (shell and chain).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -314,7 +313,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>027</td>
-		<td>[[KnapsackCipher|Knapsack cipher]]</td>
+		<td>Knapsack cipher</td>
 		<td>Implement and visualize the knapsack problem (Merkle-Hellman
 			knapsack cipher and the according attacks).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -327,7 +326,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>028</td>
-		<td>[[RabinCipher|Rabin cipher]]</td>
+		<td>Rabin cipher</td>
 		<td>Implement and visualize the Rabin public key cipher (1979).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -343,8 +342,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Implement a general dialog to filter and transform a text
 			document (e.g. before encrypting it)</td>
 		<td>Simon Leischnig</td>
-		<td>Mar. 2009</td>
-		<td></td>
+		<td>03/2009</td>
+		<td>12/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
@@ -353,13 +352,13 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Improving the classic algorithms, e. g. by implementing the
 			transformation page as a core part of the wizards</td>
 		<td>Simon Leischnig</td>
-		<td>Sept. 2009</td>
-		<td>Nov./Dec. '09</td>
+		<td>09/2009</td>
+		<td>12/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
 		<td>031</td>
-		<td>[[ScreencastCryptoEnglish|Screencast/ Video]]</td>
+		<td>Screencast/ Video</td>
 		<td>Create English screencasts or videos for certain
 			cryptographic operations (should be identical with #032). Select one
 			plug-in in each crypto category (algorithms, analysis, games,
@@ -373,7 +372,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>032</td>
-		<td>[[ScreencastCryptoGerman|Screencast/ Video]]</td>
+		<td>Screencast/ Video</td>
 		<td>Create German screencasts or videos for certain cryptographic
 			operations (should be identical with #031). Select one plug-in in
 			each crypto category (algorithms, analysis, games, visuals) and show
@@ -386,7 +385,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>033</td>
-		<td>[[CheatSheetsEnglish|Cheat Sheets]]</td>
+		<td>Cheat Sheets</td>
 		<td>Develop English cheat sheets for certain cryptographic
 			operations (must be identical with #034). Create interactive cheat
 			sheets for some crypto algorithm plug-ins and describe the usage of
@@ -400,7 +399,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>034</td>
-		<td>[[CheatSheetsGerman|Cheat Sheets]]</td>
+		<td>Cheat Sheets</td>
 		<td>Develop German cheat sheets for certain cryptographic
 			operations (must be identical with #033). Create interactive cheat
 			sheets for some crypto algorithm plug-ins and describe the usage of
@@ -414,8 +413,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>035</td>
-		<td>[[DigitalSignatureVisualization|Digital signature
-			visualization]]</td>
+		<td>Digital signature visualization</td>
 		<td>Develop a digital signature visualization plug-in to fully
 			visualize the generation process of a digital signature.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -434,13 +432,13 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td>FH Hagenberg</td>
-		<td>Oct. 2010</td>
-		<td>on-going</td>
-		<td>work in progress
+		<td>10/2010</td>
+		<td>05/2011</td>
+		<td>finished</td>
 	</tr>
 	<tr>
 		<td>037</td>
-		<td>[[SHA3Candidates|SHA3 candidates]]</td>
+		<td>SHA3 candidates</td>
 		<td>Implement and visualize all SHA3 candidates.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English
@@ -452,7 +450,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>038</td>
-		<td>[[Steganalysis|Steganalysis]]</td>
+		<td>Steganalysis</td>
 		<td>Implement and visualize classic and modern methods of
 			steganalysis.<br>
 		<strong>Required knowledge:</strong> very good
@@ -465,8 +463,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>039</td>
-		<td>[[HomomorphicSignaturesForDigitalPhotographs|Homomorphic
-			signatures for digital photographs]]</td>
+		<td>Homomorphic signatures for digital photographs</td>
 		<td>Homomorphic signatures for digital photographs.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English
@@ -478,7 +475,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>040</td>
-		<td>[[ComprehensiveLFSRBuilder|Comprehensive LFSR builder]]</td>
+		<td>Comprehensive LFSR builder</td>
 		<td>Implement and visualize the analysis of LFSR algorithms.<br>
 		<strong>Required knowledge:</strong> very good knowledge in modern
 			symmetric cryptography, good Java and Eclipse (plug-in, RCP)
@@ -490,7 +487,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>041</td>
-		<td>[[UserHelpEnglish|English user help]]</td>
+		<td>English user help</td>
 		<td>Build English online help in a consistent manner for all
 			build-in functionality. Always describe the theory behind, and the
 			way, the user can use the dialogs and its options. Must be identical
@@ -504,7 +501,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>042</td>
-		<td>[[UserHelpGerman|German user help]]</td>
+		<td>German user help</td>
 		<td>Build German online help in a consistent manner for all
 			build-in functionality. Always describe the theory behind, and the
 			way, the user skills use the dialogs and its options. Must be
@@ -535,13 +532,13 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Changing of the national language within JCrypTool (with
 			automatic restart)</td>
 		<td>Thomas Wiese</td>
-		<td>Aug. 2009</td>
-		<td>Aug. 2009</td>
+		<td>08/2009</td>
+		<td>08/2009</td>
 		<td>finished</td>
 	</tr>
 	<tr>
 		<td>002</td>
-		<td>[[ScreencastGeneralEnglish|Screencast/ Video]]</td>
+		<td>Screencast/ Video</td>
 		<td>Create an English screencast or video demonstrating the
 			general functionality/ usage of JCrypTool (should be identical with
 			#003).<br>
@@ -553,7 +550,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>003</td>
-		<td>[[ScreencastGeneralGerman|Screencast/ Video]]</td>
+		<td>Screencast/ Video</td>
 		<td>Create a German screencast or video demonstrating the general
 			functionality/ usage of JCrypTool (should be identical with #002).<br>
 		<strong>Required knowledge:</strong> Basic Eclipse knowledge, German</td>
@@ -564,7 +561,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>004</td>
-		<td>[[HexEditor|Hex Editor]]</td>
+		<td>Hex Editor</td>
 		<td>Develop a fully working Hex editor as an Eclipse plug-in
 			working in a RCP.<br>
 		<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
@@ -576,7 +573,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>005</td>
-		<td>[[XMLEditor|XML Editor]]</td>
+		<td>XML Editor</td>
 		<td>Develop a fully working XML editor as Eclipse plug-in working
 			in a RCP.<br>
 		<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
@@ -588,7 +585,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 	</tr>
 	<tr>
 		<td>006</td>
-		<td>[[UserFeedback|User feedback]]</td>
+		<td>User feedback</td>
 		<td>Develop a plug-in which enables users to send feedback for
 			JCrypTool inside the platform. Users should enter a comment and can
 			select a mark for JCrypTool. Besides that it should be possible to
