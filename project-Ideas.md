@@ -1,6 +1,6 @@
 #Project Ideas
 
-The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related tasks, the second non-crypto related tasks. No matter which table you look at, a task is either **finished</td>**, currently **active** or a suggested **idea** (some with existing pre-work available). Even a finished task  can be extended or improved.
+The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related ideas, the second non-crypto related ideas. No matter which table you look at, a task is either **finished</td>**, currently **active** or a suggested **idea** (some with existing pre-work available). Even a finished task  can be extended or improved.
 
 In case you are interested in implementing an active task, do not hesitate to contact us anyway; it might be possible to implement this task together with another team member. Tasks with status **idea** are waiting for an interested developer or developers. Please contact us right away!
 
@@ -515,7 +515,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>idea</td>
 </table>
 
-##Non Crypto related ideas
+##Non-crypto related ideas
 
 <table>
 	<tr>
