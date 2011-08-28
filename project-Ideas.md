@@ -34,7 +34,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 			(German optional for translation)</td>
 		<td>Dominik Schadow</td>
 		<td>05/2011</td>
-		<td>on-going</td>
+		<td></td>
 		<td>active</td>
 	</tr>
 
@@ -107,8 +107,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>Educational game for pupils</td>
 		<td></td>
 		<td>08/2008</td>
-		<td>on-going</td>
-		<td>work in progress
+		<td></td>
+		<td>active</td>
 	</tr>
 	<tr>
 		<td>009</td>
@@ -378,7 +378,8 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 			each crypto category (algorithms, analysis, games, visuals) and show
 			its possibilities in a screencast or a short video.<br>
 		<strong>Required knowledge:</strong> Basic cryptographic knowledge,
-			German||</td>
+			German</td>
+		<td></td>
 		<td></td>
 		<td></td>
 		<td>idea</td>
