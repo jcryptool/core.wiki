@@ -1,15 +1,15 @@
 #Project Ideas
 
-The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related tasks, the second non-crypto related tasks. No matter which table you look at, a task is either **finished</td>**, currently **active** or a suggested **idea**. More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
+The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related tasks, the second non-crypto related tasks. No matter which table you look at, a task is either **finished</td>**, currently **active** or a suggested **idea** (some with existing pre-work available). Even a finished task  can be extended or improved.
 
-In case you are interested in implementing an active task, do not hesitate to contact us anyway; it might be possible to implement this task together with another team member. Tasks with status **idea** are waiting for an interested developer. Please contact us right away!
+In case you are interested in implementing an active task, do not hesitate to contact us anyway; it might be possible to implement this task together with another team member. Tasks with status **idea** are waiting for an interested developer or developers. Please contact us right away!
 
 Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to contact us: We might have some more ideas at an early stage that are not quite ready for our wish list here, and of course we are open to any further idea you might have!
 
 If you have questions or need more information about a possible development task, don't hesitate to ask any of the JCrypTool project members.
 
 ##Contact Options
-Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or visit us in our IRC channel **#jcryptool** [freenode](http://freenode.net).
+More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
 ##Crypto related ideas
 
@@ -142,7 +142,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>planned</td>
+		<td>idea</td>
 	</tr>
 	<tr>
 		<td>012</td>
@@ -251,7 +251,7 @@ Please use our [JCrypTool Developers Group](http://groups.google.com/group/jcryp
 		<td>TU Darmstadt</td>
 		<td></td>
 		<td></td>
-		<td>planned</td>
+		<td>idea</td>
 	</tr>
 	<tr>
 		<td>022</td>
