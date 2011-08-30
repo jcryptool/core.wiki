@@ -83,12 +83,12 @@ Repeat these steps exactly for one of the **crypto** repository projects (like *
 ![Configuring push to upstream](images/configure_push_to_upstream.png)
 ##Setting up a target platform
 At this point, JCrypTool might already work/run in your environment. However, we strongly recommend setting up a [[Target Platform|doc-TargetPlatform]]. This optional process requires only some manual steps.
-In case you do not want to setup a target platform you might continue with the next step **Setting up your workspace**. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Indigo Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
+In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Indigo Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
 
 1. Open the **jcryptool.target** file in the **org.jcryptool.releng** project. This will take some time since all our target plug-ins must be resolved first.
 2. After all plug-ins are resolved (see the progress indicator in the lower right), simply click the **Set as Target Platform** link in the upper right. This again will take some time.
 
-![Setting up the target platform](images/setup_target_platform.png)
+![Starting JCrypTool in your Eclipse environment (IDE)](images/setup_target_platform.png)
 
 At this point, no build errors should be left. The two features **org.jcryptool.core.dependencies.feature** and **org.jcryptool.core.dependencies.nl_de.feature** should be clear, no warnings left. Otherwise redo the first two steps from the list above.
 ##Starting JCrypTool in your Eclipse environment (IDE)
