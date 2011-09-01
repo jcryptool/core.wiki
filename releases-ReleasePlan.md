@@ -1,10 +1,11 @@
 #Release Plan
 
-This page shows you the release plan for JCrypTool. Each version contains a short description of the required and optional included parts and at least a time-frame as release date. See the JCrypTool Tracker for detailed information about a task.
+This page shows you the release plan for JCrypTool. Each version contains a short description of the required and optional included
+parts and at least a time-frame as release date. See our issue trackers for detailed information about a task.
 
 ##Milestone 1 (released August 23rd, 2007)
-JCrypTool Milestone 1 is intended as a stable basis for developers who would like to join the JCrypTool bandwagon and contribute plug-ins for JCrypTool. See [http://sourceforge.net/forum/forum.php?forum_id=728579 News and Release Notes].
-
+JCrypTool Milestone 1 is intended as a stable basis for developers who would like to join the JCrypTool bandwagon and contribute
+plug-ins for JCrypTool.
 ###Features
 * Core Features: runtime, logging, wizards, online-help
 * Text- and HexEditor
@@ -18,7 +19,6 @@ JCrypTool Milestone 1 is intended as a stable basis for developers who would lik
 
 ##Milestone 2 (released August 21st, 2008)
 Milestone 2 is intended for end users and plug-in developers. With Milestone 2, JCrypTool will follow in the footsteps of CrypTool by introducing e-learning capabilities.
-
 ###Features
 * Branding
 * Different convenience improvements
@@ -34,7 +34,6 @@ Milestone 2 is intended for end users and plug-in developers. With Milestone 2, 
 
 ##Milestone 3 (released December 4th, 2008)
 Milestone 3 of JCrypTool improves the changes started in the Milestone 2 release.
-
 ###Features
 * Final Update Site
 * Extended Welcome Page and Online Help (including dynamic help)
@@ -63,7 +62,7 @@ Milestone 4a is a maintenance release which improves the milestone 4 release.
 **Based on Eclipse 3.4.2. Each core plug-in will have 0.4.2 as version information.**
 
 ##Milestone 5 (released September 20th, 2009
-Milestone 5 will complete the JCrypTool platform and will move really close to the final version. See [http://jcryptool.sourceforge.net/nan/jct1_0_0_m5.html New and Noteworthy].
+Milestone 5 will complete the JCrypTool platform and will move really close to the final version.
 
 * Extended Online Help/ context help in German and English
 * Configurable log level
