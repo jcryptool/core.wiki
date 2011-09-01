@@ -6,7 +6,7 @@ parts and at least a time-frame as release date. See our issue trackers for deta
 ##Milestone 1 (released August 23rd, 2007)
 JCrypTool Milestone 1 is intended as a stable basis for developers who would like to join the JCrypTool bandwagon and contribute
 plug-ins for JCrypTool.
-###Features
+
 * Core Features: runtime, logging, wizards, online-help
 * Text- and HexEditor
 * Internationalization (as a sample in the caesar plug-in and the core)
@@ -19,7 +19,7 @@ plug-ins for JCrypTool.
 
 ##Milestone 2 (released August 21st, 2008)
 Milestone 2 is intended for end users and plug-in developers. With Milestone 2, JCrypTool will follow in the footsteps of CrypTool by introducing e-learning capabilities.
-###Features
+
 * Branding
 * Different convenience improvements
 * Internationalization
@@ -34,7 +34,7 @@ Milestone 2 is intended for end users and plug-in developers. With Milestone 2, 
 
 ##Milestone 3 (released December 4th, 2008)
 Milestone 3 of JCrypTool improves the changes started in the Milestone 2 release.
-###Features
+
 * Final Update Site
 * Extended Welcome Page and Online Help (including dynamic help)
 * Cheat Sheet support and sample Cheat Sheet
@@ -49,6 +49,7 @@ Milestone 3 of JCrypTool improves the changes started in the Milestone 2 release
 
 ##Milestone 4 (released February 4th, 2009
 Milestone 4 will complete the JCrypTool platform and will move closer to the final version.
+
 * Extended Algorithm View
 * Extended File System Explorer View
 * Bugfixes and lots of minor enhancements
@@ -57,6 +58,7 @@ Milestone 4 will complete the JCrypTool platform and will move closer to the fin
 
 ##Milestone 4a (released February 28th, 2009
 Milestone 4a is a maintenance release which improves the milestone 4 release.
+
 * Bugfixes and lots of minor enhancements
 
 **Based on Eclipse 3.4.2. Each core plug-in will have 0.4.2 as version information.**
@@ -74,6 +76,7 @@ Milestone 5 will complete the JCrypTool platform and will move really close to t
 
 ##Milestone 6 (released November 29th, 2009
 Milestone 6 will be the last milestone version of JCrypTool.
+
 * Extended Online Help/ context help in German and English
 * First steps cheat sheet
 * Actions View
@@ -85,6 +88,7 @@ Milestone 6 will be the last milestone version of JCrypTool.
 
 ##Release Candidate 1 (released December 28th, 2009
 First release candidate which begins to complete all features and provides more end user documentation.
+
 * Extended Online Help/ context help in German and English
 * Bugfixes
 
@@ -92,12 +96,14 @@ First release candidate which begins to complete all features and provides more 
 
 ##Release Candidate 1a (released January 17th, 2010)
 First release candidate which begins to complete all features and provides more end user documentation.
+
 * Major Bugfixes
 
 **Based on Eclipse 3.5.1. Each core plug-in will have 0.9.1 as version information.**
 
 ##Release Candidate 2 (released May 16th, 2010)
 Second release candidate which finalizes all features and the documentation.
+
 * Extended Online Help/ context help in German and English
 * Bugfixes
 
@@ -105,6 +111,7 @@ Second release candidate which finalizes all features and the documentation.
 
 ##Release Candidate 3 (released July 29th, 2010)
 Third release candidate which finalizes all features and the documentation.
+
 * Extended Online Help/ context help in German and English
 * Bugfixes
 
@@ -112,6 +119,7 @@ Third release candidate which finalizes all features and the documentation.
 
 ##Release Candidate 4 (released December 29th, 2010)
 Fourth release candidate which finalizes all features and the documentation.
+
 * Extended Online Help/ context help in German and English
 * Eclipse 3.6.1 migration
 * Bugfixes and minor feature updates
@@ -120,6 +128,7 @@ Fourth release candidate which finalizes all features and the documentation.
 
 ##Release Candidate 5 (scheduled for October 3rd, 2011)
 Final release candidate.
+
 * Extended Online Help/ context help in German and English
 * Eclipse 3.7.0 migration
 * New crypto plug-ins
