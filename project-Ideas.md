@@ -8,6 +8,10 @@ Nothing of interest available for you but you do like the JCrypTool project and 
 
 If you have questions or need more information about a possible development task, don't hesitate to ask any of the JCrypTool project members.
 
+##Proceeding
+Please contact us in case you want to work on a task listed here. We will change the status and add your name to the selected task. At the same time, we will create a new
+entry in our issues tracker (core or crypto), in which you protocol your progress.
+
 ##Contact Options
 More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
