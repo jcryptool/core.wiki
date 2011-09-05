@@ -1,6 +1,5 @@
 #Release Information for Release Candidate 5
 
-##Overview
 **Release version:** Release Candidate 5 (version 0.9.5)  
 **Release date:** October 2011
 
