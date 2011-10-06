@@ -1,7 +1,7 @@
 #Release Information for Release Candidate 5
 
 **Release version:** Release Candidate 5 (version 0.9.5)  
-**Release date:** October 2011
+**Release date:** November 2011
 
 This release candidate completes different features and fixes known bugs. End user documentation (online help) is updated and extended to match the usage of our latest release candidate.
 Since this release was partly developed against SourceForge and GitHub, the following list contains references to both tracking systems. Tracker references with seven
