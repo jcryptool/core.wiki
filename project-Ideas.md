@@ -12,6 +12,10 @@ If you have questions or need more information about a possible development task
 Please contact us in case you want to work on a task listed here. We will change the status and add your name to the selected task. At the same time, we will create a new
 entry in our issues tracker (core or crypto), in which you protocol your progress.
 
+##Specifications
+The specifications given below are not very strict and not very voluminous. We did this on purpose. The main intention of this list is to give you some project ideas. You can be creative and develop a solution with fancy
+animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we ask for is full Eclipse compatibility, which means the usage of Eclipse functionality and API.
+
 ##Contact Options
 More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
