@@ -1,16 +1,16 @@
 #Release Information for Release Candidate 5
 
-**Release version:** Release Candidate 5 (version 0.9.5)  
+**Release version:** Release Candidate 5 (version 0.9.5)
 **Release date:** November 2011
 
 This release candidate completes different features and fixes known bugs. End user documentation (online help) is updated and extended to match the usage of our latest release candidate.
 Since this release was partly developed against SourceForge and GitHub, the following list contains references to both tracking systems. Tracker references with seven
-digits reference our old SourceForge trackers.
+digits reference our old SourceForge trackers and are not maintained any more.
 
 ##New or Enhanced Features
 ###Core
-* Update plug-in dependencies to Eclipse 3.7.0 (3314166)
-* Update FlexiProvider to 1.7.0p1 (3193517)
+* Update plug-in dependencies to Eclipse 3.7.1 (11)
+* Update FlexiProvider to 1.7.0p2 (12)
 * Integrate Bouncy Castle 1.46 (3197753)
 * Migrate all plug-ins to Java 1.6 (3316122)
 * Human-readable display of keys (3086599)
