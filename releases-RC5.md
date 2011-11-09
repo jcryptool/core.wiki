@@ -10,7 +10,7 @@ digits reference our old SourceForge trackers and are not maintained any more.
 ##New or Enhanced Features
 ###Core
 * Update plug-in dependencies to Eclipse 3.7.1 (11)
-* Update FlexiProvider to 1.7.0p2 (12)
+* Update FlexiProvider to 1.7.0p3 (12)
 * Integrate Bouncy Castle 1.46 (3197753)
 * Migrate all plug-ins to Java 1.6 (3316122)
 * Human-readable display of keys (3086599)
