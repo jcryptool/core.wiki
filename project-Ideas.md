@@ -317,7 +317,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>idea, pre-work exists
+		<td>idea, pre-work exists</td>
 	</tr>
 	<tr>
 		<td>027</td>
@@ -521,6 +521,16 @@ More information is available behind the link in the **Title** column (if availa
 		<td></td>
 		<td></td>
 		<td>idea</td>
+        </tr>
+	<tr>
+		<td>043</td>
+		<td>Jefferson Wheel</td>
+		<td></td>
+		<td>Diego Ojeda García and Pablo Hinojosa Nava</td>
+		<td>12/2011</td>
+		<td></td>
+		<td>active</td>
+        </tr>
 </table>
 
 ##Non-crypto related ideas
