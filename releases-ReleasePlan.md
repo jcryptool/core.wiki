@@ -126,7 +126,7 @@ Fourth release candidate which finalizes all features and the documentation.
 
 **Based on Eclipse 3.6.1. Each core plug-in will have 0.9.4 as version information.**
 
-##Release Candidate 5 (scheduled for December 27th, 2011)
+##Release Candidate 5 (scheduled for December 29th, 2011)
 Final release candidate.
 
 * Extended Online Help/ context help in German and English
