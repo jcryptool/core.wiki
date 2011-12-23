@@ -14,6 +14,7 @@ digits reference our old SourceForge trackers and are not maintained any more.
 * Integrate Bouncy Castle 1.46 (3197753)
 * Migrate all plug-ins to Java 1.6 (3316122)
 * Human-readable display of keys (3086599)
+* Add Start icon to all welcome pages (18)
 
 ###Plug-ins
 * New visualization plug-in: DES
