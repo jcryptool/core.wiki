@@ -20,7 +20,6 @@ digits reference our old SourceForge trackers and are not maintained any more.
 * New visualization plug-in: DES
 * New visualization plug-in: Homomorphic Encryption
 * New visualization plug-in: Viterbi
-* New algorithm plug-in: XML Security Tools
 
 ##Bugfixes
 ###Core
