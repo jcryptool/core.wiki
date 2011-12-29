@@ -12,6 +12,7 @@ The update site (the created repository folder) requires categorization. Copy th
 Both repositories, core and crypto, must be tagged with the release name, e.g. RC5. 
 
 git tag -a RC5 -m "Release Candidate 5 (0.9.5)" 6790f72
+
 (-a tag name, -m message, 6790f72 is the commit hash)
 
 git push --tags
