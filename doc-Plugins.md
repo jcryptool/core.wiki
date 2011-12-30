@@ -15,3 +15,6 @@ Use [FindBugs](http://findbugs.sourceforge.net) to scan your code for various bu
 
 ##UML
 Generally we do not use UML diagrams but you are of course welcome to design and use diagrams. Our recommended plug-in is [Papyrus UML](http://www.eclipse.org/modeling/mdt/papyrus).
+
+##Build
+[EclipseNSIS](http://eclipsensis.sourceforge.net/) is used to create the exe-installers for Windows. This plug-in works on Windows operating systems only.
