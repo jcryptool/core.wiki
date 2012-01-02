@@ -127,7 +127,7 @@ Fourth release candidate which finalizes all features and the documentation.
 **Based on Eclipse 3.6.1. Each core plug-in will have 0.9.4 as version information.**
 
 ##Release Candidate 5 (released December 29th, 2011)
-Final release candidate.
+Fifth release candidate which finalizes all features and the documentation.
 
 * Extended Online Help/ context help in German and English
 * Eclipse 3.7.1 migration
@@ -135,3 +135,11 @@ Final release candidate.
 * Bugfixes and minor feature updates
 
 **Based on Eclipse 3.7.1. Each core plug-in will have 0.9.5 as version information.**
+
+##Release Candidate 6 (scheduled for March 2011)
+Final release candidate.
+
+* Completed Online Help/ context help in German and English
+* Bugfixes and minor feature updates
+
+**Based on Eclipse 3.7.1. Each core plug-in will have 0.9.6 as version information.**
