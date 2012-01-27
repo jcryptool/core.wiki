@@ -9,6 +9,7 @@ This page contains the release information page for all JCrypTool developers.
 * [[Release Candidate 6|releases-RC6]]
 
 ##Shipped Releases
+* [[Release Candidate 5a|releases-RC5a]]
 * [[Release Candidate 5|releases-RC5]]
 * [[Release Candidate 4|releases-RC4]]
 * [[Release Candidate 3|releases-RC3]]

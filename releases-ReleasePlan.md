@@ -136,10 +136,15 @@ Fifth release candidate which finalizes all features and the documentation.
 
 **Based on Eclipse 3.7.1. Each core plug-in will have 0.9.5 as version information.**
 
+##Release Candidate 5a (released January 29th, 2012)
+Maintenance release for RC5 with the new update site URL.
+
+**Based on Eclipse 3.7.1. Each core plug-in will have 0.9.6 as version information.**
+
 ##Release Candidate 6 (scheduled for March 2012)
 Final release candidate.
 
 * Completed Online Help/ context help in German and English
 * Bugfixes and minor feature updates
 
-**Based on Eclipse 3.7.1. Each core plug-in will have 0.9.6 as version information.**
+**Based on Eclipse 3.7.1. Each core plug-in will have 0.9.7 as version information.**

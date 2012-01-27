@@ -1,6 +1,6 @@
 #Release Information for Release Candidate 6
 
-**Release version:** Release Candidate 6 (version 0.9.6)
+**Release version:** Release Candidate 6 (version 0.9.7)
 
 **Release date:** March xx, 2012
 
