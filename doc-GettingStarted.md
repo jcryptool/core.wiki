@@ -52,11 +52,15 @@ Now a dialog will pop up, asking for your GitHub password. This is the passphras
 
 ![Clone Git Repository (2)](images/git_clone_wizard_2.png)
 
-The third page asks for the directory to store the Git repository on your computer. You can keep the suggested default or change it. Do not use your current Eclipse workspace as Git repository; always store it in a different directory. Keep the other information and click on **Finish**.
+The third page asks for the directory to store the Git repository on your computer. You can keep the suggested default or change it. Do not use your current Eclipse workspace as Git repository; always store it in a different directory. You should activate the checkbox *Import all existings projects after clone finishes* which imports all projects right away. Keep the other information and click on **Finish**.
 
 ![Clone Git Repository (3)](images/git_clone_wizard_3.png)
 
-This updates the **Git Repositories** view with the repository just added. Simply right click on the created entry and select **Import Projects...**.
+This updates the **Git Repositories** view with the repository just added. 
+
+In case you have not checked the *Import all existings projects after clone finishes* checkbox before, you need to continue with the following import procedure:
+
+Simply right click on the created entry and select **Import Projects...**.
 
 ![Importing projects (1)](images/git_import_projects_1.png)
 
@@ -71,6 +75,8 @@ The second page lists all discovered projects. Since we need all of them click o
 That's it; all projects are now available in your local workspace. In case you are interested in both JCrypTool repositories you need to clone the other repository as well; simply repeat all the steps described in the **Checking out the sources** section above.
 
 When you are done you should check your workspace: a yellow exclamation mark in a feature project (these projects normally end with **.feature**) indicates that one or more (required) plug-ins are missing. In this case open the feature in the **Feature Manifest Editor**, switch to the **Plug-ins** tab and make sure that all listed JCrypTool plug-ins are available in your workspace.
+
+From time to time, new projects are added to our repository. In this case you should simply repeat the import projects steps described above to import the new projects.
 
 **At this point ignore any warning in the feature projects org.jcryptool.core.dependencies.feature and org.jcryptool.core.dependencies.nl_de.feature. We will fix that later.**
 ##Updating the push to upstream configuration
