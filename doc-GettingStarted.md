@@ -52,13 +52,13 @@ Now a dialog will pop up, asking for your GitHub password. This is the passphras
 
 ![Clone Git Repository (2)](images/git_clone_wizard_2.png)
 
-The third page asks for the directory to store the Git repository on your computer. You can keep the suggested default or change it. Do not use your current Eclipse workspace as Git repository; always store it in a different directory. You should activate the checkbox *Import all existings projects after clone finishes* which imports all projects right away. Keep the other information and click on **Finish**.
+The third page asks for the directory to store the Git repository on your computer. You can keep the suggested default or change it. Do not use your current Eclipse workspace as Git repository; always store it in a different directory. You should activate the checkbox *Import all existing projects after clone finishes* which imports all projects right away. Keep the other information and click on **Finish**.
 
 ![Clone Git Repository (3)](images/git_clone_wizard_3.png)
 
 This updates the **Git Repositories** view with the repository just added. 
 
-In case you have not checked the *Import all existings projects after clone finishes* checkbox before, you need to continue with the following import procedure:
+In case you have not checked the *Import all existing projects after clone finishes* checkbox before, you need to continue with the following import procedure:
 
 Simply right click on the created entry and select **Import Projects...**.
 
