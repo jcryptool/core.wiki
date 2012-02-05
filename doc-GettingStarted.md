@@ -72,7 +72,7 @@ The second page lists all discovered projects. Since we need all of them click o
 
 ![Importing projects (3)](images/git_import_projects_3.png)
 
-That's it; all projects are now available in your local workspace. In case you are interested in both JCrypTool repositories you need to clone the other repository as well; simply repeat all the steps described in the **Checking out the sources** section above.
+**That's it!** All projects are now available in your local workspace. In case you are interested in both JCrypTool repositories you need to clone the other repository as well; simply repeat all the steps described in the **Checking out the sources** section above.
 
 When you are done you should check your workspace: a yellow exclamation mark in a feature project (these projects normally end with **.feature**) indicates that one or more (required) plug-ins are missing. In this case open the feature in the **Feature Manifest Editor**, switch to the **Plug-ins** tab and make sure that all listed JCrypTool plug-ins are available in your workspace.
 
