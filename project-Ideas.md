@@ -1,20 +1,18 @@
 #Project Ideas
 
-The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related ideas, the second non-crypto related ideas. No matter which table you look at, a task is either **finished</td>**, currently **active** or a suggested **idea** (some with existing pre-work available). Even a finished task  can be extended or improved.
+The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related ideas, the second non-crypto related ideas. No matter which table you look at, a task is either **finished</td>**, currently **active** or a suggested **idea** (some with existing pre-work available). Even a finished task may be extended or improved with new features.
 
-In case you are interested in implementing an active task, do not hesitate to contact us anyway; it might be possible to implement this task together with another team member. Tasks with status **idea** are waiting for an interested developer or developers. Please contact us right away!
+In case you are interested in implementing an active task, do not hesitate to contact us anyway; it might be possible to implement this task together with another team member. Tasks with status **idea** are waiting for any interested developer or developers. Please contact us right away!
 
-Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to contact us: We might have some more ideas at an early stage that are not quite ready for our wish list here, and of course we are open to any further idea you might have!
+Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to contact us anyway: We might have some more ideas at an early stage that are not quite ready for our wish list here, and of course we are open to any further ideas you might have!
 
-If you have questions or need more information about a possible development task, don't hesitate to ask any of the JCrypTool project members.
+If you have any questions or need more information on a possible development task, don't hesitate to ask any of the JCrypTool project members.
 
 ##Proceeding
-Please contact us in case you want to work on a task listed here. We will change the status and add your name to the selected task. At the same time, we will create a new
-entry in our issues tracker (core or crypto), in which you protocol your progress.
+Please contact us in case you want to work on a task listed here. We will change the status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers (core or crypto), in which you protocol your progress.
 
 ##Specifications
-The specifications given below are not very strict and not very voluminous. We did this on purpose. The main intention of this list is to give you some project ideas. You can be creative and develop a solution with fancy
-animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we ask for is full Eclipse compatibility, which means the usage of Eclipse functionality and API.
+The specifications given below are not very strict and not very extensive. This is on purpose. The main intention of this list is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality and API.
 
 ##Contact Options
 More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
@@ -33,8 +31,8 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>001</td>
-		<td>XML Security</td>
-		<td>Integration of the Eclipse XML Security Tools plug-in into
+		<td>[[XML Security|project-XMLSecurity]]</td>
+		<td>Complete integration of the Eclipse XML Security Tools plug-in into
 			JCrypTool to enable users to sign/verify/encrypt/decrypt XML
 			documents in JCrypTool.<br>
 		<strong>Required knowledge:</strong> basic cryptographic knowledge,
@@ -86,7 +84,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>006</td>
-		<td>MIME & PGP</td>
+		<td>[[S/MIME & PGP|project-SMIMEPGP]]</td>
 		<td>A demonstration of the interchangeability of PGP and S/MIME
 			formats.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -99,7 +97,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>007</td>
-		<td>S/MIME</td>
+		<td>[[S/MIME|project-SMIME]]</td>
 		<td>A demonstration of the S/MIME standard for secure e-mail.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -113,7 +111,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>008</td>
 		<td>NumberShark</td>
 		<td>Educational game for pupils</td>
-		<td></td>
+		<td>Johannes Späth</td>
 		<td>08/2008</td>
 		<td></td>
 		<td>active</td>
@@ -129,7 +127,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>010</td>
-		<td>ACO algorithm</td>
+		<td>ACO Algorithm</td>
 		<td>A visualization of the ACO algorithm for cryptanalysis of
 			simple transposition algorithms.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -142,7 +140,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>011</td>
-		<td>Huffman code</td>
+		<td>Huffman Code</td>
 		<td>A visualization of Huffman codes.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -182,7 +180,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>015</td>
-		<td>Stream cipher visual</td>
+		<td>Stream Cipher</td>
 		<td>Concept/Design study: Stream cipher for education</td>
 		<td>Christian Wagner, Uni MA</td>
 		<td>11/2008</td>
@@ -191,7 +189,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>016</td>
-		<td>Stream cipher</td>
+		<td>[[Stream Cipher|project-StreamCipher]]</td>
 		<td>Stream cipher visualization for education.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -203,8 +201,8 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>017</td>
-		<td>Side-channel attacks</td>
-		<td>Design and prevention of SCA.<br>
+		<td>[[Side-Channel Attacks|project-SideChannelAttacks]]</td>
+		<td>Design and prevention of side-channel attacks.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation) knowledge</td>
@@ -224,7 +222,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>019</td>
-		<td>Cube attack</td>
+		<td>Cube Attack</td>
 		<td>New attack idea against symmetric ciphers.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -236,7 +234,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>020</td>
-		<td>Steganography</td>
+		<td>[[Steganography|project-Steganography]]</td>
 		<td>Visualization of different methods of steganography.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -263,9 +261,9 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>022</td>
-		<td>Key storage</td>
+		<td>[[Key Storage|project-KeyStorage]]</td>
 		<td>Alternate password storage for non-FlexiProvider algorithms.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Required knowledge:</strong> basic cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
@@ -275,7 +273,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>023</td>
-		<td>Cryptanalysis</td>
+		<td>[[Cryptanalysis|project-Cryptanalysis]]</td>
 		<td>Various tools for analysis of already implemented
 			ciphers/protocols/formats.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -297,7 +295,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>025</td>
-		<td>Hashes visualization</td>
+		<td>[[Hashes Visualization|project-Hashes]]</td>
 		<td>Visualize hash sensitivity (analogue to CrypTool 1).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -370,7 +368,8 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Create English screencasts or videos for certain
 			cryptographic operations (should be identical with #032). Select one
 			plug-in in each crypto category (algorithms, analysis, games,
-			visuals) and show its possibilities in a screencast or a short video.<br>
+			visuals) and show its possibilities in a screencast or a short video. This video
+			will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic cryptographic knowledge,
 			English</td>
 		<td></td>
@@ -384,7 +383,8 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Create German screencasts or videos for certain cryptographic
 			operations (should be identical with #031). Select one plug-in in
 			each crypto category (algorithms, analysis, games, visuals) and show
-			its possibilities in a screencast or a short video.<br>
+			its possibilities in a screencast or a short video. This video
+			will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic cryptographic knowledge,
 			German</td>
 		<td></td>
@@ -397,8 +397,8 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Cheat Sheets</td>
 		<td>Develop English cheat sheets for certain cryptographic
 			operations (must be identical with #034). Create interactive cheat
-			sheets for some crypto algorithm plug-ins and describe the usage of
-			the plug-in.<br>
+			sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals)
+			and describe the usage of the plug-in.<br>
 		<strong>Required knowledge:</strong> basic cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer knowledge, English</td>
 		<td></td>
@@ -411,8 +411,8 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Cheat Sheets</td>
 		<td>Develop German cheat sheets for certain cryptographic
 			operations (must be identical with #033). Create interactive cheat
-			sheets for some crypto algorithm plug-ins and describe the usage of
-			the plug-in.<br>
+			sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals)
+			and describe the usage of the plug-in.<br>
 		<strong>Required knowledge:</strong> basic cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer knowledge, German</td>
 		<td></td>
@@ -497,10 +497,10 @@ More information is available behind the link in the **Title** column (if availa
 	<tr>
 		<td>041</td>
 		<td>English user help</td>
-		<td>Build English online help in a consistent manner for all
-			build-in functionality. Always describe the theory behind, and the
-			way, the user can use the dialogs and its options. Must be identical
-			with #048.<br>
+		<td>Extend the English online help in a consistent manner for all
+			build-in functionality. Always describe the theory behind a cryptographic operation,
+			and the way, the user can use the dialogs and its options. Must be identical
+			with #042.<br>
 		<strong>Required knowledge:</strong> broad cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
@@ -511,10 +511,10 @@ More information is available behind the link in the **Title** column (if availa
 	<tr>
 		<td>042</td>
 		<td>German user help</td>
-		<td>Build German online help in a consistent manner for all
-			build-in functionality. Always describe the theory behind, and the
-			way, the user skills use the dialogs and its options. Must be
-			identical with #047.<br>
+		<td>Extend the German online help in a consistent manner for all
+			build-in functionality. Always describe the theory behind a cryptographic operation,
+			and the way, the user can use the dialogs and its options. Must be
+			identical with #041.<br>
 		<strong>Required knowledge:</strong> broad cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer skills, German</td>
 		<td></td>
@@ -557,10 +557,10 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>002</td>
-		<td>Screencast/ Video</td>
+		<td>[[Screencast/ Video|project-ScreencastEnglish]]</td>
 		<td>Create an English screencast or video demonstrating the
 			general functionality/ usage of JCrypTool (should be identical with
-			#003).<br>
+			#003). This video will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic Eclipse knowledge, English</td>
 		<td></td>
 		<td></td>
@@ -569,9 +569,10 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>003</td>
-		<td>Screencast/ Video</td>
+		<td>[[Screencast/ Video|project-ScreencastGerman]]</td>
 		<td>Create a German screencast or video demonstrating the general
-			functionality/ usage of JCrypTool (should be identical with #002).<br>
+			functionality/ usage of JCrypTool (should be identical with #002).
+			This video will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic Eclipse knowledge, German</td>
 		<td></td>
 		<td></td>
@@ -580,10 +581,9 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>004</td>
-		<td>Hex Editor</td>
-		<td>Develop a fully working Hex editor as an Eclipse plug-in
-			working in a RCP.<br>
-		<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
+		<td>[[Hex Editor|project-HexEditor]]</td>
+		<td>Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.<br>
+		<strong>Required knowledge:</strong> Good Java and Eclipse (plug-in,
 			RCP) developer skills, English (German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -592,9 +592,8 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>005</td>
-		<td>XML Editor</td>
-		<td>Develop a fully working XML editor as Eclipse plug-in working
-			in a RCP.<br>
+		<td>[[XML Editor|project-XMLEditor]]</td>
+		<td>Develop a basic XML editor as Eclipse plug-in working in a RCP.<br>
 		<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
 			RCP) developer skills, English (German optional for translation)</td>
 		<td></td>
@@ -604,9 +603,9 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>006</td>
-		<td>User feedback</td>
+		<td>[[User Feedback|project-UserFeedback]]</td>
 		<td>Develop a plug-in which enables users to send feedback for
-			JCrypTool inside the platform. Users should enter a comment and can
+			JCrypTool from inside the RCP. Users should enter a comment and can
 			select a mark for JCrypTool. Besides that it should be possible to
 			submit a bug report (including a stack trace) with the same
 			functionality.<br>

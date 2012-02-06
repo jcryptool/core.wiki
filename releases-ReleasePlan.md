@@ -9,7 +9,7 @@ plug-ins for JCrypTool.
 
 * Core Features: runtime, logging, wizards, online-help
 * Text- and HexEditor
-* Internationalization (as a sample in the caesar plug-in and the core)
+* Internationalization (as a sample in the Caesar plug-in and the core)
 * Crypto Provider integration: FlexiProvider (as default) and BouncyCastle
 * Sample plug-ins for classic and modern algorithms
 ** Classic: ADFGVX, Caesar, Substitution, Transposition and Vigenere

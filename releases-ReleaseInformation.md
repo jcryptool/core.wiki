@@ -1,6 +1,6 @@
 #Release Information
 
-This page contains the release information page for all JCrypTool developers.
+This page shows an overview of the upcoming release and all shipped JCrypTool releases. Refer to each release page for detailed information.
 
 ##Overview
 * [[Release Plan|releases-ReleasePlan]]

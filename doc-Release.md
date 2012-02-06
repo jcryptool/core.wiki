@@ -2,14 +2,14 @@
 The zip files must be generated with the export wizard called via the jcryptool.product file. Required platforms are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
 
 # Creating the exe Files
-The two exe installers for Windows must be generated in a separate step and requires the NSIS plug-in. Start with the x86 Windows zip file and extract this file into the org.jcryptool.releng project. Run the **setup.nsi** file. Delete the jcryptool folder in org.jcryptool.releng and extract the x86_64 Windows zip file. Run the **setup64.nsi** file.
+The two exe installers for Windows must be generated in a separate step which requires the NSIS plug-in. Start with the x86 Windows zip file and extract this file into the org.jcryptool.releng project. Run the **setup-32.nsi** file. Delete the jcryptool folder in org.jcryptool.releng and extract the x86_64 Windows zip file. Run the **setup-64.nsi** file.
 
 # Categorizing the update site
 The update site (the created repository folder) requires categorization. Copy the whole repository folder into the org.jcryptool.releng project and launch the **Update Site Categorization.launch** file. This categorizes the update site and updates two files in the repository project. Simply upload the folders contents to our webspace.
 
 #Tagging the Repositories
 
-Both repositories, core and crypto, must be tagged with the release name, e.g. RC5. 
+Both repositories, core and crypto, must be tagged with the release name, e.g. RC5.
 
 `git tag -a RC5 -m "Release Candidate 5 (0.9.5)" 6790f72`
 _(-a tag name, -m message, 6790f72 is the commit hash)_
