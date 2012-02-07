@@ -1,6 +1,6 @@
 #Project Ideas - XML Editor
 
-Develop a basic XML editor as Eclipse plug-in working in a RCP. Basic operations include syntax completion, auto-closing of start tags and well-formedness checks with error markers.
+Develop a basic XML editor as Eclipse plug-in working in a RCP. Basic operations include syntax completion, syntax coloring, auto-closing of start tags and well-formedness checks with error markers.
 
 An alternative would be the integration of an existing open source XML editor with license compatibility with JCrypTool (EPL).
 
