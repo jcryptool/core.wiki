@@ -1,6 +1,6 @@
 #Project Ideas - XML Security (Algorithm)
 
-Integrate the complete Eclipse XML Security Tools (available in the Eclipse Web Tools Platform Incubator project, see the Eclipse wiki for more information) plug-ins into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool. The source code is available in the Eclipse repositories or directly from Dominik Schadow. The plug-in is already partially integrated in JCrypTool.
+Integrate the complete XML Security Tools plug-ins into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool. The plug-in is already partially integrated in JCrypTool. Sources are included in our crypto repository, containing _org.jcryptool.crypto.xml_ in the projects' name.
 
 ##Required Features
 * Integration of all XML Security wizards into the JCrypTool cryptographic extension points
