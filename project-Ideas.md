@@ -67,7 +67,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>004</td>
-		<td>Key exchange</td>
+		<td>Key Exchange</td>
 		<td>An implementation of pairing based multi-partite key exchange
 			protocols</td>
 		<td>Cristina Onete, TU Eindhoven</td>
@@ -164,7 +164,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>013</td>
-		<td>Dragon cipher</td>
+		<td>Dragon Cipher</td>
 		<td>Implementation for this modern symmetric cipher</td>
 		<td>[[QUT, Brisbane|http://www.qut.edu.au/]]</td>
 		<td>09/2008</td>
