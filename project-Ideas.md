@@ -175,7 +175,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>014</td>
 		<td>LFSR Cipher</td>
 		<td>Implementation for this modern symmetric cipher</td>
-		<td>[QUT, Brisbane](http://www.qut.edu.au/)</td>
+		<td>[[QUT, Brisbane|http://www.qut.edu.au/]]</td>
 		<td>09/2008</td>
 		<td>02/2009</td>
 		<td>finished</td>
@@ -219,7 +219,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Implement three of the SHA-3 proposals: ECHO, JH and Skein<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
-		<td>[FH Oberösterreich](http://www.fh-ooe.at/campus-hagenberg/studiengaenge/bachelor-studien/sichere-informationssysteme/projekte-praktika/studienprojekte/projekt/21689)</td>
+		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg/studiengaenge/bachelor-studien/sichere-informationssysteme/projekte-praktika/studienprojekte/projekt/21689]]</td>
 		<td>10/2009</td>
 		<td>03/2010</td>
 		<td>finished</td>
@@ -443,7 +443,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Implement a visualization of the Viterbi algorithm.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
-		<td>[FH Oberösterreich](http://www.fh-ooe.at/fh-oberoesterreich)</td>
+		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>10/2010</td>
 		<td>05/2011</td>
 		<td>finished</td>
@@ -541,7 +541,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. The secret is distributed in a way that every person receives a unique part of the secret.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
-		<td>[FH Oberösterreich](http://www.fh-ooe.at/fh-oberoesterreich)</td>
+		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>10/2011</td>
 		<td>05/2012</td>
 		<td>active</td>
