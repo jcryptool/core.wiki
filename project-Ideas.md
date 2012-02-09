@@ -258,7 +258,7 @@ More information is available behind the link in the **Title** column (if availa
 			JCrypTool (internal tool only).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in) developer skills, English</td>
-		<td>[TU Darmstadt](http://www.tu-darmstadt.de/)</td>
+		<td>[[TU Darmstadt|http://www.tu-darmstadt.de/]]</td>
 		<td></td>
 		<td></td>
 		<td>idea</td>
