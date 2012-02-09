@@ -14,6 +14,8 @@ Please contact us in case you want to work on a task listed here. We will change
 ##Specifications
 The specifications given below are not very strict and not very extensive. This is on purpose. The main intention of this list is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality and API.
 
+Normally all JCrypTool plug-in are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
+
 ##Contact Options
 More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
@@ -140,7 +142,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>011</td>
-		<td>Huffman Code</td>
+		<td>[[Huffman Code|project-HuffmanCode]]</td>
 		<td>A visualization of Huffman codes.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -152,7 +154,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>012</td>
-		<td>Entropy</td>
+		<td>[[Entropy|project-Entropy]]</td>
 		<td>Comprehensive Entropy plug-in for Entropy education (for
 			texts from different languages)</td>
 		<td></td>
@@ -164,7 +166,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>013</td>
 		<td>Dragon cipher</td>
 		<td>Implementation for this modern symmetric cipher</td>
-		<td>QUT, Brisbane</td>
+		<td>[QUT, Brisbane](http://www.qut.edu.au/)</td>
 		<td>09/2008</td>
 		<td>02/2009</td>
 		<td>finished</td>
@@ -173,7 +175,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>014</td>
 		<td>LFSR Cipher</td>
 		<td>Implementation for this modern symmetric cipher</td>
-		<td>QUT, Brisbane</td>
+		<td>[QUT, Brisbane](http://www.qut.edu.au/)</td>
 		<td>09/2008</td>
 		<td>02/2009</td>
 		<td>finished</td>
@@ -214,15 +216,17 @@ More information is available behind the link in the **Title** column (if availa
 	<tr>
 		<td>018</td>
 		<td>SHA3</td>
-		<td>Implement three of the SHA-3 proposals: ECHO, JH and Skein</td>
-		<td>FH Hagenberg</td>
+		<td>Implement three of the SHA-3 proposals: ECHO, JH and Skein<br>
+		<strong>Required knowledge:</strong> good cryptographic knowledge,
+			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
+		<td>[FH Oberösterreich](http://www.fh-ooe.at/campus-hagenberg/studiengaenge/bachelor-studien/sichere-informationssysteme/projekte-praktika/studienprojekte/projekt/21689)</td>
 		<td>10/2009</td>
 		<td>03/2010</td>
 		<td>finished</td>
 	</tr>
 	<tr>
 		<td>019</td>
-		<td>Cube Attack</td>
+		<td>[[Cube Attack|project-CubeAttack]]</td>
 		<td>New attack idea against symmetric ciphers.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -251,10 +255,10 @@ More information is available behind the link in the **Title** column (if availa
 			library FlexiProvider and to update the JCrypTool integration, so
 			that JCT adapts its menus and the dynamic wizards to match the new
 			library version. This plugin is not intended to be shipped with
-			JCrypTool, it is an internal tool only..<br>
+			JCrypTool (internal tool only).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in) developer skills, English</td>
-		<td>TU Darmstadt</td>
+		<td>[TU Darmstadt](http://www.tu-darmstadt.de/)</td>
 		<td></td>
 		<td></td>
 		<td>idea</td>
@@ -286,7 +290,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>024</td>
-		<td>Grille cipher</td>
+		<td>Grille Cipher</td>
 		<td>Visualization of the grille cipher (Fleissner Schablone)</td>
 		<td>Patricia Quellmalz</td>
 		<td>03/2009</td>
@@ -307,7 +311,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>026</td>
-		<td>Certificate validity</td>
+		<td>[[Certificate Validity|project-CertificateValidity]]</td>
 		<td>Visualize the certificate validity models (shell and chain).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -319,7 +323,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>027</td>
-		<td>Knapsack cipher</td>
+		<td>[[Knapsack Cipher|project-KnapsackCipher]]</td>
 		<td>Implement and visualize the knapsack problem (Merkle-Hellman
 			knapsack cipher and the according attacks).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -332,7 +336,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>028</td>
-		<td>Rabin cipher</td>
+		<td>[[Rabin Cipher|project-RabinCipher]]</td>
 		<td>Implement and visualize the Rabin public key cipher (1979).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English
@@ -344,7 +348,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>029</td>
-		<td>Text filter/transform</td>
+		<td>Text Filter/Transform</td>
 		<td>Implement a general dialog to filter and transform a text
 			document (e.g. before encrypting it)</td>
 		<td>Simon Leischnig</td>
@@ -354,7 +358,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>030</td>
-		<td>Text filter/transform</td>
+		<td>Text Filter/Transform</td>
 		<td>Improving the classic algorithms, e. g. by implementing the
 			transformation page as a core part of the wizards</td>
 		<td>Simon Leischnig</td>
@@ -364,7 +368,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>031</td>
-		<td>Screencast/ Video</td>
+		<td>[[Screencast/ Video English|project-ScreencastCryptoEnglish]]</td>
 		<td>Create English screencasts or videos for certain
 			cryptographic operations (should be identical with #032). Select one
 			plug-in in each crypto category (algorithms, analysis, games,
@@ -379,7 +383,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>032</td>
-		<td>Screencast/ Video</td>
+		<td>[[Screencast/ Video German|project-ScreencastCryptoGerman]]</td>
 		<td>Create German screencasts or videos for certain cryptographic
 			operations (should be identical with #031). Select one plug-in in
 			each crypto category (algorithms, analysis, games, visuals) and show
@@ -394,7 +398,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>033</td>
-		<td>Cheat Sheets</td>
+		<td>[[Crypto Cheat Sheets English|project-CryptoCheatSheetsEnglish]]</td>
 		<td>Develop English cheat sheets for certain cryptographic
 			operations (must be identical with #034). Create interactive cheat
 			sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals)
@@ -408,7 +412,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>034</td>
-		<td>Cheat Sheets</td>
+		<td>[[Crypto Cheat Sheets German|project-CryptoCheatSheetsGerman]]</td>
 		<td>Develop German cheat sheets for certain cryptographic
 			operations (must be identical with #033). Create interactive cheat
 			sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals)
@@ -422,7 +426,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>035</td>
-		<td>Digital signature visualization</td>
+		<td>[[Digital Signature Visualization|project-DigitalSignatureVisualization]]</td>
 		<td>Develop a digital signature visualization plug-in to fully
 			visualize the generation process of a digital signature.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
@@ -435,20 +439,20 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>036</td>
-		<td>Viterbi visualization</td>
+		<td>Viterbi Visualization</td>
 		<td>Implement a visualization of the Viterbi algorithm.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
-		<td>FH Hagenberg</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
+		<td>[FH Oberösterreich](http://www.fh-ooe.at/fh-oberoesterreich)</td>
 		<td>10/2010</td>
 		<td>05/2011</td>
 		<td>finished</td>
 	</tr>
 	<tr>
 		<td>037</td>
-		<td>SHA3 candidates</td>
-		<td>Implement and visualize all SHA3 candidates.<br>
+		<td>[[SHA3 Candidates|project-SHA3Candidates]]</td>
+		<td>Implement and visualize all SHA3 candidates. #018 already implemented three of them; this task
+			should extend the created plug-in and provide implementations for the other SHA3 candidates.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
@@ -459,7 +463,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>038</td>
-		<td>Steganalysis</td>
+		<td>[[Steganalysis|project-Steganalysis]]</td>
 		<td>Implement and visualize classic and modern methods of
 			steganalysis.<br>
 		<strong>Required knowledge:</strong> very good
@@ -472,7 +476,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>039</td>
-		<td>Homomorphic signatures for digital photographs</td>
+		<td>[[Homomorphic Signatures for Digital Photographs|project-HomomorphicSignatures]]</td>
 		<td>Homomorphic signatures for digital photographs.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English
@@ -484,7 +488,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>040</td>
-		<td>Comprehensive LFSR builder</td>
+		<td>[[Comprehensive LFSR Builder|project-ComprehensiveLFSRBuilder]]</td>
 		<td>Implement and visualize the analysis of LFSR algorithms.<br>
 		<strong>Required knowledge:</strong> very good knowledge in modern
 			symmetric cryptography, good Java and Eclipse (plug-in, RCP)
@@ -496,7 +500,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>041</td>
-		<td>English user help</td>
+		<td>[[User Help English|project-UserHelpEnglish]]</td>
 		<td>Extend the English online help in a consistent manner for all
 			build-in functionality. Always describe the theory behind a cryptographic operation,
 			and the way, the user can use the dialogs and its options. Must be identical
@@ -510,7 +514,7 @@ More information is available behind the link in the **Title** column (if availa
 	</tr>
 	<tr>
 		<td>042</td>
-		<td>German user help</td>
+		<td>[[User Help German|project-UserHelpGerman]]</td>
 		<td>Extend the German online help in a consistent manner for all
 			build-in functionality. Always describe the theory behind a cryptographic operation,
 			and the way, the user can use the dialogs and its options. Must be
@@ -521,7 +525,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td></td>
 		<td></td>
 		<td>idea</td>
-        </tr>
+    </tr>
 	<tr>
 		<td>043</td>
 		<td>Jefferson Wheel</td>
@@ -530,7 +534,18 @@ More information is available behind the link in the **Title** column (if availa
 		<td>12/2011</td>
 		<td></td>
 		<td>active</td>
-        </tr>
+    </tr>
+	<tr>
+		<td>044</td>
+		<td>Verifiable Secret Sharing</td>
+		<td>Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. The secret is distributed in a way that every person receives a unique part of the secret.<br>
+		<strong>Required knowledge:</strong> good cryptographic knowledge,
+			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
+		<td>[FH Oberösterreich](http://www.fh-ooe.at/fh-oberoesterreich)</td>
+		<td>10/2011</td>
+		<td>05/2012</td>
+		<td>active</td>
+    </tr>
 </table>
 
 ##Non-crypto related ideas
