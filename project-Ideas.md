@@ -6,7 +6,7 @@ In case you are interested in implementing an active task, do not hesitate to co
 
 Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to contact us anyway: We might have some more ideas at an early stage that are not quite ready for our wish list here, and of course we are open to any further ideas you might have!
 
-If you have any questions or need more information on a possible development task, don't hesitate to post a question in our [developers group]( http://groups.google.com/group/jcryptool-developers).
+If you have any questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](http://groups.google.com/group/jcryptool-developers).
 
 ##Proceeding
 Please contact us in case you want to work on a task listed here. We will change the status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers (core or crypto), in which you protocol your progress.
