@@ -166,7 +166,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>013</td>
 		<td>Dragon cipher</td>
 		<td>Implementation for this modern symmetric cipher</td>
-		<td>[QUT, Brisbane](http://www.qut.edu.au/)[QUT, Brisbane](http://www.qut.edu.au/)</td>
+		<td>[[QUT, Brisbane|http://www.qut.edu.au/]]</td>
 		<td>09/2008</td>
 		<td>02/2009</td>
 		<td>finished</td>
