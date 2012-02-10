@@ -145,7 +145,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Huffman Code|project-HuffmanCode]]</td>
 		<td>A visualization of Huffman codes.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -156,7 +156,10 @@ More information is available behind the link in the **Title** column (if availa
 		<td>012</td>
 		<td>[[Entropy|project-Entropy]]</td>
 		<td>Comprehensive Entropy plug-in for Entropy education (for
-			texts from different languages)</td>
+			texts from different languages).<br>
+		<strong>Required knowledge:</strong> good cryptographic knowledge,
+			good Java and Eclipse (plug-in, RCP) developer skills, English
+			(German optional for translation)</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -194,7 +197,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Stream Cipher|project-StreamCipher]]</td>
 		<td>Stream cipher visualization for education.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -206,7 +209,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Side-Channel Attacks|project-SideChannelAttacks]]</td>
 		<td>Design and prevention of side-channel attacks.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation) knowledge</td>
 		<td></td>
 		<td></td>
@@ -229,7 +232,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Cube Attack|project-CubeAttack]]</td>
 		<td>New attack idea against symmetric ciphers.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -241,7 +244,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Steganography|project-Steganography]]</td>
 		<td>Visualization of different methods of steganography.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -281,7 +284,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Various tools for analysis of already implemented
 			ciphers/protocols/formats.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -302,7 +305,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Hashes Visualization|project-Hashes]]</td>
 		<td>Visualize hash sensitivity (analogue to CrypTool 1).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -314,7 +317,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Certificate Validity|project-CertificateValidity]]</td>
 		<td>Visualize the certificate validity models (shell and chain).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -327,7 +330,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Implement and visualize the knapsack problem (Merkle-Hellman
 			knapsack cipher and the according attacks).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -339,7 +342,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Rabin Cipher|project-RabinCipher]]</td>
 		<td>Implement and visualize the Rabin public key cipher (1979).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
+			good Java and Eclipse (plug-in, RCP) developer skills, English
 			(German optional for translation)</td>
 		<td></td>
 		<td></td>
@@ -372,7 +375,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Create English screencasts or videos for certain
 			cryptographic operations (should be identical with #032). Select one
 			plug-in in each crypto category (algorithms, analysis, games,
-			visuals) and show its possibilities in a screencast or a short video. This video
+			visuals) and show its possibilities in a screencast or a short video. Output
 			will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic cryptographic knowledge,
 			English</td>
@@ -387,7 +390,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Create German screencasts or videos for certain cryptographic
 			operations (should be identical with #031). Select one plug-in in
 			each crypto category (algorithms, analysis, games, visuals) and show
-			its possibilities in a screencast or a short video. This video
+			its possibilities in a screencast or a short video. Output
 			will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic cryptographic knowledge,
 			German</td>
@@ -466,7 +469,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Steganalysis|project-Steganalysis]]</td>
 		<td>Implement and visualize classic and modern methods of
 			steganalysis.<br>
-		<strong>Required knowledge:</strong> very good
+		<strong>Required knowledge:</strong> strong
 			statistical/cryptographic knowledge, good Java and Eclipse (plug-in,
 			RCP) developer skills, English (German optional for translation)</td>
 		<td></td>
@@ -490,7 +493,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>040</td>
 		<td>[[Comprehensive LFSR Builder|project-ComprehensiveLFSRBuilder]]</td>
 		<td>Implement and visualize the analysis of LFSR algorithms.<br>
-		<strong>Required knowledge:</strong> very good knowledge in modern
+		<strong>Required knowledge:</strong> strong knowledge of modern
 			symmetric cryptography, good Java and Eclipse (plug-in, RCP)
 			developer skills, English (German optional for translation)</td>
 		<td></td>

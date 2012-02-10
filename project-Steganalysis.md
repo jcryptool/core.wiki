@@ -1,0 +1,16 @@
+#Project Ideas - Steganalysis (Visualization)
+
+Implement and visualize classic and modern methods of steganalysis.
+
+##Required Features
+
+##Optional Features
+* German translation of GUI and help files
+
+##Out of Scope
+
+##Required Knowledge
+* Strong statistical/cryptographic knowledge
+* Good Java and Eclipse developer (plug-in, RCP) knowledge
+* English
+* German optional for translation
