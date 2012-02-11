@@ -5,6 +5,8 @@ This list contains some recommendations for plug-ins we are using to develop JCr
 ##Code Checker
 [Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for configurable violations. You should use our [Checkstyle](Checkstyle.xml) configuration (right click and save to your disk).
 
+[FindBugs](http://findbugs.sourceforge.net/) scans your code for bugs and various other problems. We recommend scanning your code before pushing it to our repository.
+
 ##GUI Editor
 [WindowBuilder](http://www.eclipse.org/windowbuilder) is the recommended visual GUI builder for JCrypTool plug-ins. Can be installed via the Indigo Update Site.
 
