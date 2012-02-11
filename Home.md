@@ -18,7 +18,7 @@ New JCrypTool developers must pay attention to the following pages (in addition 
 * [[Getting started as a JCrypTool Developer|doc-GettingStarted]]
 
 ## Experienced Developers
-Experienced JCrypTool developers may be interested in the following pages listed in our [[Documentation|doc-Documentation]]) category:
+Experienced JCrypTool developers may be interested in the following pages listed in our [[Documentation|doc-Documentation]] category:
 
 * [[Plug-ins|doc-Plugins]]
 * [[Preparing a release|doc-Release]]
