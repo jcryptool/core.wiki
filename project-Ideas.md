@@ -41,14 +41,12 @@ More information is available behind the link in the **Title** column (if availa
 			JCrypTool to enable users to sign/verify/encrypt/decrypt XML
 			documents in JCrypTool.<br>
 		<strong>Required knowledge:</strong> basic cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td>05/2011</td>
 		<td></td>
 		<td>active</td>
 	</tr>
-
 	<tr>
 		<td>002</td>
 		<td>Console View</td>
@@ -93,8 +91,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>A demonstration of the interchangeability of PGP and S/MIME
 			formats.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -105,8 +102,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[S/MIME|project-SMIME]]</td>
 		<td>A demonstration of the S/MIME standard for secure e-mail.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			basic Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			basic Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -136,8 +132,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>A visualization of the ACO algorithm for cryptanalysis of
 			simple transposition algorithms.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -148,8 +143,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Huffman Code|project-HuffmanCode]]</td>
 		<td>A visualization of Huffman codes.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -161,8 +155,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Comprehensive Entropy plug-in for Entropy education (for
 			texts from different languages).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -200,8 +193,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Stream Cipher|project-StreamCipher]]</td>
 		<td>Stream cipher visualization for education.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -212,8 +204,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Side-Channel Attacks|project-SideChannelAttacks]]</td>
 		<td>Design and prevention of side-channel attacks.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation) knowledge</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -235,8 +226,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Cube Attack|project-CubeAttack]]</td>
 		<td>New attack idea against symmetric ciphers.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -247,8 +237,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Steganography|project-Steganography]]</td>
 		<td>Visualization of different methods of steganography.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -274,8 +263,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Key Storage|project-KeyStorage]]</td>
 		<td>Alternate password storage for non-FlexiProvider algorithms.<br>
 		<strong>Required knowledge:</strong> basic cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -287,8 +275,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Various tools for analysis of already implemented
 			ciphers/protocols/formats.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -308,8 +295,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Hashes Visualization|project-Hashes]]</td>
 		<td>Visualize hash sensitivity (analogue to CrypTool 1).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -320,8 +306,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Certificate Validity|project-CertificateValidity]]</td>
 		<td>Visualize the certificate validity models (shell and chain).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -333,8 +318,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Implement and visualize the knapsack problem (Merkle-Hellman
 			knapsack cipher and the according attacks).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -345,8 +329,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Rabin Cipher|project-RabinCipher]]</td>
 		<td>Implement and visualize the Rabin public key cipher (1979).<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -436,8 +419,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Develop a digital signature visualization plug-in to fully
 			visualize the generation process of a digital signature.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -460,8 +442,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Implement and visualize all SHA3 candidates. #018 already implemented three of them; this task
 			should extend the created plug-in and provide implementations for the other SHA3 candidates.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -474,7 +455,7 @@ More information is available behind the link in the **Title** column (if availa
 			steganalysis.<br>
 		<strong>Required knowledge:</strong> strong
 			statistical/cryptographic knowledge, good Java and Eclipse (plug-in,
-			RCP) developer skills, English (German optional for translation)</td>
+			RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -485,8 +466,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Homomorphic Signatures for Digital Photographs|project-HomomorphicSignatures]]</td>
 		<td>Homomorphic signatures for digital photographs.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
-			good Java and Eclipse (plug-in, RCP) developer skills, English
-			(German optional for translation)</td>
+			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -498,7 +478,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Implement and visualize the analysis of LFSR algorithms.<br>
 		<strong>Required knowledge:</strong> strong knowledge of modern
 			symmetric cryptography, good Java and Eclipse (plug-in, RCP)
-			developer skills, English (German optional for translation)</td>
+			developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -605,7 +585,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Hex Editor|project-HexEditor]]</td>
 		<td>Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.<br>
 		<strong>Required knowledge:</strong> Good Java and Eclipse (plug-in,
-			RCP) developer skills, English (German optional for translation)</td>
+			RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -616,7 +596,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[XML Editor|project-XMLEditor]]</td>
 		<td>Develop a basic XML editor as Eclipse plug-in working in a RCP.<br>
 		<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
-			RCP) developer skills, English (German optional for translation)</td>
+			RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -631,7 +611,7 @@ More information is available behind the link in the **Title** column (if availa
 			submit a bug report (including a stack trace) with the same
 			functionality.<br>
 		<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
-			RCP) developer skills, English (German optional for translation)</td>
+			RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
