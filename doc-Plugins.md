@@ -13,8 +13,6 @@ This list contains some recommendations for plug-ins we are using to develop JCr
 ##Testing
 We are using JUnit tests to test the JCrypTool Core and certain JCrypTool Crypto plug-ins. [EclEmma](http://www.eclemma.org) is the perfect tool to verify that your tests cover all available code.
 
-Use [FindBugs](http://findbugs.sourceforge.net) to scan your code for various bugs and problems.
-
 ##UML
 Generally we do not use UML diagrams but you are of course welcome to design and use diagrams. Our recommended plug-in is [Papyrus UML](http://www.eclipse.org/modeling/mdt/papyrus).
 
