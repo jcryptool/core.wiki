@@ -3,7 +3,9 @@
 Integrate the [Eclipse Hex Editor Plugin (EHEP)](http://ehep.sourceforge.net) into the JCrypTool RCP and replace the existing hex editor plug-in.
 
 ##Required Features
-* Complete integration of EHEP into JCrypTool, including the ability to switch between text and hex editor
+* Complete integration of EHEP into JCrypTool
+* Ability to take the content of the active editor and switch to text editor (as supported now)
+* Must work inside an Eclipse RCP **without any IDE plug-in dependencies**
 * New file/ sample file generation for the hex editor
 * Basic online help/ context sensitive help
 
