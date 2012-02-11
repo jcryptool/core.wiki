@@ -1,7 +1,6 @@
 #Documentation
 
-Most of our developers' help is available in the JCrypTool online help (in English and in German). After cloning our repositories, simply
-launch JCrypTool and open the **Developers Guide** in the online help.
+Most of our developers help is available in the JCrypTool online help (in English and in German). After cloning our repositories, simply launch JCrypTool and open the **Developers Guide** in the online help.
 
 ##Getting Started
 * [[Getting started as a JCrypTool Developer|doc-GettingStarted]]
