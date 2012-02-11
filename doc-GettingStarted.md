@@ -133,7 +133,7 @@ JCrypTool development requires Java, Eclipse and Git knowledge. Use the followin
 
 * [Java Technology](http://www.oracle.com/technetwork/java/index.html)
 
-###Conventions
+###Coding Conventions
 
 * [Eclipse Development Conventions and Guidelines](http://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines)
 * [Code Conventions for Java](http://www.oracle.com/technetwork/java/codeconv-138413.html)
