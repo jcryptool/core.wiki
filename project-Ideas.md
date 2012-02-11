@@ -14,6 +14,9 @@ Please contact us in case you want to work on a task listed here. We will change
 ##Specifications
 The specifications given below are not very strict and not very extensive. This is on purpose. The main intention of this list is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality and API.
 
+##Required Knowledge
+Most tasks listed below require some Eclipse plug-in and RCP development knowledge and cryptography knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your task! What is required from the beginning is some Java knowledge and some practical experience. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
+
 Normally all JCrypTool plug-in are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
 
 ##Contact Options
