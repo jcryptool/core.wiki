@@ -581,7 +581,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Screencast/ Video|project-ScreencastEnglish]]</td>
 		<td>Create an English screencast or video demonstrating the
 			general functionality/ usage of JCrypTool (should be identical with
-			#003). This video will be integrated in our portal.<br>
+			#003). Output will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic Eclipse knowledge, English</td>
 		<td></td>
 		<td></td>
@@ -593,7 +593,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[Screencast/ Video|project-ScreencastGerman]]</td>
 		<td>Create a German screencast or video demonstrating the general
 			functionality/ usage of JCrypTool (should be identical with #002).
-			This video will be integrated in our portal.<br>
+			Output will be integrated in our portal.<br>
 		<strong>Required knowledge:</strong> Basic Eclipse knowledge, German</td>
 		<td></td>
 		<td></td>
