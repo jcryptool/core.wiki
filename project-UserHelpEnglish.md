@@ -1,8 +1,9 @@
 #Project Ideas - User Help English
 
-Extend the English online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be identical with #042.
+The JCrypTool help, both crypto and user, is by far not complete. This task should extend the English online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be identical with #042.
 
 ##Required Features
+* English online help for JCrypTool functionality
 
 ##Optional Features
 

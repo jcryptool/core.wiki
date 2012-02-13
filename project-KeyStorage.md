@@ -4,6 +4,7 @@ Develop an alternate password storage for non-FlexiProvider algorithms. Explore 
 
 ##Required Features
 * Password storage solution for the JCrypTool platform
+* Use the Eclipse password store if possible
 
 ##Optional Features
 * German translation of GUI and help files
