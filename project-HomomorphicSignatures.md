@@ -3,6 +3,7 @@
 Homomorphic signatures for digital photographs.
 
 ##Required Features
+* Homomorphic signatures for digital photographs
 
 ##Optional Features
 * German translation of GUI and help files

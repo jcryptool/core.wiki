@@ -3,6 +3,7 @@
 New attack idea against symmetric ciphers.
 
 ##Required Features
+* Cube attack visualization
 
 ##Optional Features
 * German translation of GUI and help files

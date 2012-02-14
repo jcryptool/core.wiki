@@ -3,6 +3,7 @@
 Stream cipher visualization for education.
 
 ##Required Features
+* Stream cipher visualization
 
 ##Optional Features
 * German translation of GUI and help files

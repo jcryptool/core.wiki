@@ -3,6 +3,7 @@
 Implement and visualize the Rabin public key cipher (1979).
 
 ##Required Features
+* Visualization the Rabin public key cipher
 
 ##Optional Features
 * German translation of GUI and help files

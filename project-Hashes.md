@@ -3,7 +3,8 @@
 Visualize hash sensitivity analogue to CrypTool 1.
 
 ##Required Features
-* Functionality available in CrypTool 1
+* Visualization of hash sensitivity
+* Functionality must be analogue CrypTool 1
 
 ##Optional Features
 * German translation of GUI and help files

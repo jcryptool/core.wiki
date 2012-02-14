@@ -1,8 +1,9 @@
-#Project Ideas - Comprehensive LFSR Builder (Analysis)
+#Project Ideas - Comprehensive LFSR Builder (Visualization)
 
 Implement and visualize the analysis of LFSR algorithms.
 
 ##Required Features
+* Visualization of the analysis of LFSR algorithms
 
 ##Optional Features
 * German translation of GUI and help files

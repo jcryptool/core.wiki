@@ -3,6 +3,7 @@
 Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).
 
 ##Required Features
+* Visualization of the knapsack problem
 
 ##Optional Features
 * German translation of GUI and help files

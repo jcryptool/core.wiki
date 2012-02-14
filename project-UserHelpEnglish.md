@@ -6,8 +6,10 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 * English online help for JCrypTool functionality
 
 ##Optional Features
+* Explanation of used cryptography expression in the crypto guide
 
 ##Out of Scope
+* Developers guide in online help
 
 ##Required Knowledge
 * Broad cryptographic knowledge

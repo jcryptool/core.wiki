@@ -3,6 +3,7 @@
 A visualization of Huffman codes.
 
 ##Required Features
+* Visualization of Huffman codes
 
 ##Optional Features
 * German translation of GUI and help files

@@ -3,6 +3,7 @@
 A demonstration of the S/MIME standard for secure e-mail.
 
 ##Required Features
+* Visualization of the S/MIME standard for secure e-mail.
 
 ##Optional Features
 * German translation of GUI and help files
