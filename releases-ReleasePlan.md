@@ -147,4 +147,4 @@ Final release candidate.
 * Completed Online Help/ context help in German and English
 * Bugfixes and minor feature updates
 
-**Based on Eclipse 3.7.1. Each core plug-in will have 0.9.7 as version information.**
+**Based on Eclipse 3.7.2. Each core plug-in will have 0.9.7 as version information.**
