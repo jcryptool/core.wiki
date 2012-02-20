@@ -610,10 +610,47 @@ More information is available behind the link in the **Title** column (if availa
 			select a mark for JCrypTool. Besides that it should be possible to
 			submit a bug report (including a stack trace) with the same
 			functionality.<br>
-		<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
-			RCP) developer skills, English</td>
+			<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
+				RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
 		<td>idea</td>
+	</tr>
+	<tr>
+		<td>007</td>
+		<td>[[Eclipse e4 Migration Test|project-EclipseE4]]</td>
+		<td>Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.2 milestone
+			or release candidate available). Document all changes required to make JCrypTool compile and
+			run under the new Eclipse version.<br>
+			<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
+				RCP) developer skills, English</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+	</tr>
+	<tr>
+		<td>008</td>
+		<td>[[Hudson Build Process|project-Hudson]]</td>
+		<td>Set up and document the complete JCrypTool build process on Hudson using the existing
+			Maven/ Tycho configuration.<br>
+			<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
+				RCP) developer skills, good Hudson knowledge, good Maven/ Tycho knowledge, English</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+	</tr>
+	<tr>
+		<td>009</td>
+		<td>[[Automatic Update Check|project-UpdateCheck]]</td>
+		<td>Configure the JCrypTool update manager to check for updates once a month.<br>
+			<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
+				RCP) developer skills, English</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+	</tr>
 </table>
