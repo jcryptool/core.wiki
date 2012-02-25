@@ -11,7 +11,7 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 ##Optional Features
 * German translation of GUI and help files
 * Cheat Sheet updates
-* Update to the latest [Apache XML Security (Santuario)](http://santuario.apache.org) library
+* Update to the latest [Apache XML Security (Santuario)](http://santuario.apache.org) library 1.5.1
 
 ##Out of Scope
 
