@@ -529,8 +529,8 @@ More information is available behind the link in the **Title** column (if availa
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>10/2011</td>
-		<td>05/2012</td>
-		<td>active</td>
+		<td>02/2012</td>
+		<td>finished</td>
     </tr>
 </table>
 
