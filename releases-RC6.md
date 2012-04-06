@@ -8,11 +8,12 @@ This final release candidate completes different features and fixes known bugs. 
 
 ##New or Enhanced Features
 ###Core
-* Update plug-in dependencies to Eclipse 3.7.2 (24)
+* Update plug-in dependencies to Eclipse 3.7.2 (Issue #24)
 
 ###Plug-ins
 
 ##Bugfixes
 ###Core
+* Help key F1 not working (Issue #25)
 
 ###Plug-ins
