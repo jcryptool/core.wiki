@@ -9,6 +9,7 @@ This final release candidate completes different features and fixes known bugs. 
 ##New or Enhanced Features
 ###Core
 * Update plug-in dependencies to Eclipse 3.7.2 (Issue #24)
+* Update BouncyCastle to 1.47 (Issue #26)
 
 ###Plug-ins
 
