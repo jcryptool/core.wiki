@@ -2,7 +2,7 @@
 
 Our wiki contains helpful and important information for **JCrypTool Core** and **JCrypTool Crypto** developers and can be filled with information by any project member. End-users interested in learning and using cryptography inside JCrypTool will find more helpful information in the JCrypTool help included in every release.
 
-Don't forget to have a look at our presentation [Getting started with JCrypTool](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true). This presentation is intended for new users and for developers who want to create their own crypto plug-ins for JCrypTool.
+Don't forget to have a look at our presentation [Getting started with JCrypTool](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true) (PDF). This presentation is intended for new users and for developers who want to create their own crypto plug-ins for JCrypTool.
 
 **Need more help?** Visit us in our IRC channel **#jcryptool** on [freenode](http://freenode.net). Or join the [JCrypTool Users Group](http://groups.google.com/group/jcryptool-users) or [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers). We will be happy to assist you with any problem or question you might have!
 
