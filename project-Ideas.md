@@ -653,4 +653,15 @@ More information is available behind the link in the **Title** column (if availa
 		<td></td>
 		<td>idea</td>
 	</tr>
+	<tr>
+		<td>010</td>
+		<td>[[Automatic Tests|project-AutomaticTests]]</td>
+		<td>Explore Eclipse Jubula and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.<br>
+			<strong>Required knowledge:</strong> Good Java and Eclipse (plug-in,
+				RCP) developer skills, English</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+	</tr>
 </table>
