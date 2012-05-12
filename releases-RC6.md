@@ -2,7 +2,7 @@
 
 **Release version:** Release Candidate 6 (version 0.9.7)
 
-**Release date:** May xx, 2012
+**Release date:** June xx, 2012
 
 This final release candidate completes different features and fixes known bugs. End user documentation (online help) is updated and finalized to match the usage of our latest release candidate.
 
