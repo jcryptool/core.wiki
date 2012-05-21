@@ -8,13 +8,19 @@ This final release candidate completes different features and fixes known bugs. 
 
 ##New or Enhanced Features
 ###Core
-* Update plug-in dependencies to Eclipse 3.7.2 (Issue #24)
-* Update BouncyCastle to 1.47 (Issue #26)
+* Update plug-in dependencies to Eclipse 3.7.2 (issue #24)
+* Update BouncyCastle to 1.47 (issue #26)
+* Rename the FlexiProvider perspective to Functional (issue #29)
+* FlexiProvider: Update to the the 1.7.0p4 release (issue #31)
 
 ###Plug-ins
+* Transposition analysis: UI changes (issue #28)
 
 ##Bugfixes
 ###Core
-* Help key F1 not working (Issue #25)
+* Help key F1 not working (issue #25)
+* Actions view table shows wrong entries (issue #30)
 
 ###Plug-ins
+* Multipartite Key Exchange - Exception with Broadcast PK(i)(issue #17)
+* Sudoku-Solver: German translation missing (issue #22)
