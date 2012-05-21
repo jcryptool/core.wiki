@@ -22,5 +22,5 @@ This final release candidate completes different features and fixes known bugs. 
 * Actions view table shows wrong entries (issue #30)
 
 ###Plug-ins
-* Multipartite Key Exchange - Exception with Broadcast PK(i)(issue #17)
+* Multipartite Key Exchange - Exception with Broadcast PK(i) (issue #17)
 * Sudoku-Solver: German translation missing (issue #22)
