@@ -8,6 +8,8 @@ This final release candidate completes different features and fixes known bugs. 
 
 ##New or Enhanced Features
 ###Core
+* FlexiProvider: Operations view with default entries (issue #13)
+* FlexiProvider: Provide an easier way to start the execution (issue #16)
 * Update plug-in dependencies to Eclipse 3.7.2 (issue #24)
 * Update BouncyCastle to 1.47 (issue #26)
 * Rename the FlexiProvider perspective to Functional (issue #29)
