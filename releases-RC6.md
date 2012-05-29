@@ -26,3 +26,4 @@ This final release candidate completes different features and fixes known bugs. 
 ###Plug-ins
 * Multipartite Key Exchange - Exception with Broadcast PK(i) (issue #17)
 * Sudoku-Solver: German translation missing (issue #22)
+* Ant Colony Optimization: Buttons remain disabled after completion (issue #29)
