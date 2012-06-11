@@ -16,6 +16,7 @@ This final release candidate completes different features and fixes known bugs. 
 * FlexiProvider: Update to the the 1.7.0p4 release (issue #31)
 
 ###Plug-ins
+* XML Security: Update to latest Santuario release 1.5.2 (issue #26)
 * Transposition analysis: UI changes (issue #28)
 
 ##Bugfixes

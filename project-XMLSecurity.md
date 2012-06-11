@@ -1,6 +1,6 @@
 #Project Ideas - XML Security (Algorithm)
 
-Integrate the complete XML Security Tools plug-ins into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool. The plug-in is already partially integrated in JCrypTool. Sources are included in our crypto repository, containing _org.jcryptool.crypto.xml_ in the projects' name.
+Integrate the complete XML Security Tools plug-ins into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool. The plug-in is already partially integrated in JCrypTool. Sources are included in our crypto repository, containing _org.jcryptool.crypto.xml_ in the project's name.
 
 ##Required Features
 * Integration of all XML Security wizards into the JCrypTool cryptographic extension points
@@ -11,7 +11,6 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 ##Optional Features
 * German translation of GUI and help files
 * Cheat Sheet updates
-* Update to the latest [Apache XML Security (Santuario)](http://santuario.apache.org) library 1.5.1
 
 ##Out of Scope
 
