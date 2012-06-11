@@ -4,7 +4,7 @@ Most of our developers help is available in the JCrypTool online help (in Englis
 
 ##Getting Started
 * [[Getting started as a JCrypTool Developer|doc-GettingStarted]]
-* [[Guideline for Designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines_1.0.0.pdf?raw=true]] (PDF)
+* [[Guideline for Designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
 
 ##Development
 * [[Plug-ins|doc-Plugins]]
