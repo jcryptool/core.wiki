@@ -13,7 +13,7 @@ This final release candidate completes different features and fixes known bugs. 
 * Update plug-in dependencies to Eclipse 3.7.2 (issue #24)
 * Update BouncyCastle to 1.47 (issue #26)
 * Rename the FlexiProvider perspective to Functional (issue #29)
-* FlexiProvider: Update to the the 1.7.0p4 release (issue #31)
+* FlexiProvider: Update to the the 1.7.0p5 release (issue #34)
 
 ###Plug-ins
 * XML Security: Update to latest Santuario release 1.5.2 (issue #26)
