@@ -23,6 +23,7 @@ This final release candidate completes different features and fixes known bugs. 
 ###Core
 * Help key F1 not working (issue #25)
 * Actions view table shows wrong entries (issue #30)
+* FlexiProvider: Decryption fails after successful encryption (issue #33)
 
 ###Plug-ins
 * Multipartite Key Exchange - Exception with Broadcast PK(i) (issue #17)
