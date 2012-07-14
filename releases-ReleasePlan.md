@@ -141,7 +141,7 @@ Maintenance release for RC5 with the new update site URL.
 
 **Based on Eclipse 3.7.1. Each core plug-in will have 0.9.6 as version information.**
 
-##Release Candidate 6 (scheduled for July 15th, 2012)
+##Release Candidate 6 (released July 15th, 2012)
 Final release candidate.
 
 * Completed Online Help/ context help in German and English
