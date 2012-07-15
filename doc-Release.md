@@ -17,5 +17,7 @@ _(-a tag name, -m message, add e.g. 6790f72 as commit hash to tag a specific ver
 `git push --tags`
 
 To delete a wrong tag
+
 `git tag -d RC5` _(deletes the tag in the local repository)_
+
 `git push origin :refs/tags/RC5` _(deletes the tag in the remote repository)_
