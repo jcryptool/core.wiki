@@ -7,8 +7,8 @@ Keep in mind that JCrypTool actually consists of two Git repositories: The **Cor
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
 * A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 1.6 or newer.
-* [Eclipse Indigo](http://www.eclipse.org) - download the **Eclipse Classic** or **Eclipse for RCP and RAP Developers** package (other packages are not suitable for plug-in development without downloading additional plug-ins) in version 3.7.x.
-* The **EGit/JGit** plug-in, which you can install with the update manager via the Indigo update site.
+* [Eclipse Juno](http://www.eclipse.org) - download the **Eclipse Classic** or **Eclipse for RCP and RAP Developers** package (other packages are not suitable for plug-in development without downloading additional plug-ins) in version 4.2.x.
+* The **EGit/JGit** plug-in, which you can install with the update manager via the Juno update site.
 
 Install the Java Runtime, Eclipse and the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|doc-PlugIns]] we do recommend.
 
@@ -89,7 +89,7 @@ Repeat these steps exactly for one of the **crypto** repository projects (like *
 ![Configuring push to upstream](images/configure_push_to_upstream.png)
 ##Setting up a target platform
 At this point, JCrypTool might already work/run in your environment. However, we strongly recommend setting up a target platform. This optional process requires only some manual steps.
-In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Indigo Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
+In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
 
 1. Open the **jcryptool.target** file in the **org.jcryptool.releng** project. This will take some time since all our target plug-ins must be resolved first.
 2. After all plug-ins are resolved (see the progress indicator in the lower right), simply click the **Set as Target Platform** link in the upper right. This again will take some time.
