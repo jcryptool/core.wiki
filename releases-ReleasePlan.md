@@ -148,3 +148,8 @@ Final release candidate.
 * Bugfixes and minor feature updates
 
 **Based on Eclipse 3.7.2. Each core plug-in will have 0.9.7 as version information.**
+
+##Final 1.0.0 (scheduled for December 2012)
+First stable release 1.0.0.
+
+**Based on Eclipse 3.7.2. Each core plug-in will have 1.0.0 as version information.**
