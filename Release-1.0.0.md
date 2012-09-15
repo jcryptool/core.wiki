@@ -5,7 +5,13 @@
 **Release date:** 
 
 ##Requirements
-In order to be a part of JCrypTool 1.0.0, a plug-in must provide a German and an English GUI, as well as German and English online help. See the complete [crypto plug-in list](Releases-1.0.0-Crypto-Plug-ins).
+In order to be a part of JCrypTool 1.0.0, a plug-in must fulfill the following requirements:
+* German and English GUI
+* German and English help
+* German and English context sensitive help is optional but strongly recommended
+* And of course no critical bugs. 
+
+This [crypto plug-in list](list) shows the plug-ins **not** fulfilling the requirements.
 
 ##New or Enhanced Features
 ###Core
