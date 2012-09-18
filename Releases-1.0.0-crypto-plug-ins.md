@@ -2,7 +2,6 @@ The following plug-ins do not fulfill the requirements to participate in version
 
 * SPA against RSA (German translation missing, no German help)
 * Multipartite Key Exchange (German translation missing, no German help)
-* DES (German translation missing)
 * Vigenere (English translation missing, no help)
 * Sudoku (no help)
 * Viterbi (no help)
