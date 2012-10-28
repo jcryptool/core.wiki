@@ -6,6 +6,7 @@ Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line: _set MAV
 ## Linux/ OS X
 Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line: _export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"_
 
+## Start the build
 Now open the parent directory in your command line and execute **mvn clean package** to build the release. All generated artifacts will be stored in **core/org.jcryptool.repository/target/products**.
 
 # Creating the zip Files
