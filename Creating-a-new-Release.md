@@ -1,5 +1,10 @@
 # Eclipse Tycho Build
-The main pom file to generate a release is located in parent folder in the org.jcryptool.repository project. This file generates the releases for all platforms using Maven (version 3.x is required). Before starting the build, you need to setup Maven once by increasing the heap size. On Windows, open the **mvn.bat** file and add the following line: _set MAVEN_OPTS=-Xmx512m_ On Linux/ OS X, this file is named **mvn.sh**; add _export MAVEN_OPTS=-Xmx512m_ to this file.
+The main pom file to generate a release is located in parent folder in the org.jcryptool.repository project. This file generates the releases for all platforms using Maven (version 3.x is required). Before starting the build, you need to setup Maven once by increasing the heap size. 
+## Windows
+Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line: _set MAVEN_OPTS=-Xmx512m -XX:MaxPermSize=128m_ 
+
+## Linux/ OS X
+Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line: _export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"_
 
 Now open the parent directory in your command line and execute **mvn clean package** to build the release. All generated artifacts will be stored in **core/org.jcryptool.repository/target/products**.
 
