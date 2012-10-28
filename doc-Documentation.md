@@ -9,7 +9,7 @@ Most of our developers help is available in the JCrypTool online help (in Englis
 
 ##Development
 * [[Plug-ins|doc-Plugins]]
-* [[Preparing a release|Creating-a-new-Release]]
+* [[Creating a new release|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|doc-RuntimeLanguage]]
 
 ##Coding Conventions
