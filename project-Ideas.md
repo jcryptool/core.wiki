@@ -586,10 +586,10 @@ More information is available behind the link in the **Title** column (if availa
 		<td>Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.<br>
 		<strong>Required knowledge:</strong> Good Java and Eclipse (plug-in,
 			RCP) developer skills, English</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
+		<td>Anatoli Barski</td>
+		<td>11/2012</td>
+		<td>11/2012</td>
+		<td>finished</td>
 	</tr>
 	<tr>
 		<td>005</td>
