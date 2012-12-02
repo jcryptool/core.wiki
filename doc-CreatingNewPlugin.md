@@ -1,10 +1,17 @@
 #Creating a new Plug-in
 
+##Creating a new plug-in project
+Any JCrypTool plug-in starts as a normal Eclipse plug-in project. This is the case for both, crypto and non-crypto plug-ins. Use the Eclipse wizards and tools to get started with a new plug-in. Do **not** copy an existing plug-in, this creates a total mess and requires too much refactoring. Start with a fresh project for every plug-in.
+
+The only difference between Eclipse and JCrypTool plug-ins are the extension points a crypto plug-in has to use. Have a look at the JCrypTool online help for a description of our extension points. And have a look at other plug-ins in the same category (like Visuals) on their implementation.
+
+##Adding the new plug-in to JCrypTool
 After creating a new (crypto) plug-in, this plug-in must be added to one of our features in order to be shipped with the next JCrypTool release. Simply open the feature.xml of the corresponding feature (all feature projects end with *.feature*), switch to the Plug-ins tab and use the *Add...* button to add your feature. In case your plug-in has a dependency on another new plug-in (like a supporting third party library), this plug-in must be added in the same way to the same feature.
 
-This does ship your plug-in with the next release. However, it does not update your runtime configuration (your plug-in is therefore not available when you launch your local JCrypTool version via the run menu in Eclipse). You need to update your run menu configuration and add your plug-in manually:
+##Updating your run configuration
+Adding the plug-in to the feature does ship your plug-in with the next release. However, it does not update your runtime configuration. Your plug-in is therefore not available when you launch your local JCrypTool version via the run menu in Eclipse. You need to update your run menu configuration and add your plug-in manually:
 
-1. open your *Run Configurations* dialog and select the JCrypTool entry
-2. switch to the *Plug-ins* tab
-3. look for your plug-in in the *Workspace* section and select the checkbox
-4. click on the *Apply* button and *Run* your local JCrypTool
+1. Open your *Run Configurations* dialog and select the JCrypTool entry
+2. Switch to the *Plug-ins* tab
+3. Look for your plug-in in the *Workspace* section and select the checkbox
+4. Click on the *Apply* button and *Run* your local JCrypTool
