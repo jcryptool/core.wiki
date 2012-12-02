@@ -10,7 +10,7 @@ Which repositories you do need to clone depends on the kind of development you h
 * In case you want to improve an existing crypto plug-in simply fork the Crypto repository and develop against this fork. Send a pull request when you are done, we will check and integrate your chances afterwards.
 * In case you are developing a new crypto plug-in you will not receive write access to our repositories. Simply clone them read-only and push your new plug-in to your own GitHub repository. We will integrate this project into our crypto repository when you are done.
 
-In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](http://help.github.com/) first.
+In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](https://help.github.com/) first.
 
 ##Prerequisites
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
@@ -115,6 +115,7 @@ Open the file **jcryptool.product** file located in the **org.jcryptool.reposito
 JCrypTool will be launched in the language defined in your operating systems regional settings. Follow the instructions provided [[here|doc-RuntimeLanguage]] to switch the active language.
 
 **Important:** From time to time, new plug-ins or features will be added to the default JCrypTool configuration. After checking out those projects and/ or updating the corresponding features, you must use the **Launch an Eclipse application** link again to update your run entry configuration (otherwise the projects will be available in your workspace but won't be available during JCrypTool runtime). Remember to click the **Add required plug-ins** button after that.
+
 ##Resources
 JCrypTool development requires Java, Eclipse and Git knowledge. Use the following pages which provide additional information which we do not cover in the JCrypTool developers' documentation.
 
