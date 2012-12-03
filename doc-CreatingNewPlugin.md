@@ -5,6 +5,8 @@ Any JCrypTool plug-in starts as a normal Eclipse plug-in project. This is the ca
 
 The only difference between Eclipse and JCrypTool plug-ins are the extension points a crypto plug-in has to use. Have a look at the JCrypTool online help for a description of our extension points. And have a look at other plug-ins in the same category (like Visuals) on their implementation.
 
+**Please check your build.properties before pushing your sources. All resources, like images, icons, help files, must be added manually to the binary build section. If you don't do this, the files will be missing in the binary build. You can easily test the completeness by exporting the complete JCrypTool product.**
+
 ##Adding the new plug-in to JCrypTool
 After creating a new (crypto) plug-in, this plug-in must be added to one of our features in order to be shipped with the next JCrypTool release. Simply open the feature.xml of the corresponding feature (all feature projects end with *.feature*), switch to the Plug-ins tab and use the *Add...* button to add your feature. In case your plug-in has a dependency on another new plug-in (like a supporting third party library), this plug-in must be added in the same way to the same feature.
 
