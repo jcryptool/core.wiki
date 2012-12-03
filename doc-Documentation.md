@@ -8,7 +8,7 @@ Most of our developers help is available in the JCrypTool online help (in Englis
 * [[Guideline for Designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
 
 ##Development
-* [[Plug-ins|doc-Plugins]]
+* [[Recommended plug-ins for JCrypTool development|doc-Plugins]]
 * [[Creating a new release|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|doc-RuntimeLanguage]]
 
