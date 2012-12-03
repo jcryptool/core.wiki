@@ -4,7 +4,7 @@ Our wiki contains the latest and most important information for **JCrypTool Core
 
 Don't forget to have a look at our presentation [Getting started with JCrypTool](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true) (PDF). This presentation is intended for new users and for developers who want to create their own crypto plug-ins for JCrypTool.
 
-**Need more help?** Visit us in our IRC channel **#jcryptool** on [freenode](http://freenode.net). Or join the [JCrypTool Users Group](http://groups.google.com/group/jcryptool-users) or [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers). We will be happy to assist you with any problem or question you might have!
+**Need more help?** Visit us in our IRC channel **#jcryptool** on [freenode](http://freenode.net). Or join the [JCrypTool Users Group](http://groups.google.com/group/jcryptool-users) or [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) (our preferred way of communication). We will be happy to assist you with any problem or question you might have!
 
 ## Project Ideas
 Interested in developing a plug-in for JCrypTool and in becoming a part of the growing JCrypTool community? Have a look at our [[Project Ideas|project-Ideas]] page to see what's already going and where we are looking for help.
