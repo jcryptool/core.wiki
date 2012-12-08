@@ -15,14 +15,18 @@ This [crypto plug-in list](Releases-1.0.0-Crypto-Plug-ins) shows the plug-ins **
 
 ##New or Enhanced Features
 ###Core
-* 
+* Show help via F1 on active menu item (27)
+* Replace the currently used HEX editor with the Eclipse Hex Editor Plugin (37)
 
 ###Plug-ins
 * 
 
 ##Bugfixes
 ###Core
-*
+* Usefull names for online help bookmarks (36)
 
 ###Plug-ins
-*
+* Ant Colony Optimization: Add online help (English) (54)
+* Chinese Remainder Theorem: F1 does not link to the existing help pages (55)
+* Extended Euclidean: Help updates (59)
+* Kleptography: Help not linked via F1 (61)
