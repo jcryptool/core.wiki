@@ -532,6 +532,17 @@ More information is available behind the link in the **Title** column (if availa
 		<td>02/2012</td>
 		<td>finished</td>
     </tr>
+	<tr>
+		<td>045</td>
+		<td>Prime number functionality</td>
+		<td>Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, ...<br>
+		<strong>Required knowledge:</strong> broad cryptographic knowledge,
+			basic Eclipse (plug-in, RCP) developer skills, English/ German</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+    </tr>
 </table>
 
 ##Non-crypto related ideas
