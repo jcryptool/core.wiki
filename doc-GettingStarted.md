@@ -90,7 +90,7 @@ From time to time, new projects are added to our repository. In this case you sh
 **At this point ignore any warning in the feature projects org.jcryptool.core.dependencies.feature and org.jcryptool.core.dependencies.nl_de.feature. We will fix that later.**
 
 ##Updating the push to upstream configuration for EGit 1.0
-**This part is only required for EGit 1.0 users. We strongly recommend to always use the latest EGit version, which does not require the following steps.**
+**This part is only required for EGit 1.0 users. We strongly recommend to always use the latest EGit version, which does not require the following configuration.**
 
 EGit 1.0 pushes all branches, included all local branches, by default when there is no explicit push to upstream configuration. To avoid that, you must update your push to upstream configuration individually for both (**core and crypto**) repositories.
 
