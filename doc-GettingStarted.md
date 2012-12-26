@@ -4,13 +4,13 @@ This introduction is intended for new JCrypTool developers who need to set up th
 
 Keep in mind that JCrypTool actually consists of two Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) provided in this repository are required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided there are not required to run the JCrypTool platform, but they do provide useful samples you can use for your crypto plug-in development.
 
-Which repositories you do need to clone depends on the kind of development you have in mind:
+**Which repositories you do need to clone depends on the kind of development you have in mind:**
 
 * In case you are a qualified member of the JCrypTool Core or Crypto team, you need to clone both repositories. 
-* In case you want to improve an existing crypto plug-in simply fork the Crypto repository and develop against this fork. Send a pull request when you are done, we will check and integrate your chances afterwards.
-* In case you are developing a new crypto plug-in you will not receive write access to our repositories. Simply clone them read-only and push your new plug-in to your own GitHub repository. We will integrate this project into our crypto repository when you are done.
+* In case you want to improve an existing crypto plug-in simply clone the Core repository and fork the Crypto repository and develop against this fork. Send a pull request when you are done, we will check and integrate your changes afterwards.
+* In case you are developing a new crypto plug-in you will not need nor receive write access to our repositories. Simply clone both repositories read-only and push your new plug-in to your own GitHub repository. If you want, we will integrate this project into our crypto repository when you are done.
 
-In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](https://help.github.com/) first.
+In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](https://help.github.com/) first and contact the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers).
 
 ##Prerequisites
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
@@ -28,6 +28,7 @@ Install the Java Runtime, Eclipse and the EGit plug-in. No other plug-ins are re
 JCrypTool is developed on different platforms. It is important that all platforms use a common workspace encoding: which is **UTF-8**. Since this is not the Eclipse default you need to change this right away once for your workspace. Open the Eclipse **Preferences** and look for the **Workspace** page in the **General** section. Locate the **Text file encoding** group, select **Other** and choose **UTF-8** in the drop down box. Leave the preferences (click on **OK**).
 
 ![Setting up the workspace encoding](images/setup_workspace_encoding.png)
+
 ##Obtaining the JCrypTool sources
 As JCrypTool actually consists of two projects, we do have two different repositories as well: JCrypTool Core and JCrypTool Crypto. Both offer anonymous read access. When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace.
 
@@ -87,7 +88,10 @@ When you are done you should check your workspace: a yellow exclamation mark in 
 From time to time, new projects are added to our repository. In this case you should simply repeat the import projects steps described above to import the new projects.
 
 **At this point ignore any warning in the feature projects org.jcryptool.core.dependencies.feature and org.jcryptool.core.dependencies.nl_de.feature. We will fix that later.**
-##Updating the push to upstream configuration
+
+##Updating the push to upstream configuration for EGit 1.0
+**This part is only required for EGit 1.0 users. We strongly recommend to always use the latest EGit version, which does not require the following steps.**
+
 EGit 1.0 pushes all branches, included all local branches, by default when there is no explicit push to upstream configuration. To avoid that, you must update your push to upstream configuration individually for both (**core and crypto**) repositories.
 
 To do that, right click on one of the projects residing in the **core** repository (like *org.jcryptool.core*) in the *Package Explorer*. Choose **Team - Remote - Configure Push to Upstream...**. A dialog opens. Click **Advanced** in the **Ref mapping** section at the bottom to make the **Edit (Advanced)** button visible. Click this button and wait for the dialog to initialize. Simply select **master [branch]** in the first drop down box **Source ref** at the top. This automatically updates the **Destination ref** drop down box with **refs/heads/master.** Click the **Add spec** button next to this drop down box, then **Finish** and finally **Save** to close the other dialog as well.
@@ -95,6 +99,7 @@ To do that, right click on one of the projects residing in the **core** reposito
 Repeat these steps exactly for one of the **crypto** repository projects (like *org.jcryptool.analysis*).
 
 ![Configuring push to upstream](images/configure_push_to_upstream.png)
+
 ##Setting up a target platform
 At this point, JCrypTool might already work/run in your environment. However, we strongly recommend setting up a target platform. This setup process requires only some manual steps. It is optional when you are using Eclipse 3.7.x as IDE, but is required with all other Eclipse versions.
 In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
