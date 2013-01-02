@@ -20,7 +20,7 @@ New JCrypTool developers must pay attention to the following pages (in addition 
 * [[Guideline for designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
 
 ## Experienced Developers
-Experienced JCrypTool developers may be interested in the following pages listed in our [[Documentation|doc-Documentation]] category:
+Experienced JCrypTool developers may be interested in the following pages listed in our [[Documentation|Documentation]] category:
 
 * [[Recommended plug-ins for JCrypTool development|Recommended-plug-ins-for-JCrypTool-development]]
 * [[Creating a new release|Creating-a-new-Release]]
