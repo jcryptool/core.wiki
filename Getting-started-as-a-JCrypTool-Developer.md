@@ -115,7 +115,7 @@ Open the file **jcryptool.product** file located in the **org.jcryptool.reposito
 
 **This first run might stop with an error message.** To fix this, open the run menu and select the created run menu entry (normally named **jcryptool.product**). Switch to the **Plug-ins**  tab and click the **Add required plug-ins** button. This will add the platform dependent plug-ins to your configuration. This step is only required the first time.
 
-JCrypTool will be launched in the language defined in your operating systems regional settings. Follow the instructions provided [[here|doc-RuntimeLanguage]] to switch the active language.
+JCrypTool will be launched in the language defined in your operating systems regional settings. Follow the instructions provided [[here|Changing-the-JCrypTool-Runtime-Language]] to switch the active language.
 
 **Important:** From time to time, new plug-ins or features will be added to the default JCrypTool configuration. After checking out those projects and/ or updating the corresponding features, you must use the **Launch an Eclipse application** link again to update your run entry configuration (otherwise the projects will be available in your workspace but won't be available during JCrypTool runtime). Remember to click the **Add required plug-ins** button after that.
 
