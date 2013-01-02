@@ -1,4 +1,4 @@
-This list contains some recommendations for plug-ins we are using to develop JCrypTool. All those plug-ins are optional, feel free to use others.
+This list contains some recommendations for plug-ins we are using to develop JCrypTool. All plug-ins here are optional, feel free to use them or others.
 
 ##Code Checker
 [Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for configurable violations. You should use our [Checkstyle](https://raw.github.com/jcryptool/doc/master/Development/JCrypTool-Checkstyle.xml) configuration. Right click and save this file to your disk or clone our [doc](https://github.com/jcryptool/doc) repository.
