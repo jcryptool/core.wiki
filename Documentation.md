@@ -10,6 +10,6 @@ Most of our developer help is only available in the JCrypTool online help (Engli
 * [[Creating a new release|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|doc-RuntimeLanguage]]
 
-##Coding Conventions
+##Coding Conventions (external links)
 * [Eclipse Development Conventions and Guidelines](http://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines)
 * [Code Conventions for Java](http://www.oracle.com/technetwork/java/codeconv-138413.html)
