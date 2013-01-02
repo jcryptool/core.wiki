@@ -1,5 +1,3 @@
-# Changing the JCrypTool Runtime Language
-
 JCrypTool is automatically launched in the language defined in your operating systems regional settings. We recommend creating specialized runtime menu entries for both languages, English and German. 
 
 Doing this is easy: launch JCrypTool as described in the [[Getting started as a JCrypTool Developer|doc-GettingStarted]] guide one time. This creates the initial run menu entry. 
