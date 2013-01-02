@@ -1,5 +1,3 @@
-#Recommended plug-ins for JCrypTool development
-
 This list contains some recommendations for plug-ins we are using to develop JCrypTool. All those plug-ins are optional, feel free to use others.
 
 ##Code Checker
