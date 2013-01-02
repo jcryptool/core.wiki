@@ -1,5 +1,3 @@
-#Creating a new Plug-in
-
 ##Creating a new plug-in project
 Any JCrypTool plug-in starts as a normal Eclipse plug-in project. This is the case for both, crypto and non-crypto plug-ins. Use the Eclipse wizards and tools to get started with a new plug-in. Do **not** copy an existing plug-in, this creates a total mess and requires too much refactoring. Start with a fresh project for every plug-in.
 
