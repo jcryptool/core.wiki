@@ -1,5 +1,3 @@
-#Getting started as a JCrypTool Developer
-
 This introduction is intended for new JCrypTool developers who need to set up their development environment and their workspace for the first time. In order to get you started as easy and fast as possible, please follow these instructions carefully.
 
 Keep in mind that JCrypTool actually consists of two Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) provided in this repository are required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided there are not required to run the JCrypTool platform, but they do provide useful samples you can use for your crypto plug-in development.
