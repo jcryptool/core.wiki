@@ -23,6 +23,7 @@ This [crypto plug-in list](Releases-1.0.0-Crypto-Plug-ins) shows the plug-ins **
 
 ##Bugfixes
 ###Core
+* McEliece with the default key parameters checked doesn't work (3)
 * Functional perspective: key pair export fails (32)
 * Usefull names for online help bookmarks (36)
 
