@@ -1,6 +1,6 @@
 This introduction is intended for new JCrypTool developers who need to set up their development environment and their workspace for the first time. In order to get you started as easy and fast as possible, please follow these instructions carefully.
 
-Keep in mind that JCrypTool actually consists of two Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) provided in this repository are required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided there are not required to run the JCrypTool platform, but they do provide useful samples you can use for your crypto plug-in development.
+Keep in mind that JCrypTool actually consists of three Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) provided in this repository are required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided there are not required to run the JCrypTool platform, but they do provide useful samples you can use for your crypto plug-in development. The **Doc repository** is the third repository and somewhat special. It is not directly required for JCrypTool development. However, it does contain useful resources for your development work.
 
 **Which repositories you do need to clone depends on the kind of development you have in mind:**
 
@@ -102,14 +102,14 @@ Repeat these steps exactly for one of the **crypto** repository projects (like *
 At this point, JCrypTool might already work/run in your environment. However, we strongly recommend setting up a target platform. This setup process requires only some manual steps. It is optional when you are using Eclipse 3.7.x as IDE, but is required with all other Eclipse versions.
 In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
 
-1. Open the **jcryptool.target** file in the **org.jcryptool.releng** project. This will take some time since all our target plug-ins must be resolved first.
+1. Open the **jcryptool.target** file in the **org.jcryptool.product** project. This will take some time since all our target plug-ins must be resolved first.
 2. After all plug-ins are resolved (see the progress indicator in the lower right), simply click the **Set as Target Platform** link in the upper right. This again will take some time.
 
 ![Starting JCrypTool in your Eclipse environment (IDE)](images/setup_target_platform.png)
 
 At this point, no build errors should be left. The two features **org.jcryptool.core.dependencies.feature** and **org.jcryptool.core.dependencies.nl_de.feature** should be clear, no warnings left. Otherwise redo the first two steps from the list above.
 ##Starting JCrypTool in your Eclipse environment (IDE)
-Open the file **jcryptool.product** file located in the **org.jcryptool.repository** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
+Open the file **jcryptool.product** file located in the **org.jcryptool.product** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
 
 ![Setting up the product configuration](images/setup_product_configuration.png)
 
