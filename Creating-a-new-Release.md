@@ -1,5 +1,5 @@
-# Executing the automatic zip file release (Eclipse Tycho Build)
-The main pom file (parent pom) to generate a release is located in the **org.jcryptool.releng** project. This file generates the releases for all platforms using Maven (version 3.x is required).
+# Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)
+The main pom file (parent pom) to generate a release is located in the **org.jcryptool.releng** project. This file generates the releases for all platforms using Maven (version 3.x is required). Using this build automatically updates the release date in each property file.
 
 Before starting the build, you need to setup Maven once by increasing the heap size. 
 
@@ -10,7 +10,7 @@ Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line: _set MAV
 Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line: _export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"_
 
 ## Start the build
-Now open the **org.jcryptool.releng** directory in your command line and execute **mvn clean package** to build the release. All generated artifacts will be stored in **core/org.jcryptool.product/target/products**. The categorized p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
+Open the **org.jcryptool.releng** directory in your command line and execute **mvn clean package** to build the release. All generated artifacts will be stored in the **core/org.jcryptool.product/target/products** directory. These files are ready to ship. The categorized p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
 
 # Executing the manual zip file release (Eclipse PDE Build)
 The zip files must be generated with the export wizard called via the jcryptool.product file. Required platforms are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
