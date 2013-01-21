@@ -19,7 +19,7 @@ This [crypto plug-in list](Releases-1.0.0-Crypto-Plug-ins) shows the plug-ins **
 * Replace the currently used HEX editor with the Eclipse Hex Editor Plugin (37)
 
 ###Plug-ins
-* 
+* New visualization plug-in **Extended RSA** by Christoph Schnepf und Patrick Zillner
 
 ##Bugfixes
 ###Core
