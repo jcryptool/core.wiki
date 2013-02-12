@@ -420,10 +420,10 @@ More information is available behind the link in the **Title** column (if availa
 			visualize the generation process of a digital signature.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
+		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
+		<td>03/2013</td>
+		<td>08/2013</td>
+		<td>active</td>
 	</tr>
 	<tr>
 		<td>036</td>
