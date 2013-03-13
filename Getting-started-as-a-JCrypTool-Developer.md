@@ -6,7 +6,7 @@ Keep in mind that JCrypTool actually consists of three Git repositories: The **C
 
 * In case you are a **qualified member** of the JCrypTool Core or Crypto team, you need to clone both repositories. 
 * In case you want to **improve an existing core or crypto plug-in** simply fork both repositories and develop against this fork. Send a pull request when you are done, we will check and integrate your changes afterwards.
-* In case you are **developing a new crypto plug-in** you will not need nor receive write access to our repositories. Simply clone both repositories read-only and push your new plug-in to your own GitHub repository. If you want, we will integrate this project into our crypto repository when you are done.
+* In case you are **developing a new crypto plug-in** (e.g. in a university project) you will not need nor receive write access to our repositories. Simply clone both repositories read-only and push your new plug-in to your own GitHub repository. If you want, we will integrate this project into our crypto repository when you are done.
 
 In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](https://help.github.com/) first and contact the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) in case you do not find an answer there.
 
