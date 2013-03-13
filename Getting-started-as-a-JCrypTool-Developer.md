@@ -87,17 +87,6 @@ From time to time, new projects are added to our repository. In this case you sh
 
 **At this point ignore any warning in the feature projects org.jcryptool.core.dependencies.feature and org.jcryptool.core.dependencies.nl_de.feature. We will fix that later.**
 
-##Updating the push to upstream configuration for EGit 1.0
-**This part is only required for EGit 1.0 users. We strongly recommend to always use the latest EGit version, which does not require the following configuration.**
-
-EGit 1.0 pushes all branches, included all local branches, by default when there is no explicit push to upstream configuration. To avoid that, you must update your push to upstream configuration individually for both (**core and crypto**) repositories.
-
-To do that, right click on one of the projects residing in the **core** repository (like *org.jcryptool.core*) in the *Package Explorer*. Choose **Team - Remote - Configure Push to Upstream...**. A dialog opens. Click **Advanced** in the **Ref mapping** section at the bottom to make the **Edit (Advanced)** button visible. Click this button and wait for the dialog to initialize. Simply select **master [branch]** in the first drop down box **Source ref** at the top. This automatically updates the **Destination ref** drop down box with **refs/heads/master.** Click the **Add spec** button next to this drop down box, then **Finish** and finally **Save** to close the other dialog as well.
-
-Repeat these steps exactly for one of the **crypto** repository projects (like *org.jcryptool.analysis*).
-
-![Configuring push to upstream](images/configure_push_to_upstream.png)
-
 ##Setting up a target platform
 At this point, JCrypTool might already work/run in your environment. However, we strongly recommend setting up a target platform. This setup process requires only some manual steps. It is optional when you are using Eclipse 3.7.x as IDE, but is required with all other Eclipse versions.
 In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
