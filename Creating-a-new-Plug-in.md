@@ -8,10 +8,12 @@ The only difference between Eclipse and JCrypTool plug-ins are the extension poi
 ##Adding the new plug-in to JCrypTool
 After creating a new (crypto) plug-in, this plug-in must be added to one of our features in order to be shipped with the next JCrypTool release. Simply open the feature.xml of the corresponding feature (all feature projects end with *.feature*), switch to the Plug-ins tab and use the *Add...* button to add your feature. In case your plug-in has a dependency on another new plug-in (like a supporting third party library), this plug-in must be added in the same way to the same feature.
 
+**As a normal developer, you may not have write access to the JCrypTool repositories. Simply do not commit and push the changes done in the feature and use it only for your local builds.**
+
 ##Updating your run configuration
 Adding the plug-in to the feature does ship your plug-in with the next release. However, it does not update your runtime configuration. Your plug-in is therefore not available when you launch your local JCrypTool version via the run menu in Eclipse. You need to update your run menu configuration and add your plug-in manually:
 
 1. Open your *Run Configurations* dialog and select the JCrypTool entry
 2. Switch to the *Plug-ins* tab
-3. Look for your plug-in in the *Workspace* section and select the checkbox
+3. Look for your plug-in in the *Workspace* section and select the checkbox (repeat this with any new plug-in you have created, like dependencies)
 4. Click on the *Apply* button and *Run* your local JCrypTool
