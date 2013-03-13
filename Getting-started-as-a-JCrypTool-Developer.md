@@ -1,14 +1,14 @@
 This introduction is intended for new JCrypTool developers who need to set up their development environment and their workspace for the first time. In order to get you started as easy and fast as possible, please follow these instructions carefully.
 
-Keep in mind that JCrypTool actually consists of three Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) provided in this repository are required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided there are not required to run the JCrypTool platform, but they do provide useful samples you can use for your crypto plug-in development. The **Doc repository** is the third repository and somewhat special. It is not directly required for JCrypTool development. However, it does contain useful resources for your development work.
+Keep in mind that JCrypTool actually consists of three Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) contained in this repository are always required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided here are not required to run the JCrypTool platform, but they do provide useful samples and may give you some ideas. The **Doc repository** is the third repository. This repository is not directly required for JCrypTool development. However, it does contain useful resources for your development work.
 
-**Which repositories you do need to clone depends on the kind of development you have in mind:**
+**Which repositories you do need to clone or fork depends on the kind of development you have in mind. You will need your own GitHub user in any case.**
 
-* In case you are a qualified member of the JCrypTool Core or Crypto team, you need to clone both repositories. 
-* In case you want to improve an existing crypto plug-in simply clone the Core repository and fork the Crypto repository and develop against this fork. Send a pull request when you are done, we will check and integrate your changes afterwards.
-* In case you are developing a new crypto plug-in you will not need nor receive write access to our repositories. Simply clone both repositories read-only and push your new plug-in to your own GitHub repository. If you want, we will integrate this project into our crypto repository when you are done.
+* In case you are a **qualified member** of the JCrypTool Core or Crypto team, you need to clone both repositories. 
+* In case you want to **improve an existing core or crypto plug-in** simply fork both repositories and develop against this fork. Send a pull request when you are done, we will check and integrate your changes afterwards.
+* In case you are **developing a new crypto plug-in** you will not need nor receive write access to our repositories. Simply clone both repositories read-only and push your new plug-in to your own GitHub repository. If you want, we will integrate this project into our crypto repository when you are done.
 
-In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](https://help.github.com/) first and contact the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers).
+In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](https://help.github.com/) first and contact the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) in case you do not find an answer there.
 
 ##Prerequisites
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
