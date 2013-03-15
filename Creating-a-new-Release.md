@@ -15,15 +15,19 @@ Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line: _set MAV
 Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line: _export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"_
 
 ## Starting the build
-Open the **org.jcryptool.releng** directory in your command line and execute **mvn clean package** to build a normal release. 
+Open the **org.jcryptool.releng** directory in your terminal and execute **mvn clean package** to build a normal release for all supported platforms. This will take a while. 
 
-Execute **mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]** to sign all generated artifacts with the JCrypTool key. This key is not available in the GitHub repository.
+Execute **mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]** to build and sign all generated artifacts with the JCrypTool key. This key is not available in the GitHub repository.
 
-Signed or not, all generated artifacts will be stored in the **core/org.jcryptool.product/target/products** directory. These files are ready to ship. The categorized p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
+Signed or not, all generated artifacts will be stored in the **core/org.jcryptool.product/target/products** directory. These files are ready to ship. The categorized and therefore ready to ship p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
 
 # Executing the manual zip file release (Eclipse PDE Build)
 
-The zip files must be generated with the export wizard called via the **jcryptool.product** file. Required platforms are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
+This is the simple alternative in case you don't want to use the Maven Tycho build or want to generate the release for one platform only. The zip file(s) must be generated with the export wizard called via the **jcryptool.product** file. Simply open this file and click on the **Eclipse Product export wizard** link. 
+
+
+
+Required platforms are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
 
 ## Categorizing the update site
 The update site (the created repository folder) requires categorization after creating a manual release (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project. This categorizes the update site and updates two files in the repository project. Simply upload the folders contents to our webspace.
