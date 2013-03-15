@@ -1,8 +1,8 @@
 # Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)
 
-The preferred way of building a JCrypTool release is to use the Eclipse Tycho based build. The whole process takes some time (10 to 15 min, first time longer) but is as much automated as possible.
+The preferred way of building a JCrypTool release is to use the Eclipse Tycho based build ([Apache Maven](http://maven.apache.org/). The whole process takes some time (10 to 15 min, first time longer) but is as much automated as possible.
 
-The main pom file (parent pom) to generate a release is located in the **org.jcryptool.releng** project. This file generates the artifacts for all platforms using Maven (version 3.x is required). Using this variant automatically updates the release date in each property file.
+The main pom file (parent pom) to generate a release for all supported platforms is located in the **org.jcryptool.releng** project. This file (pom.xml) generates the artifacts for all platforms using Maven (version 3.x is required). Using this variant automatically updates the release date in each property file and the about dialog.
 
 Before starting the first build you need to configure Maven once by increasing the heap size. 
 
