@@ -25,9 +25,13 @@ Signed or not, all generated artifacts will be stored in the **core/org.jcryptoo
 
 This is the simple alternative in case you don't want to use the Maven Tycho build or want to generate the release for one platform only. The zip file(s) must be generated with the export wizard called via the **jcryptool.product** file. Simply open this file and click on the **Eclipse Product export wizard** link. 
 
+![Eclipse Product export wizard page 1](images/export_wizard_1.jpg)
 
+Deselect the **Ecport for multiple platforms** checkbox in case you only want to generate a release for your platform. Otherwise click the **Next** button and select the platforms you require.
 
-Required platforms are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
+![Eclipse Product export wizard page 2](images/export_wizard_2.jpg)
+
+Required platforms for a complete JCrypTool release are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
 
 ## Categorizing the update site
 The update site (the created repository folder) requires categorization after creating a manual release (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project. This categorizes the update site and updates two files in the repository project. Simply upload the folders contents to our webspace.
