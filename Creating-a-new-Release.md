@@ -1,18 +1,20 @@
 # Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)
 
-The preferred way of building a JCrypTool release is to use the Eclipse Tycho based build ([Apache Maven](http://maven.apache.org/). The whole process takes some time (10 to 15 min, first time longer) but is as much automated as possible.
+The preferred way of building a JCrypTool release is to use the Eclipse Tycho based build ([Apache Maven](http://maven.apache.org/)). The whole process takes some time (10 to 15 min, first time longer) but is as much automated as possible.
 
 The main pom file (parent pom) to generate a release for all supported platforms is located in the **org.jcryptool.releng** project. This file (pom.xml) generates the artifacts for all platforms using Maven (version 3.x is required). Using this variant automatically updates the release date in each property file and the about dialog.
 
+## Initial Configuration
+
 Before starting the first build you need to configure Maven once by increasing the heap size. 
 
-## Windows
+### Windows
 Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line: _set MAVEN_OPTS=-Xmx512m -XX:MaxPermSize=128m_ 
 
-## Linux/ OS X
+### Linux/ OS X
 Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line: _export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"_
 
-## Start the build
+## Starting the build
 Open the **org.jcryptool.releng** directory in your command line and execute **mvn clean package** to build a normal release. 
 
 Execute **mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]** to sign all generated artifacts with the JCrypTool key. This key is not available in the GitHub repository.
