@@ -34,11 +34,13 @@ Deselect the **Ecport for multiple platforms** checkbox in case you only want to
 Required platforms for a complete JCrypTool release are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
 
 ## Categorizing the update site
-The update site (the created repository folder) requires categorization after creating a manual release (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project. This categorizes the update site and updates two files in the repository project. Simply upload the folders contents to our webspace.
+This step is only required if you intend to publish the updated site created before. You do not need the update site in case you only want to test your plug-in in the JCrypTool runtime. 
+
+The update site (the created repository folder) requires categorization after creating a manual release (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project (in Eclipse). This categorizes the update site and updates two files in the repository project. Simply upload the folders contents to our webspace.
 
 # Creating the exe files
 
-The two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the NSIS plug-in. Start with the x86 Windows zip file created before (automatic or manual) and extract this file into the **org.jcryptool.releng** project. Run the **setup-32.nsi** file. Delete the jcryptool folder in **org.jcryptool.releng** and extract the x86_64 Windows zip file. Run the **setup-64.nsi** file.
+The two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the NSIS plug-in on Windows (this is not possible on other operating systems). Start with the x86 Windows zip file created before (automatic or manual) and extract this file into the **org.jcryptool.releng** project. Run the **setup-32.nsi** file. Copy the generated exe file and delete the jcryptool folder in **org.jcryptool.releng** afterwards. Now extract the x86_64 Windows zip file in **org.jcryptool.releng**. Run the **setup-64.nsi** file, copy the generated exe file. 
 
 #Tagging the Repositories
 
