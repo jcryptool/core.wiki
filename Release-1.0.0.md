@@ -33,3 +33,5 @@ This [crypto plug-in list](Releases-1.0.0-Crypto-Plug-ins) shows the plug-ins **
 * Chinese Remainder Theorem: F1 does not link to the existing help pages (55)
 * Extended Euclidean: Help updates (59)
 * Kleptography: Help not linked via F1 (61)
+* Vigenère Breaker: The first opened editor window is always used as input
+Edit (72), fix provided by Albert Veli
