@@ -4,7 +4,7 @@
 
 **Release date:** July 15th, 2012
 
-This final release candidate completes different features and fixes known bugs. End user documentation (online help) is updated and finalized to match the usage of our latest release candidate.
+This sixth release candidate completes different features and fixes known bugs. End user documentation (online help) is updated and finalized to match the usage of our latest release candidate.
 
 ##New or Enhanced Features
 ###Core
