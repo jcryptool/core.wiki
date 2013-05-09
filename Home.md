@@ -23,7 +23,7 @@ New JCrypTool developers must pay attention to the following pages (in addition 
 Experienced JCrypTool developers may be interested in the following pages listed in our [[Documentation|Documentation]] category:
 
 * [[Recommended plug-ins for JCrypTool development|Recommended-plug-ins-for-JCrypTool-development]]
-* [[Creating a new release|Creating-a-new-Release]]
+* [[Releasing your plug-in or JCrypTool|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
 
 ## Weekly Builds
