@@ -8,9 +8,13 @@ A JCrypTool plug-in must be exported as any other Eclipse plug-in. Open your plu
 
 ![Eclipse Export Wizard](images/exporting.jpg)
 
-Click on it:
+Click on it and select a directory to export to. Make sure the **Package plug-ins as individual JAR archives** checkbox is selected on the **Options** tab.
 
 ![Eclipse Export Wizard](images/export_wizard.jpg)
+
+Click **Finish**. The directory specified before should now contain your plug-in as a single jar file. Simply copy this jar file into the **dropins** folder of your JCrypTool installation and (re-)start JCrypTool. Your plug-in should now be available in JCrypTool.
+
+In case your plug-in is separated across more than one plug-in projects you will find more than one jar file into the directory. Copy all those files into the dropins folder.
 
 # Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)
 
