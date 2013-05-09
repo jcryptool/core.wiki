@@ -4,7 +4,7 @@ In case you want to create a complete JCrypTool release you need to follow the i
 
 # Releasing your (crypto) plug-in
 
-
+A JCrypTool plug-in must be exported as any other Eclipse plug-in. Open your plugin.xml in the Plug-in Manifest Editor and switch to the Overview page. Locate the **Export Wizard** link in the **Exporting** section and click on it. 
 
 # Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)
 
