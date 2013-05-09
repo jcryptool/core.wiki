@@ -1,3 +1,11 @@
+The required steps described below depend on what you intend to release. The typical case is that you want to release your new (crypto) plug-in and test or use it outside Eclipse in JCrypTool. This is described in **Releasing your (crypto) plug-in**.
+
+In case you want to create a complete JCrypTool release you need to follow the instructions given at **Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)** (preferred) or **Executing the manual zip file release (Eclipse PDE Build)**.
+
+# Releasing your (crypto) plug-in
+
+
+
 # Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)
 
 The preferred way of building a JCrypTool release is to use the Eclipse Tycho based build ([Apache Maven](http://maven.apache.org/)). The whole process takes some time (10 to 15 min, first time longer) but is as much automated as possible.
