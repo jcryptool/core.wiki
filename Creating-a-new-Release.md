@@ -45,7 +45,7 @@ This is the simple alternative in case you don't want to use the Maven Tycho bui
 
 ![Eclipse Product export wizard page 1](images/export_wizard_1.jpg)
 
-Deselect the **Ecport for multiple platforms** checkbox in case you only want to generate a release for your platform. Otherwise click the **Next** button and select the platforms you require.
+Deselect the **Export for multiple platforms** checkbox in case you only want to generate a release for your platform. Otherwise click the **Next** button and select the platforms you require.
 
 ![Eclipse Product export wizard page 2](images/export_wizard_2.jpg)
 
