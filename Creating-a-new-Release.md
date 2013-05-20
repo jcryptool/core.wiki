@@ -52,9 +52,9 @@ Deselect the **Export for multiple platforms** checkbox in case you only want to
 Required platforms for a complete JCrypTool release are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
 
 ## Categorizing the update site
-This step is only required if you intend to publish the updated site created before. You do not need the update site in case you only want to test your plug-in in the JCrypTool runtime. 
+This step is only required if you intend to publish the update site created before. You do not need the update site in case you only want to test your plug-in in the JCrypTool runtime. 
 
-The update site (the created repository folder) requires categorization after creating a manual release (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project (in Eclipse). This categorizes the update site and updates two files in the repository project. Simply upload the folders contents to our webspace.
+The update site (the created repository folder) requires categorization when created with the manual process (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project (in Eclipse). This categorizes the update site and updates two files in the repository project. Simply upload the folders' contents to our webspace.
 
 # Creating the exe files
 
