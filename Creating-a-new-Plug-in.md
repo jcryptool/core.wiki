@@ -15,7 +15,7 @@ Adding the plug-in to the feature does ship your plug-in with the next release. 
 
 1. Open your *Run Configurations* dialog and select the JCrypTool entry
 2. Switch to the *Plug-ins* tab
-3. Look for your plug-in in the *Workspace* section and select the checkbox (repeat this with any new plug-in you have created, like dependencies)
+3. Look for your plug-in in the *Workspace* section and check the checkbox (repeat this with any new plug-in you have created, including all new dependencies)
 4. Click on the *Apply* button and *Run* your local JCrypTool
 
 ##Releasing your plug-in
