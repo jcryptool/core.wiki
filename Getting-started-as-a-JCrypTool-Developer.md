@@ -1,12 +1,12 @@
-This introduction is intended for new JCrypTool developers who need to set up their development environment and their workspace for the first time. In order to get you started as easy and fast as possible, please follow these instructions carefully.
+This introduction is intended for new JCrypTool developers who need to set up their Eclipse development environment and the JCrypTool workspace for the first time. In order to get you started as easy and fast as possible, please follow these instructions carefully.
 
-Keep in mind that JCrypTool actually consists of three Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) contained in this repository are always required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided here are not required to run the JCrypTool platform, but they do provide useful samples and may give you some ideas. The **Doc repository** is the third repository. This repository is not directly required for JCrypTool development. However, it does contain useful resources for your development work.
+Keep in mind that JCrypTool actually consists of three Git repositories: The **Core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) contained in this repository are always required. The **Crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided here are not required to run the JCrypTool platform, but they do provide useful samples and may give you some ideas. The **Doc repository** is the third repository. This repository is not directly required for JCrypTool development as it does contain useful resources for your development work.
 
-**Which repositories you do need to clone or fork depends on the kind of development you have in mind. You will need your own GitHub user in any case.**
+**Which repositories you do need to clone or fork depends on the kind of development you have in mind. Depending on your kind of development you may need your own GitHub user or you may be happy with anonymous read access.**
 
 * In case you are a **qualified member** of the JCrypTool Core or Crypto team, you need to clone both repositories. 
 * In case you want to **improve an existing core or crypto plug-in** simply fork both repositories and develop against this fork. Send a pull request when you are done, we will check and integrate your changes afterwards.
-* In case you are **developing a new crypto plug-in** (e.g. in a university project) you will not need nor receive write access to our repositories. Simply clone both repositories read-only and push your new plug-in to your own GitHub repository. If you want, we will integrate this project into our crypto repository when you are done.
+* In case you are **developing a new crypto plug-in** (e.g. in a university project) you will not need nor receive write access to our repositories. Simply clone both repositories read-only and push your new plug-in to your own GitHub repository. If you want, we will integrate your new plug-in into our crypto repository when you are done.
 
 In case of any GitHub questions or trouble with Git or GitHub have a look at the [GitHub help pages](https://help.github.com/) first and contact the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) in case you do not find an answer there.
 
@@ -15,47 +15,35 @@ In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
 * A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 1.6 or newer.
 * [Eclipse Juno](http://www.eclipse.org) - download the **Eclipse for RCP and RAP Developers** package (**Eclipse Classic** is an alternative, other packages are not suitable for plug-in development without downloading additional plug-ins) in version 4.2.x. Keep in mind that using any other Eclipse version as 3.7 requires a target platform (see below).
-* The **EGit/JGit** plug-in, which you can install with the update manager via the Juno update site (it may already be contained in the downloaded Eclipse package).
+* The **EGit/JGit** plug-in, which may already be contained in the downloaded Eclipse package. Install it via the update manager (Eclipse Juno update site) otherwise. 
 
 Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Recommended-plug-ins-for-JCrypTool-development]] we do recommend.
 
 **Important:** You can use a newer Java version as 1.6, but all JCrypTool Core plug-ins have to be Java 1.6 compatible (set JavaSE-1.6 as Execution-Environment in the plug-in manifest as shown below). Plug-ins that require Java 1.7 or higher will not be shipped with the core release but will be available through our update site. So we recommend using Java 1.6 and to set Java 1.6 as minimum execution environment for your plug-in as shown below (this is done in the plugin.xml/ MANIFEST.MF file).
 
 ![Execution Environment](images/manifest_execution_environment.png)
+
 ##Setting up your workspace
-JCrypTool is developed on different platforms. It is important that all platforms use a common workspace encoding: which is **UTF-8**. Since this is not the Eclipse default you need to change this right away once for your workspace. Open the Eclipse **Preferences** and look for the **Workspace** page in the **General** section. Locate the **Text file encoding** group, select **Other** and choose **UTF-8** in the drop down box. Leave the preferences (click on **OK**).
+When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this is not the Eclipse default you need to change this right away once for your workspace. Open the Eclipse **Preferences** and look for the **Workspace** page in the **General** section. Locate the **Text file encoding** group, select **Other** and choose **UTF-8** in the drop down box. Leave the preferences (click on **OK**).
 
 ![Setting up the workspace encoding](images/setup_workspace_encoding.png)
 
-##Obtaining the JCrypTool sources
-As JCrypTool actually consists of two projects, we do have two different repositories as well: JCrypTool Core and JCrypTool Crypto. Both offer anonymous read access. When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace.
-
 ###Creating a GitHub user
-In case you want to use a named user with or without write access you need to create an account on [GitHub](https://github.com). And you need to provide a public key for this user.
-
-To create a new public key, open the Eclipse preferences and switch to the **General - Network Connections - SSH2** page. Click the **Generate RSA Key...** button on the second tab. Feel free to enter any optional comment, but you must provide a passphrase! Do not use blanks in your passphrase. After that click on **Save Private Key...** and store the keys in the given directory. Copy the public key from the large text box and add it to your user on your [GitHub account page](http://help.github.com/mac-set-up-git/).
-
-![Creating a SSH2 key](images/git_create_key.png)
-###Preparing your Git environment
-Open the Eclipse preferences again and switch to the **Team - Git - Configuration** page. Stay on the first tab **User setting**. Create two new entries with the **New Entry...** button on the bottom. The first entry should be **user.name** as key with your real name (first and last name), the second key **user.email** with the email address you used when creating your GitHub user.
-
-![Preparing the Git environment](images/git_config_environment.png)
+In case you want to use a named user with or without write access you need to create an account on [GitHub](https://github.com).  The initial GitHub setup description is available in the [GitHub help](https://help.github.com/articles/set-up-git) section.
 
 ###Checking out the sources
-In order to start your development, you need to check out the JCrypTool sources from the Git repositories. All JCrypTool Core projects are required. Those projects contain the JCrypTool platform as well as some basic plug-ins required by the JCrypTool platform. All JCrypTool Crypto projects in the second repository are optional. Those projects contain the crypto plug-ins. We strongly recommend checking out both repositories and all contained projects.
-
 To check out all JCrypTool projects you have to create new repository locations for both repository URLs in the **Git Repository Exploring** perspective. Switch to this perspective and add the two URLs with the help of the **Clone a Git repository and add the clone to this view** wizard in the **Git Repositories** view.
 
-The first page of the wizard requires only the URI of the Git repository:
+The first page of the wizard requires only the URI of the Git repository. This URL depends on whether you want read or write access. Therefore open the main repository page provided by the links below and select the type of URL you need. These two URLs are not useable as repo links!
 
-* Core: git@github.com:jcryptool/core.git
-* Crypto: git@github.com:jcryptool/crypto.git
+* Core: https://github.com/jcryptool/core
+* Crypto: https://github.com/jcryptool/crypto
 
-Simply copy and paste one of the URIs into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated, even keep the User git! The only thing you have to do is to deselect the **Store in Secure Store** checkbox on the bottom of the page. Do not provide any password here and click on **Next** to continue to the next page.
+Simply copy and paste one of the URIs into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Click **Next** to continue to the next page.
 
 ![Clone Git Repository (1)](images/git_clone_wizard_1.png)
 
-Now a dialog will pop up, asking for your GitHub password. This is the passphrase you provided for your SSH2 key, **not** your GitHub password. Simply enter it. The branches textfield will be updated with our branch information. Keep the selections and click on **Next** to continue.
+The branches textfield will be updated with our branch information. Keep the selections and click on **Next** to continue.
 
 ![Clone Git Repository (2)](images/git_clone_wizard_2.png)
 
@@ -65,9 +53,9 @@ The third page asks for the directory to store the Git repository on your comput
 
 This updates the **Git Repositories** view with the repository just added. 
 
-In case you have not checked the *Import all existing projects after clone finishes* checkbox before, you need to continue with the following import procedure:
+In case you have not checked the *Import all existing projects after clone finishes* checkbox before, you need to continue with the following import steps:
 
-Simply right click on the created entry and select **Import Projects...**.
+Right click on the created entry and select **Import Projects...**.
 
 ![Importing projects (1)](images/git_import_projects_1.png)
 
@@ -88,7 +76,7 @@ From time to time, new projects are added to our repository. In this case you sh
 **At this point ignore any warning in the feature projects org.jcryptool.core.dependencies.feature and org.jcryptool.core.dependencies.nl_de.feature. We will fix that later.**
 
 ##Setting up a target platform
-At this point, JCrypTool might already work/run in your environment. However, we strongly recommend setting up a target platform. This setup process requires only some manual steps. It is optional when you are using Eclipse 3.7.x as IDE, but is required with all other Eclipse versions.
+JCrypTool might already work/run in your environment. However, we strongly recommend setting up a target platform. This setup process requires only some manual steps. It is optional when you are using Eclipse 3.7.x as IDE, but is required with all other Eclipse versions.
 In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
 
 1. Open the **jcryptool.target** file in the **org.jcryptool.product** project. This will take some time since all our target plug-ins must be resolved first.
