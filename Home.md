@@ -26,6 +26,11 @@ Experienced JCrypTool developers may be interested in the following pages listed
 * [[Releasing your plug-in or JCrypTool|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
 
+## e4 Migration
+Information about the JCrypTool Eclipse 4.3 and Java 7 migration.
+
+* [[Unsupported features|e4-unsupported-features]]
+
 ## Weekly Builds
 Interested in the latest JCrypTool version including the latest crypto plug-ins? JCrypTool weekly builds are available in our [portal](http://www.cryptool.org/en/jct-downloads-en/jct-downloads-weekly-en). Please keep in mind that these builds are not really tested and often contain incomplete or brand new features that do not reach the quality of an official release yet. Of course your feedback (feature ideas, bug reports) is very welcome and appreciated!
 
