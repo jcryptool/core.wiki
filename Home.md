@@ -29,6 +29,8 @@ Experienced JCrypTool developers may be interested in the following pages listed
 ## e4 Migration
 Information about the JCrypTool Eclipse 4.3 and Java 7 migration.
 
+* [[General information|e4-general-information]]
+* [[Migrated plug-ins|e4-migrated-plug-ins]]
 * [[Unsupported features|e4-unsupported-features]]
 
 ## Weekly Builds
