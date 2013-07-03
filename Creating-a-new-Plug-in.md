@@ -20,3 +20,13 @@ Adding the plug-in to the feature does ship your plug-in with the next release. 
 
 ##Releasing your plug-in
 Have a look at the description at [Releasing your plug-in or JCrypTool](https://github.com/jcryptool/core/wiki/Creating-a-new-Release).
+
+#Integrating a git repo into JCrypTool
+The following task has to be executed by a JCrypTool Core member with write access to our repositories core and crypto.
+
+1. **git remote add -f \[remote name\] \[remote url\]**
+2. Check with **git remote** for success, list must contain the new remote repository
+3. **git merge -s ours --no-commit \[remote name]/master**
+4. **git read-tree --prefix= -u \[remote name]/master**
+5. **git commit -m "message"**
+6. **git push**
