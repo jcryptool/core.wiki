@@ -24,7 +24,7 @@ Have a look at the description at [Releasing your plug-in or JCrypTool](https://
 #Integrating a git repo into JCrypTool
 The following task has to be executed by a JCrypTool Core member with write access to our repositories core and crypto.
 
-1. **git remote add -f \[remote name\] \[remote url\]**
+1. **git remote add -f \[remote name] \[remote url]**
 2. Check with **git remote** for success, list must contain the new remote repository
 3. **git merge -s ours --no-commit \[remote name]/master**
 4. **git read-tree --prefix= -u \[remote name]/master**
