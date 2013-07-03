@@ -30,4 +30,4 @@ The following task has to be executed by a JCrypTool Core member with write acce
 4. **git read-tree --prefix= -u \[remote name]/master**
 5. **git commit -m "message"**
 6. **git push**
-7. **git remove \[remote name]**
+7. **git remote remove \[remote name]**
