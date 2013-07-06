@@ -10,7 +10,7 @@ This final release candidate completes different features and fixes known bugs. 
 ###Core
 * Show help via F1 on active menu item (27)
 * Replace the currently used HEX editor with the Eclipse Hex Editor Plugin (37)
-* BouncyCastle 1.48 integration (51)
+* BouncyCastle 1.49 integration (60)
 
 ###Plug-ins
 * New visualization plug-in **Extended RSA** by Christoph Schnepf und Patrick Zillner (FH Hagenberg)
