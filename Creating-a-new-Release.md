@@ -75,4 +75,4 @@ To delete a wrong tag
 
 `git push origin :refs/tags/RC5` _(deletes the tag in the remote repository)_
 
-See [https://github.com/blog/1547-release-your-software](GitHub Releases) for more information.
+See [GitHub Releases](https://github.com/blog/1547-release-your-software) for more information.
