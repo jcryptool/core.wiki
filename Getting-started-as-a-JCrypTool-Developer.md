@@ -16,7 +16,7 @@ In case of any GitHub questions or trouble with Git or GitHub have a look at the
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
 * A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 1.6 or newer.
-* [Eclipse Kepler](http://www.eclipse.org) - download the **Eclipse for RCP and RAP Developers** package (**Eclipse Classic** is an alternative, other packages are not suitable for plug-in development without downloading additional plug-ins) in version 4.3.x. Keep in mind that using any other Eclipse version as 3.7 requires a target platform (see below).
+* [Eclipse Kepler](http://www.eclipse.org) - download the **Eclipse for RCP and RAP Developers** package in version 4.3.x. **Eclipse Classic** is an alternative, other packages are not suitable for plug-in development without downloading additional plug-ins. Keep in mind that using any other Eclipse version as 3.7 requires a target platform (see below).
 * The **EGit/JGit** plug-in, which may already be contained in the downloaded Eclipse package. Install it via the update manager (Eclipse Juno update site) otherwise. 
 
 Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Recommended-plug-ins-for-JCrypTool-development]] we do recommend.
