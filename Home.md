@@ -17,14 +17,14 @@ New JCrypTool developers must pay attention to the following pages and may be in
 
 * [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
 * [[Coding Conventions|Coding-Conventions]]
-* [[Creating a new plug-in|Creating-a-new-Plug-in]]
+* [[Recommended plug-ins for JCrypTool development|Recommended-plug-ins-for-JCrypTool-development]]
+* [[Creating a new plug-in for JCrypTool|Creating-a-new-Plug-in]]
 * [[Guideline for designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
 
 ## Experienced Developers
 Experienced JCrypTool developers may be interested in the following pages listed in our [[Documentation|Documentation]] category:
 
-* [[Recommended plug-ins for JCrypTool development|Recommended-plug-ins-for-JCrypTool-development]]
-* [[Releasing your plug-in or JCrypTool|Creating-a-new-Release]]
+* [[Releasing your plug-in or the complete JCrypTool platform|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
 
 ## e4 Migration
