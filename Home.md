@@ -31,7 +31,7 @@ Experienced JCrypTool developers may be interested in the following pages listed
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
 
 ## e4 Migration
-Information about the JCrypTool Eclipse 4.3 and Java 7 migration.
+JCrypTool is migrating to Eclipse 4.3 (e4) and Java 7 in the near future. Information about the current status is available on the following pages:
 
 * [[General information|e4-general-information]]
 * [[Migrated plug-ins|e4-migrated-plug-ins]]
