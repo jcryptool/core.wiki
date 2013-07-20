@@ -16,10 +16,13 @@ See the [[Release Plan|releases-ReleasePlan]] for an overview and the [[Release 
 New JCrypTool developers must pay attention to the following pages and may be interested in some pages listed at **Experienced Developers** below:
 
 * [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
-* [[Coding Conventions|Coding-Conventions]]
 * [[Recommended plug-ins for JCrypTool development|Recommended-plug-ins-for-JCrypTool-development]]
 * [[Creating a new plug-in for JCrypTool|Creating-a-new-Plug-in]]
-* [[Guideline for designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
+
+Pay special attention to our coding conventions and GUI guideline:
+
+* [[Coding Conventions|Coding-Conventions]]
+* [[GUI Guideline|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
 
 ## Experienced Developers
 Experienced JCrypTool developers may be interested in the following pages listed in our [[Documentation|Documentation]] category:
