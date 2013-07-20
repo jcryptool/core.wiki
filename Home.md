@@ -16,6 +16,7 @@ See the [[Release Plan|releases-ReleasePlan]] for an overview and the [[Release 
 New JCrypTool developers must pay attention to the following pages (in addition to the pages listed at **Experienced Developers** below):
 
 * [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
+* [[Coding Conventions|Coding-Conventions]]
 * [[Creating a new plug-in|Creating-a-new-Plug-in]]
 * [[Guideline for designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
 
