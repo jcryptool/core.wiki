@@ -36,13 +36,13 @@ In case you want to use a named user with or without write access you need to cr
 ###Cloning our repositories
 To clone all JCrypTool projects you have to create new repository locations for all repository URLs in the **Git Repository Exploring** perspective. Switch to this perspective and add the three URLs with the help of the **Clone a Git repository and add the clone to this view** wizard in the **Git Repositories** view.
 
-The first page of the wizard requires only the URI of the Git repository. This URL depends on whether you want read or write access. Therefore open the main repository page provided by the links below and select the type of URL you need. These two URLs are not useable as repo links!
+The first page of the wizard requires only the URI of the Git repository. This URL depends on whether you want read or write access. Therefore open the main repository page provided by the links below and select the type of URL you need. The URLs in the following list are not directly useable as repo links!
 
 * **core:** https://github.com/jcryptool/core
 * **crypto:** https://github.com/jcryptool/crypto
 * **doc:** https://github.com/jcryptool/doc
 
-Simply copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Click **Next** to continue to the next page.
+At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Click **Next** to continue to the next page.
 
 ![Clone Git Repository (1)](images/git_clone_wizard_1.png)
 
