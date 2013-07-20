@@ -33,8 +33,8 @@ When setting up Eclipse for JCrypTool development for the first time, start your
 ###Creating a GitHub user
 In case you want to use a named user with or without write access you need to create an account on [GitHub](https://github.com).  The initial GitHub setup description is available in the [GitHub help](https://help.github.com/articles/set-up-git) section.
 
-###Checking out the sources
-To check out all JCrypTool projects you have to create new repository locations for both repository URLs in the **Git Repository Exploring** perspective. Switch to this perspective and add the two URLs with the help of the **Clone a Git repository and add the clone to this view** wizard in the **Git Repositories** view.
+###Cloning our repositories
+To clone all JCrypTool projects you have to create new repository locations for all repository URLs in the **Git Repository Exploring** perspective. Switch to this perspective and add the three URLs with the help of the **Clone a Git repository and add the clone to this view** wizard in the **Git Repositories** view.
 
 The first page of the wizard requires only the URI of the Git repository. This URL depends on whether you want read or write access. Therefore open the main repository page provided by the links below and select the type of URL you need. These two URLs are not useable as repo links!
 
