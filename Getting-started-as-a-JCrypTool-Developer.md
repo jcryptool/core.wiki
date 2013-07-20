@@ -104,7 +104,7 @@ Open the Eclipse preferences and switch to the **Java - Code Style - Formatter**
 
 In case you have installed the **Checkstyle** plug-in, switch to the **Checkstyle** preference page and click on **New...**. Select **External Configuration File** in the **Type** drop down and enter **JCrypTool Checkstyle** as **Name**. Click on **Browse...** and navigate to the **Development** folder in the **doc** repository again. Select the **JCrypTool-Checkstyle.xml** file and click on **Open**. Highlight the new JCrypTool Checkstyle entry in the table and click on **Set as Default** and on **OK** afterwards. 
 
-**Any project in one of our official JCrypTool Git repositories is required to format its code according to our formatter configuration and to use Checkstyle to verify and rework according to our Checkstyle configuration.**
+**Any plug-in project in one of our official JCrypTool Git repositories is required to format its code according to our formatter configuration and to use Checkstyle to verify and rework according to our Checkstyle configuration.**
 
 ##Resources
 JCrypTool development requires Java, Eclipse and Git knowledge. Use the following pages which provide additional information which we do not cover in the JCrypTool developers' documentation.
