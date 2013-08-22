@@ -149,7 +149,7 @@ Sixth release candidate.
 
 **Based on Eclipse 3.7.2. Each core plug-in will have 0.9.7 as version information.**
 
-##Release Candidate 7 (scheduled for September 2013)
+##Release Candidate 7 (scheduled for September 29th, 2013)
 Final release candidate.
 
 * Completed Online Help/ context help in German and English
