@@ -16,6 +16,8 @@ This final release candidate completes different features and fixes known bugs. 
 * New visualization plug-in **Extended RSA** by Christoph Schnepf und Patrick Zillner (FH Hagenberg)
 * New visualization plug-in **Signature Demonstration** by Cornelia Gierlinger and Florentina Grebe (FH Hagenberg)
 * New visualization plug-in **Public-Key Infrastructure** by Simon Hornbachner, Marco Macala and Kerstin Reisinger (FH Hagenberg)
+* New visualization plug-in **HuffmanCoding** by Miray Cetin
+* New visualization plug-in **Shanks Babystep-Giantstep** by Miray Cetin
 
 ##Bugfixes
 ###Core
