@@ -27,10 +27,10 @@ The main pom file (parent pom) to generate a release for all supported platforms
 Before starting the first build you need to configure Maven once by increasing the heap size. 
 
 ### Windows
-Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line: _set MAVEN_OPTS=-Xmx512m -XX:MaxPermSize=128m_ 
+Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line: _set MAVEN_OPTS=-Xmx512m -XX:MaxPermSize=128m"
 
 ### Linux/ OS X
-Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line: _export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"_
+Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line: _export MAVEN_OPTS="-Xmx512m -XX:MaxPermSize=128m"
 
 ## Starting the build
 Open the **org.jcryptool.releng** directory in your terminal and execute **mvn clean package** to build a normal release for all supported platforms. This will take a while. 
