@@ -78,6 +78,18 @@ From time to time, new projects are added to our repository. In this case you sh
 
 **At this point ignore any warning in the feature projects org.jcryptool.core.dependencies.feature and org.jcryptool.core.dependencies.nl_de.feature. We will fix that later.**
 
+##Setting up Eclipse Tycho
+JCrypTool build is based on Eclipse Tycho, which requires Maven (M2E) and Eclipse Tycho Connector. Whereas M2E can easily be installed via the Eclipse Update Site, the Eclipse Tycho Connector requires some additional steps.
+Until this is solved, you will see an error in the org.jcryptool.product/pom.xml file. To fix this, simply open this file in the **Maven POM Editor** and click on the error message in the title area. Click on the **Discover new m2e connectors** link. 
+
+![Adding new m2e connector for Eclipse Tycho](images/setup_discovery.png)
+
+This will start the Eclipse Marketplace and discover the Tycho Configurator.
+
+![Installing Tycho Configurator](images/setup_marketplace.png)
+
+Follow the installation instructions and restart Eclipse. The error will be gone after that.
+
 ##Setting up a target platform
 JCrypTool might already work/run in your environment. However, we strongly recommend setting up a target platform. This setup process requires only some manual steps. It is optional when you are using Eclipse 3.7.x as IDE, but is required with all other Eclipse versions.
 In case you do not want to setup a target platform you might continue with the next step. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** is included in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile/ run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
