@@ -2,7 +2,7 @@
 
 **Release version:** Release Candidate 7 (version 0.9.8)
 
-**Release date:** 2013-12-01
+**Release date:** 2013-12-30
 
 This final release candidate completes different features and fixes known bugs. End user documentation (online help) is updated and finalized to match the usage of our latest release candidate.
 
@@ -10,7 +10,7 @@ This final release candidate completes different features and fixes known bugs. 
 ###Core
 * Show help via F1 on active menu item (27)
 * Replace the currently used HEX editor with the Eclipse Hex Editor Plugin (37)
-* BouncyCastle 1.49 integration (60)
+* BouncyCastle 1.50 integration (72)
 
 ###Plug-ins
 * New visualization plug-in **Extended RSA** by Christoph Schnepf und Patrick Zillner (FH Hagenberg)
@@ -18,6 +18,7 @@ This final release candidate completes different features and fixes known bugs. 
 * New visualization plug-in **Public-Key Infrastructure** by Simon Hornbachner, Marco Macala and Kerstin Reisinger (FH Hagenberg)
 * New visualization plug-in **Huffman Coding** by Miray Cetin
 * New visualization plug-in **Shanks Babystep-Giantstep** by Miray Cetin
+* New games plug-in **Divide** by Sebastian Roland
 
 ##Bugfixes
 ###Core
