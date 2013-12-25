@@ -1,0 +1,1 @@
+JCrypTool Coding Conventions
