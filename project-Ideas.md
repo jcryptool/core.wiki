@@ -543,6 +543,17 @@ More information is available behind the link in the **Title** column (if availa
 		<td></td>
 		<td>idea</td>
     </tr>
+	<tr>
+		<td>046</td>
+		<td>SSL/TLS Visualization</td>
+		<td>Visualization of the SSL/TLS protocols.<br>
+		<strong>Required knowledge:</strong> good cryptographic knowledge,
+			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
+		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg]]</td>
+		<td>10/2013</td>
+		<td></td>
+		<td>active</td>
+	</tr>
 </table>
 
 ##Non-crypto related ideas
