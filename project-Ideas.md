@@ -686,15 +686,13 @@ More information is available behind the link in the **Title** column (if availa
 	<tr>
 		<td>007</td>
 		<td>[[Eclipse e4 Migration Test|project-EclipseE4]]</td>
-		<td>Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.2 milestone
-			or release candidate available). Document all changes required to make JCrypTool compile and
-			run under the new Eclipse version.<br>
+		<td>Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.3 release). Document all changes required to make JCrypTool compile and run under the new Eclipse version.<br>
 			<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
 				RCP) developer skills, English</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
+		<td>Anatoli Barski</td>
+		<td>07/2013</td>
+		<td>09/2013</td>
+		<td>finished</td>
 	</tr>
 	<tr>
 		<td>008</td>
