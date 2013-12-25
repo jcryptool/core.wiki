@@ -144,10 +144,10 @@ More information is available behind the link in the **Title** column (if availa
 		<td>A visualization of Huffman codes.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
+		<td>Miray Cetin</td>
+		<td>10/2013</td>
+		<td>01/2014</td>
+		<td>finished</td>
 	</tr>
 	<tr>
 		<td>012</td>
@@ -423,7 +423,7 @@ More information is available behind the link in the **Title** column (if availa
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>03/2013</td>
 		<td>08/2013</td>
-		<td>active</td>
+		<td>finished</td>
 	</tr>
 	<tr>
 		<td>036</td>
