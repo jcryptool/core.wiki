@@ -58,7 +58,7 @@ The update site (the created repository folder) requires categorization when cre
 
 # Creating executable installers for Windows
 
-This part does not replace the zip-file generation described before. Instead, the two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the [Eclipse NSIS plug-in](http://eclipsensis.sourceforge.net) on Windows (other operating systems are not supported).
+This part does not replace the zip-file generation described before. Instead, the two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the [Eclipse NSIS plug-in](http://eclipsensis.sourceforge.net) on Windows (other operating systems are not supported). This plug-in is incompatible with Eclipse 4 and newer, you have to use Eclipse 3.7 (Indigo).
 
 1. Start with the x86 Windows zip file created before (automatic or manual build) and extract this file into the **org.jcryptool.releng** project. This creates a **jcryptool** folder in this project.
 2. Run the **setup-32.nsi** file.
