@@ -58,11 +58,11 @@ The update site (the created repository folder) requires categorization when cre
 
 # Creating executable installers for Windows
 
-The two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the [Eclipse NSIS plug-in](http://eclipsensis.sourceforge.net) on Windows (other operating systems are not supported).
+This part does not replace the zip-file generation described before. Instead, the two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the [Eclipse NSIS plug-in](http://eclipsensis.sourceforge.net) on Windows (other operating systems are not supported).
 
-1. Start with the x86 Windows zip file created before (automatic or manual) and extract this file into the **org.jcryptool.releng** project.
+1. Start with the x86 Windows zip file created before (automatic or manual build) and extract this file into the **org.jcryptool.releng** project. This creates a **jcryptool** folder in this project.
 2. Run the **setup-32.nsi** file.
-3. Move the generated exe file to a different folder and delete the jcryptool folder in the **org.jcryptool.releng** project.
+3. Move the generated exe file to a different folder and delete the **jcryptool** folder in the **org.jcryptool.releng** project.
 4. Now extract the x86_64 Windows zip file in **org.jcryptool.releng**.
 5. Run the **setup-64.nsi** file.
 6. Move the generated exe file to the other exe file created in step 3. 
