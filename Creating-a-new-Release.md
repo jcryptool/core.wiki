@@ -56,9 +56,16 @@ This step is only required if you intend to publish the update site created befo
 
 The update site (the created repository folder) requires categorization when created with the manual process (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project (in Eclipse). This categorizes the update site and updates two files in the repository project. Simply upload the folders' contents to our webspace.
 
-# Creating the exe files
+# Creating executable installers for Windows
 
-The two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the NSIS plug-in on Windows (this is not possible on other operating systems). Start with the x86 Windows zip file created before (automatic or manual) and extract this file into the **org.jcryptool.releng** project. Run the **setup-32.nsi** file. Copy the generated exe file and delete the jcryptool folder in **org.jcryptool.releng** afterwards. Now extract the x86_64 Windows zip file in **org.jcryptool.releng**. Run the **setup-64.nsi** file, copy the generated exe file. 
+The two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the NSIS plug-in on Windows (other operating systems are not supported).
+
+1. Start with the x86 Windows zip file created before (automatic or manual) and extract this file into the **org.jcryptool.releng** project.
+2. Run the **setup-32.nsi** file.
+3. Move the generated exe file to a different folder and delete the jcryptool folder in the **org.jcryptool.releng** project.
+4. Now extract the x86_64 Windows zip file in **org.jcryptool.releng**.
+5. Run the **setup-64.nsi** file.
+6. Move the generated exe file to the other exe file created in step 3. 
 
 #Tagging the Repositories
 
