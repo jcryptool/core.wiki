@@ -58,7 +58,7 @@ The update site (the created repository folder) requires categorization when cre
 
 # Creating executable installers for Windows
 
-This part does not replace the zip-file generation described before. Instead, the two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the [Eclipse NSIS plug-in](http://eclipsensis.sourceforge.net) on Windows (other operating systems are not supported). This plug-in is incompatible with Eclipse 4 and newer, you have to use Eclipse 3.7 (Indigo).
+This part does not replace the zip-file generation described before. Instead, the two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the [Nullsoft Scriptable Install System (NSIS)](http://sourceforge.net/projects/nsis) as well as the [Eclipse NSIS plug-in](http://eclipsensis.sourceforge.net) on Windows (other operating systems are not supported). This plug-in is incompatible with Eclipse 4 and newer, you have to use Eclipse 3.7 (Indigo).
 
 The configuration files **setup-32.nsi** and **setup-64.nsi** contain several version information properties, which must be updated before executing the script.
 
