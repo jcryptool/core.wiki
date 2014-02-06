@@ -1,26 +1,26 @@
 #Project Ideas
 
-The following tables contain development tasks available here at the JCrypTool project: the first table contains crypto related ideas, the second non-crypto related ideas. No matter which table you look at, a task is either **finished</td>**, currently **active** or a suggested **idea** (some with existing pre-work available). Even a finished task may be extended or improved with new features.
+The following tables contain smaller and bigger projects for the JCrypTool platform. The first table contains crypto related projects, the second table non-crypto related projects. Each project is either in status **idea**, currently **active** or **finished**. 
 
-In case you are interested in implementing an active task, do not hesitate to contact us anyway; it might be possible to implement this task together with another team member. Tasks with status **idea** are waiting for any interested developer or developers. Please contact us right away!
+A finished project may be extended with new features in a new project. In case you are interested in implementing an active project, do not hesitate to [contact](http://groups.google.com/group/jcryptool-developers) us anyway; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
 
-Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to contact us anyway: We might have some more ideas at an early stage that are not quite ready for our wish list here, and of course we are open to any further ideas you might have!
+Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](http://groups.google.com/group/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
 
-If you have any questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](http://groups.google.com/group/jcryptool-developers).
+If you have questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](http://groups.google.com/group/jcryptool-developers).
 
 ##Proceeding
-Please contact us in case you want to work on a task listed here. We will change the status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers (core or crypto), in which you protocol your progress.
+Please [contact](http://groups.google.com/group/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will change the status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/crypto/issues) or [crypto](https://github.com/jcryptool/core/issues)), in which you track your progress.
 
 ##Specifications
-The specifications given below are not very strict and not very extensive. This is on purpose. The main intention of this list is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality and API.
+The specifications given below are not very strict and normally not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality like SWT, JFace and API.
 
 ##Required Knowledge
-Most tasks listed below require some Eclipse plug-in and RCP development knowledge and cryptography knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your task! What is required from the beginning is some Java knowledge and some practical experience. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
+Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! What is required from the beginning is Java knowledge and some practical experience developing in this language. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
 
-Normally all JCrypTool plug-in are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
+Normally, all JCrypTool plug-in are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
 
 ##Contact Options
-More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
+More information is available behind the link in the **Title** column (if available) or from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or (from time to time) in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
 ##Crypto related ideas
 
