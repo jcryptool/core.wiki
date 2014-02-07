@@ -89,24 +89,24 @@ More information is available from the JCrypTool community which you may contact
 		<td>006</td>
 		<td>[[S/MIME & PGP|project-SMIMEPGP]]</td>
 		<td>A demonstration of the interchangeability of PGP and S/MIME
-			formats.<br>
+			formats. Pre-work for this project is available.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>idea, pre-work exists</td>
+		<td>idea</td>
 	</tr>
 	<tr>
 		<td>007</td>
 		<td>[[S/MIME|project-SMIME]]</td>
-		<td>A demonstration of the S/MIME standard for secure e-mail.<br>
+		<td>A demonstration of the S/MIME standard for secure e-mail. Pre-work for this project is available.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>idea, pre-work exists</td>
+		<td>idea</td>
 	</tr>
 	<tr>
 		<td>008</td>
@@ -153,13 +153,13 @@ More information is available from the JCrypTool community which you may contact
 		<td>012</td>
 		<td>[[Entropy|project-Entropy]]</td>
 		<td>Comprehensive Entropy plug-in for Entropy education (for
-			texts from different languages).<br>
+			texts from different languages). Pre-work for this project is available.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>idea, pre-work exists</td>
+		<td>idea</td>
 	</tr>
 	<tr>
 		<td>013</td>
@@ -224,13 +224,13 @@ More information is available from the JCrypTool community which you may contact
 	<tr>
 		<td>019</td>
 		<td>[[Cube Attack|project-CubeAttack]]</td>
-		<td>New attack idea against symmetric ciphers.<br>
+		<td>New attack idea against symmetric ciphers. Pre-work for this project is available.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>idea, pre-work exists</td>
+		<td>idea</td>
 	</tr>
 	<tr>
 		<td>020</td>
@@ -304,13 +304,13 @@ More information is available from the JCrypTool community which you may contact
 	<tr>
 		<td>026</td>
 		<td>[[Certificate Validity|project-CertificateValidity]]</td>
-		<td>Visualize the certificate validity models (shell and chain).<br>
+		<td>Visualize the certificate validity models (shell and chain). Pre-work for this project is available.<br>
 		<strong>Required knowledge:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>idea, pre-work exists</td>
+		<td>idea</td>
 	</tr>
 	<tr>
 		<td>027</td>
