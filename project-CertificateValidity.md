@@ -1,8 +1,9 @@
-#Project Ideas - Certificate Validity (Visualization)
+#Project: Certificate Validity
 
 Visualize the certificate validity models (shell and chain).
 
 ##Required Features
+* Plug-in for the Visualization category
 * Visualization of the certificate validity models
 
 ##Optional Features

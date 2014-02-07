@@ -1,8 +1,9 @@
-#Project Ideas - Rabin Cipher (Visualization)
+#Project: Rabin Cipher
 
 Implement and visualize the Rabin public key cipher (1979).
 
 ##Required Features
+* Plug-in for the Visualization category
 * Visualization the Rabin public key cipher
 
 ##Optional Features

@@ -1,8 +1,9 @@
-#Project Ideas - Cube Attack (Visualization)
+#Project: Cube Attack
 
 New attack idea against symmetric ciphers.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Cube attack visualization
 
 ##Optional Features

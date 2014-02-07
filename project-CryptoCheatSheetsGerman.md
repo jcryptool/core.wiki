@@ -1,4 +1,4 @@
-#Project Ideas - Crypto Cheat Sheets German
+#Project: Crypto Cheat Sheets German
 
 Develop German cheat sheets for certain cryptographic operations (must be identical with #033). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
 

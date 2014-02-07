@@ -1,8 +1,9 @@
-#Project Ideas - S/MIME & PGP (Visualization)
+#Project: S/MIME & PGP
 
 A demonstration of the interchangeability of PGP and S/MIME formats.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Visualization of the interchangeability of PGP and S/MIME formats
 
 ##Optional Features

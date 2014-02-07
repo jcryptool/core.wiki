@@ -1,10 +1,11 @@
-#Project Ideas - Cryptanalysis (Analysis)
+#Project: Cryptanalysis
 
 Develop various plug-ins for analysis of already implemented cipher/protocol/format crypto plug-ins in JCrypTool. 
 
 This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected algorithm.
 
 ##Required Features
+* Plug-in for the Analysis category
 * Analysis plug-in for a selected cipher/protocol/format crypto plug-in
 
 ##Optional Features

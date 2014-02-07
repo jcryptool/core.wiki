@@ -1,8 +1,9 @@
-#Project Ideas - Knapsack Cipher (Visualization)
+#Project: Knapsack Cipher
 
 Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).
 
 ##Required Features
+* Plug-in for the Visualization category
 * Visualization of the knapsack problem
 
 ##Optional Features

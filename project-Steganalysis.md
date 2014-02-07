@@ -1,10 +1,11 @@
-#Project Ideas - Steganalysis (Visualization)
+#Project: Steganalysis
 
 Implement and visualize classic and modern methods of steganalysis.
 
 This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected method of steganalysis.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Implement and visualize classic and modern methods of steganalysis
 
 ##Optional Features

@@ -1,8 +1,9 @@
-#Project Ideas - Huffman Code (Visualization)
+#Project: Huffman Code
 
 A visualization of Huffman codes.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Visualization of Huffman codes
 
 ##Optional Features

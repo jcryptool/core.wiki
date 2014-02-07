@@ -1,8 +1,9 @@
-#Project Ideas - Hashes visualization (Visualization)
+#Project: Hashes visualization
 
 Visualize hash sensitivity analogue to CrypTool 1.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Visualization of hash sensitivity
 * Functionality must be analogue CrypTool 1
 

@@ -1,4 +1,4 @@
-#Project Ideas - Screencast/ Video German
+#Project: Screencast/ Video German
 
 Create an German screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #002). This video/ screencast will be integrated in our portal.
 

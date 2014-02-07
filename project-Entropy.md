@@ -1,8 +1,9 @@
-#Project Ideas - Entropy (Visualization)
+#Project: Entropy
 
 Comprehensive Entropy plug-in for Entropy education (for texts from different languages).
 
 ##Required Features
+* Plug-in for the Visualization category
 * Entropy visualization
 
 ##Optional Features

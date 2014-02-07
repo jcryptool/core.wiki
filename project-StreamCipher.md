@@ -1,8 +1,9 @@
-#Project Ideas - Stream Cipher (Visualization)
+#Project: Stream Cipher
 
 Stream cipher visualization for education.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Stream cipher visualization
 
 ##Optional Features

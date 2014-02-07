@@ -1,8 +1,9 @@
-#Project Ideas - S/MIME (Visualization)
+#Project: S/MIME
 
 A demonstration of the S/MIME standard for secure e-mail.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Visualization of the S/MIME standard for secure e-mail.
 
 ##Optional Features

@@ -1,8 +1,9 @@
-#Project Ideas - Homomorphic Signatures for Digital Photographs (Digital Signatures)
+#Project: Homomorphic Signatures for Digital Photographs
 
 Homomorphic signatures for digital photographs.
 
 ##Required Features
+* Plug-in for the Algorithm category
 * Homomorphic signatures for digital photographs
 
 ##Optional Features

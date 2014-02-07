@@ -1,4 +1,4 @@
-#Project Ideas - Hudson Build Process
+#Project: Hudson Build Process
 
 Set up and document the complete JCrypTool build process on Hudson using the existing Maven/ Tycho configuration. Each plug-in contains a working pom-file; however the integration into Hudson is not working so far. Output must be the executables for all supported platforms (Linux, OS X (Carbon and Cocoa) and Windows) for all architectures (32 and 64 bit, except Carbon only 32 bit) as well as a complete update site (with categories like configured in category.xml (org.jcryptool.releng)).
 

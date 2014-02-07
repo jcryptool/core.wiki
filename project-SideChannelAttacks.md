@@ -1,8 +1,9 @@
-#Project Ideas - Side-Channel Attacks (Visualization)
+#Project: Side-Channel Attacks
 
 Design and prevention of side-channel attacks.
 
 ##Required Features
+* Plug-in for the Visualization category
 * Design and prevention of side-channel attacks
 
 ##Optional Features
