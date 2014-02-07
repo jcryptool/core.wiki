@@ -19,7 +19,7 @@ An alternative would be the integration of an existing open source XML editor wi
 ##Out of Scope
 * A high-end XML editor with full editing functionality or any visualization/ graphical editing like Eclipse VEX
 
-##Required Knowledge
-* Strong Java and Eclipse developer (plug-in, RCP) knowledge
+##Knowledge Prerequisite
+* Strong Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

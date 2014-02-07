@@ -10,8 +10,8 @@ Implement and visualize the analysis of LFSR algorithms.
 
 ##Out of Scope
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Strong knowledge of modern symmetric cryptography
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

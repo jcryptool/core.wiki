@@ -12,6 +12,6 @@ This is a complex task which will be splitt into sub-tasks (issues) with the con
 ##Out of Scope
 * General JCrypTool usage must not be explained
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Basic cryptographic knowledge
 * English

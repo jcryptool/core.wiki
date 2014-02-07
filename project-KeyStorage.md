@@ -11,8 +11,8 @@ Develop an alternate password storage for non-FlexiProvider algorithms. Explore 
 
 ##Out of Scope
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Basic cryptographic knowledge
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

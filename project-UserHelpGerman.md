@@ -11,7 +11,7 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 ##Out of Scope
 * Developers guide in online help
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Broad cryptographic knowledge
-* Basic Eclipse (plug-in, RCP) developer skills
+* Basic Eclipse plug-in developer skills
 * German

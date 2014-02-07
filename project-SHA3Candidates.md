@@ -12,8 +12,8 @@ Implement and visualize all SHA3 candidates. #018 already implemented three of t
 ##Out of Scope
 * Implementation of the existing candidates ECHO, JH and Skein
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Good cryptographic knowledge
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

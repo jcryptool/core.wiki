@@ -12,7 +12,7 @@ The messages should preferably been send to GitHub, or, if that is not possible,
 
 ##Out of Scope
 
-##Required Knowledge
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+##Knowledge Prerequisite
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

@@ -12,8 +12,8 @@ This is a complex task which will be splitt into sub-tasks (issues) with the con
 
 ##Out of Scope
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Good cryptographic knowledge
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

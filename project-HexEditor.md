@@ -15,7 +15,7 @@ Integrate the [Eclipse Hex Editor Plugin (EHEP)](http://ehep.sourceforge.net) in
 ##Out of Scope
 * Other extensions of the Hex Editor
 
-##Required Knowledge
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+##Knowledge Prerequisite
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

@@ -10,8 +10,8 @@ Stream cipher visualization for education.
 
 ##Out of Scope
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Good cryptographic knowledge
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

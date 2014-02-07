@@ -10,6 +10,6 @@ Explore [Eclipse Jubula](http://www.eclipse.org/jubula/) and provide sample test
 
 ##Out of Scope
 
-##Required Knowledge
-* Good Java and Eclipse (plug-in, RCP) developer skills
+##Knowledge Prerequisite
+* Good Java and Eclipse plug-in developer skills
 * English

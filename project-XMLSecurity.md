@@ -14,8 +14,8 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 
 ##Out of Scope
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Basic cryptographic knowledge
-* Good Java and Eclipse developer (plug-in, RCP) knowledge
+* Good Java and Eclipse developer plug-in knowledge
 * English
 * German optional for translation

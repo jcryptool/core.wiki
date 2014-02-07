@@ -9,6 +9,6 @@ Configure the JCrypTool update manager to check for updates once a month. At the
 
 ##Out of Scope
 
-##Required Knowledge
-* Good Java and Eclipse (plug-in, RCP) developer skills
+##Knowledge Prerequisite
+* Good Java and Eclipse plug-in developer skills
 * English

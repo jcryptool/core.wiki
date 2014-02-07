@@ -12,6 +12,6 @@ Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.2
 ##Out of Scope
 * The actual migration, this should simply be a test run
 
-##Required Knowledge
-* Strong Java and Eclipse (plug-in, RCP) developer skills
+##Knowledge Prerequisite
+* Strong Java and Eclipse plug-in developer skills
 * English

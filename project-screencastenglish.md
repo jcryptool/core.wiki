@@ -10,6 +10,6 @@ Create an English screencast or video demonstrating the general functionality/ u
 ##Out of Scope
 * Crypto operations in JCrypTool must not be explained
 
-##Required Knowledge
+##Knowledge Prerequisite
 * Basic Eclipse knowledge
 * English

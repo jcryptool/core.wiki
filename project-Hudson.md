@@ -20,8 +20,8 @@ Set up and document the complete JCrypTool build process on Hudson using the exi
 
 ##Out of Scope
 
-##Required Knowledge
-* Good Java and Eclipse (plug-in, RCP) developer skills
+##Knowledge Prerequisite
+* Good Java and Eclipse plug-in developer skills
 * Good Hudson knowledge
 * Good Maven/ Tycho knowledge
 * English
