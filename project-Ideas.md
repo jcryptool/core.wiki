@@ -14,7 +14,7 @@ Please [contact](http://groups.google.com/group/jcryptool-developers) Dominik Sc
 ##Specifications
 More information about a project idea is available behind the link in the **Title** column (if available). The specifications given there are not very strict and normally not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality like SWT, JFace and API.
 
-##Required Knowledge
+##Knowledge Prerequisite
 Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! What is required from the beginning is Java knowledge and some practical experience developing in this language. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
 
 Normally, all JCrypTool plug-in are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
@@ -29,7 +29,7 @@ More information is available from the JCrypTool community which you may contact
 		<th>#</th>
 		<th>Project</th>
 		<th>Mentor</th>
-		<th>Development Team</th>
+		<th>Developed By</th>
 		<th>Start</th>
 		<th>End</th>
 		<th>Status</th>
@@ -40,7 +40,7 @@ More information is available from the JCrypTool community which you may contact
 		Complete integration of the Eclipse XML Security Tools plug-in into
 			JCrypTool to enable users to sign/verify/encrypt/decrypt XML
 			documents in JCrypTool.<br>
-		<strong>Required knowledge:</strong> basic cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td>Dominik Schadow</td>
@@ -95,7 +95,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[S/MIME & PGP|project-SMIMEPGP]]</strong><br>
 		A demonstration of the interchangeability of PGP and S/MIME
 			formats. Pre-work for this project is available.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -107,7 +107,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>007</td>
 		<td><strong>[[S/MIME|project-SMIME]]</strong><br>
 		A demonstration of the S/MIME standard for secure e-mail. Pre-work for this project is available.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			basic Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -140,7 +140,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>ACO Algorithm</strong><br>
 		A visualization of the ACO algorithm for cryptanalysis of
 			simple transposition algorithms.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -152,7 +152,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>011</td>
 		<td><strong>[[Huffman Code|project-HuffmanCode]]</strong><br>
 		A visualization of Huffman codes.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td>Miray Cetin</td>
@@ -165,7 +165,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[Entropy|project-Entropy]]</strong><br>
 		Comprehensive Entropy plug-in for Entropy education (for
 			texts from different languages). Pre-work for this project is available.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -207,7 +207,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>016</td>
 		<td><strong>[[Stream Cipher|project-StreamCipher]]</strong><br>
 		Stream cipher visualization for education.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -219,7 +219,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>017</td>
 		<td><strong>[[Side-Channel Attacks|project-SideChannelAttacks]]</strong><br>
 		Design and prevention of side-channel attacks.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -231,7 +231,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>018</td>
 		<td><strong>SHA3</strong><br>
 		Implement three of the SHA-3 proposals: ECHO, JH and Skein<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg/studiengaenge/bachelor-studien/sichere-informationssysteme/projekte-praktika/studienprojekte/projekt/21689]]</td>
@@ -243,7 +243,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>019</td>
 		<td><strong>[[Cube Attack|project-CubeAttack]]</strong><br>
 		New attack idea against symmetric ciphers. Pre-work for this project is available.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -255,7 +255,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>020</td>
 		<td><strong>[[Steganography|project-Steganography]]</strong><br>
 		Visualization of different methods of steganography.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -271,7 +271,7 @@ More information is available from the JCrypTool community which you may contact
 			that JCT adapts its menus and the dynamic wizards to match the new
 			library version. This plugin is not intended to be shipped with
 			JCrypTool (internal tool only).<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td>[[TU Darmstadt|http://www.tu-darmstadt.de/]]</td>
@@ -283,7 +283,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>022</td>
 		<td><strong>[[Key Storage|project-KeyStorage]]</strong><br>
 		Alternate password storage for non-FlexiProvider algorithms.<br>
-		<strong>Required knowledge:</strong> basic cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -296,7 +296,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[Cryptanalysis|project-Cryptanalysis]]</strong><br>
 		Various tools for analysis of already implemented
 			ciphers/protocols/formats.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -318,7 +318,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>025</td>
 		<td><strong>[[Hashes Visualization|project-Hashes]]</strong><br>
 		Visualize hash sensitivity (analogue to CrypTool 1).<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -330,7 +330,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>026</td>
 		<td><strong>[[Certificate Validity|project-CertificateValidity]]</strong><br>
 		Visualize the certificate validity models (shell and chain). Pre-work for this project is available.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -343,7 +343,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[Knapsack Cipher|project-KnapsackCipher]]</strong><br>
 		Implement and visualize the knapsack problem (Merkle-Hellman
 			knapsack cipher and the according attacks).<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -355,7 +355,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>028</td>
 		<td><strong>[[Rabin Cipher|project-RabinCipher]]</strong><br>
 		Implement and visualize the Rabin public key cipher (1979).<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -393,7 +393,7 @@ More information is available from the JCrypTool community which you may contact
 			plug-in in each crypto category (algorithms, analysis, games,
 			visuals) and show its possibilities in a screencast or a short video. Output
 			will be integrated in our portal.<br>
-		<strong>Required knowledge:</strong> Basic cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge,
 			English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -409,7 +409,7 @@ More information is available from the JCrypTool community which you may contact
 			each crypto category (algorithms, analysis, games, visuals) and show
 			its possibilities in a screencast or a short video. Output
 			will be integrated in our portal.<br>
-		<strong>Required knowledge:</strong> Basic cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge,
 			German</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -424,7 +424,7 @@ More information is available from the JCrypTool community which you may contact
 			operations (must be identical with #034). Create interactive cheat
 			sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals)
 			and describe the usage of the plug-in.<br>
-		<strong>Required knowledge:</strong> basic cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer knowledge, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -439,7 +439,7 @@ More information is available from the JCrypTool community which you may contact
 			operations (must be identical with #033). Create interactive cheat
 			sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals)
 			and describe the usage of the plug-in.<br>
-		<strong>Required knowledge:</strong> basic cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer knowledge, German</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -452,7 +452,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[Digital Signature Visualization|project-DigitalSignatureVisualization]]</strong><br>
 		Develop a digital signature visualization plug-in to fully
 			visualize the generation process of a digital signature.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
@@ -464,7 +464,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>036</td>
 		<td><strong>Viterbi Visualization</strong><br>
 		Implement a visualization of the Viterbi algorithm.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
@@ -477,7 +477,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[SHA3 Candidates|project-SHA3Candidates]]</strong><br>
 		Implement and visualize all SHA3 candidates. #018 already implemented three of them; this task
 			should extend the created plug-in and provide implementations for the other SHA3 candidates.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -490,7 +490,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[Steganalysis|project-Steganalysis]]</strong><br>
 		Implement and visualize classic and modern methods of
 			steganalysis.<br>
-		<strong>Required knowledge:</strong> strong
+		<strong>Knowledge prerequisite:</strong> strong
 			statistical/cryptographic knowledge, good Java and Eclipse (plug-in,
 			RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
@@ -503,7 +503,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>039</td>
 		<td><strong>[[Homomorphic Signatures for Digital Photographs|project-HomomorphicSignatures]]</strong><br>
 		Homomorphic signatures for digital photographs.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -515,7 +515,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>040</td>
 		<td><strong>[[Comprehensive LFSR Builder|project-ComprehensiveLFSRBuilder]]</strong><br>
 		Implement and visualize the analysis of LFSR algorithms.<br>
-		<strong>Required knowledge:</strong> strong knowledge of modern
+		<strong>Knowledge prerequisite:</strong> strong knowledge of modern
 			symmetric cryptography, good Java and Eclipse (plug-in, RCP)
 			developer skills, English</td>
 		<td>Bernhard Esslinger</td>
@@ -531,7 +531,7 @@ More information is available from the JCrypTool community which you may contact
 			build-in functionality. Always describe the theory behind a cryptographic operation,
 			and the way, the user can use the dialogs and its options. Must be identical
 			with #042.<br>
-		<strong>Required knowledge:</strong> broad cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer skills, English</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -546,7 +546,7 @@ More information is available from the JCrypTool community which you may contact
 			build-in functionality. Always describe the theory behind a cryptographic operation,
 			and the way, the user can use the dialogs and its options. Must be
 			identical with #041.<br>
-		<strong>Required knowledge:</strong> broad cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer skills, German</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -568,7 +568,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>044</td>
 		<td><strong>Verifiable Secret Sharing</strong><br>
 		Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. The secret is distributed in a way that every person receives a unique part of the secret.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
@@ -580,7 +580,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>045</td>
 		<td><strong>Prime number functionality</strong><br>
 		Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, ...<br>
-		<strong>Required knowledge:</strong> broad cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
 			basic Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td></td>
@@ -592,7 +592,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>046</td>
 		<td><strong>SSL/TLS Visualization</strong><br>
 		Visualization of the SSL/TLS protocols.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg]]</td>
@@ -604,7 +604,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>047</td>
 		<td><strong>Digital Signature Verification Vizualization</strong><br>
 		Vizualization of the Digital Signature Verification.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg]]</td>
@@ -616,7 +616,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>048</td>
 		<td><strong>Divider Game</strong><br>
 		Implementation of the divider game.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>Sebastian Roland</td>
@@ -628,7 +628,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>049</td>
 		<td><strong>Brute-Force Attack on Modern Symmetric Ciphers</strong><br>
 		Brute-Force Attack on Modern Symmetric Ciphers.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>Matthias Walthart</td>
@@ -640,7 +640,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>050</td>
 		<td><strong>N-Gram Analysis</strong><br>
 		N-Gram Analysis to Determine the Origin of a Text.<br>
-		<strong>Required knowledge:</strong> good cryptographic knowledge,
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse (plug-in, RCP) developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
 		<td>Dmitrijs Abalenkovs</td>
@@ -657,7 +657,7 @@ More information is available from the JCrypTool community which you may contact
 		<th>#</th>
 		<th>Project</th>
 		<th>Mentor</th>
-		<th>Development Team</th>
+		<th>Developed By</th>
 		<th>Start</th>
 		<th>End</th>
 		<th>Status</th>
@@ -678,7 +678,7 @@ More information is available from the JCrypTool community which you may contact
 		Create an English screencast or video demonstrating the
 			general functionality/ usage of JCrypTool (should be identical with
 			#003). Output will be integrated in our portal.<br>
-		<strong>Required knowledge:</strong> Basic Eclipse knowledge, English</td>
+		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, English</td>
 		<td>Dominik Schadow</td>
 		<td></td>
 		<td></td>
@@ -691,7 +691,7 @@ More information is available from the JCrypTool community which you may contact
 		Create a German screencast or video demonstrating the general
 			functionality/ usage of JCrypTool (should be identical with #002).
 			Output will be integrated in our portal.<br>
-		<strong>Required knowledge:</strong> Basic Eclipse knowledge, German</td>
+		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, German</td>
 		<td>Dominik Schadow</td>
 		<td></td>
 		<td></td>
@@ -702,7 +702,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>004</td>
 		<td><strong>[[Hex Editor|project-HexEditor]]</strong><br>
 		Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.<br>
-		<strong>Required knowledge:</strong> Good Java and Eclipse (plug-in,
+		<strong>Knowledge prerequisite:</strong> Good Java and Eclipse (plug-in,
 			RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td>Anatoli Barski</td>
@@ -714,7 +714,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>005</td>
 		<td><strong>[[XML Editor|project-XMLEditor]]</strong><br>
 		Develop a basic XML editor as Eclipse plug-in working in a RCP.<br>
-		<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
+		<strong>Knowledge prerequisite:</strong> strong Java and Eclipse (plug-in,
 			RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td></td>
@@ -730,7 +730,7 @@ More information is available from the JCrypTool community which you may contact
 			select a mark for JCrypTool. Besides that it should be possible to
 			submit a bug report (including a stack trace) with the same
 			functionality.<br>
-			<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
+			<strong>Knowledge prerequisite:</strong> good Java and Eclipse (plug-in,
 				RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td></td>
@@ -742,7 +742,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>007</td>
 		<td><strong>[[Eclipse e4 Migration Test|project-EclipseE4]]</strong><br>
 		Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.3 release). Document all changes required to make JCrypTool compile and run under the new Eclipse version.<br>
-			<strong>Required knowledge:</strong> strong Java and Eclipse (plug-in,
+			<strong>Knowledge prerequisite:</strong> strong Java and Eclipse (plug-in,
 				RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td>Anatoli Barski</td>
@@ -755,7 +755,7 @@ More information is available from the JCrypTool community which you may contact
 		<td><strong>[[Hudson Build Process|project-Hudson]]</strong><br>
 		Set up and document the complete JCrypTool build process on Hudson using the existing
 			Maven/ Tycho configuration.<br>
-			<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
+			<strong>Knowledge prerequisite:</strong> good Java and Eclipse (plug-in,
 				RCP) developer skills, good Hudson knowledge, good Maven/ Tycho knowledge, English</td>
 		<td>Dominik Schadow</td>
 		<td></td>
@@ -767,7 +767,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>009</td>
 		<td><strong>[[Automatic Update Check|project-UpdateCheck]]</strong><br>
 		Configure the JCrypTool update manager to check for updates once a month.<br>
-			<strong>Required knowledge:</strong> good Java and Eclipse (plug-in,
+			<strong>Knowledge prerequisite:</strong> good Java and Eclipse (plug-in,
 				RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td></td>
@@ -779,7 +779,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>010</td>		
 		<td><strong>[[Automatic Tests|project-AutomaticTests]]</strong><br>
 		Explore Eclipse Jubula and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.<br>
-			<strong>Required knowledge:</strong> Good Java and Eclipse (plug-in,
+			<strong>Knowledge prerequisite:</strong> Good Java and Eclipse (plug-in,
 				RCP) developer skills, English</td>
 		<td>Dominik Schadow</td>
 		<td></td>
