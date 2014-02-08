@@ -1,5 +1,3 @@
-#Project: Steganalysis
-
 Implement and visualize classic and modern methods of steganalysis.
 
 This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected method of steganalysis.
