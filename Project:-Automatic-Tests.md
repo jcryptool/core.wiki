@@ -1,5 +1,3 @@
-#Project: Automatic Tests
-
 Explore [Eclipse Jubula](http://www.eclipse.org/jubula/) and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.
 
 ##Required Features
