@@ -1,5 +1,3 @@
-#Project: Hashes visualization
-
 Visualize hash sensitivity analogue to CrypTool 1.
 
 ##Required Features
