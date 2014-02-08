@@ -1,7 +1,4 @@
-#Release Plan
-
-This page shows you the release plan for JCrypTool. Each version contains a short description of the required and optional included
-parts and at least a time-frame as release date. See our issue trackers for detailed information about a task.
+This page shows you the release plan for JCrypTool. Each version contains a short description of the required and optional included parts and at least a time-frame as release date. See our issue trackers for detailed information about a task.
 
 ##Milestone 1 (2007-08-23)
 JCrypTool Milestone 1 is intended as a stable basis for developers who would like to join the JCrypTool bandwagon and contribute
