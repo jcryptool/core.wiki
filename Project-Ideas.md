@@ -34,7 +34,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>001</td>
-		<td><strong>[[XML Security|project-XMLSecurity]]</strong><br>
+		<td><strong>[[XML Security|Project: XML Security]]</strong><br>
 		Complete integration of the Eclipse XML Security Tools plug-in into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
