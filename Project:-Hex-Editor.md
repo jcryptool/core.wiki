@@ -1,5 +1,3 @@
-#Project: Hex Editor
-
 Integrate the [Eclipse Hex Editor Plugin (EHEP)](http://ehep.sourceforge.net) into the JCrypTool RCP and replace the existing hex editor plug-in.
 
 ##Required Features
