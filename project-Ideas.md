@@ -227,7 +227,7 @@ More information is available from the JCrypTool community which you may contact
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English/ German</td>
 		<td>Bernhard Esslinger</td>
-		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg/studiengaenge/bachelor-studien/sichere-informationssysteme/projekte-praktika/studienprojekte/projekt/21689]]</td>
+		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>10/2009</td>
 		<td>03/2010</td>
 		<td>finished</td>
