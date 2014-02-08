@@ -1,5 +1,3 @@
-#Project: Side-Channel Attacks
-
 Design and prevention of side-channel attacks.
 
 ##Required Features
