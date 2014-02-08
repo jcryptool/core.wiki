@@ -1,5 +1,3 @@
-#Project: Stream Cipher
-
 Stream cipher visualization for education.
 
 ##Required Features
