@@ -1,5 +1,3 @@
-#Project: Entropy
-
 Comprehensive Entropy plug-in for Entropy education (for texts from different languages).
 
 ##Required Features
