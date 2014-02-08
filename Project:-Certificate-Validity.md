@@ -1,5 +1,3 @@
-#Project: Certificate Validity
-
 Visualize the certificate validity models (shell and chain).
 
 ##Required Features
