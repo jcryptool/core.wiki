@@ -86,7 +86,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>006</td>
-		<td><strong>[[S/MIME & PGP|project-SMIMEPGP]]</strong><br>
+		<td><strong>[[S/MIME & PGP|Project: SMIME & PGP]]</strong><br>
 		A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
