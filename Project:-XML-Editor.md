@@ -1,5 +1,3 @@
-#Project: XML Editor
-
 Develop a basic and easy to use XML editor as Eclipse plug-in working in a RCP. Basic operations include syntax completion, syntax coloring, auto-closing of start tags and well-formedness checks with error markers. Consider using the Eclipse XML editor sample template as a start. However, the XML editor must work inside the JCrypTool RCP with limited plug-in dependencies (e.g. there are no IDE related plug-ins available there).
 
 An alternative would be the integration of an existing open source XML editor with license compatibility with JCrypTool (EPL).
