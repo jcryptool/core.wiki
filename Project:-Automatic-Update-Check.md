@@ -1,5 +1,3 @@
-#Project: Automatic Update Check
-
 Configure the JCrypTool update manager to check for updates once a month. At the moment this check is executed with every JCrypTool start.
 
 ##Required Features
