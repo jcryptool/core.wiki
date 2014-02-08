@@ -1,5 +1,3 @@
-#Project: Cryptanalysis
-
 Develop various plug-ins for analysis of already implemented cipher/protocol/format crypto plug-ins in JCrypTool. 
 
 This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected algorithm.
