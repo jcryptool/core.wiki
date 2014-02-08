@@ -1,5 +1,3 @@
-#Project: Eclipse e4 Migration Test
-
 Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.2 milestone or release candidate available). Document all changes required to make JCrypTool compile and run under the new Eclipse version.
 
 ##Required Features
