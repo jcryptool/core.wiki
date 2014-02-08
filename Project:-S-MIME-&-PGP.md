@@ -1,5 +1,3 @@
-#Project: S/MIME & PGP
-
 A demonstration of the interchangeability of PGP and S/MIME formats.
 
 ##Required Features
