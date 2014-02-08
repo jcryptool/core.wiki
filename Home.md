@@ -10,7 +10,7 @@ Don't forget to have a look at our presentation [Getting started with JCrypTool 
 Interested in developing a plug-in for JCrypTool and in becoming a part of the growing JCrypTool community? Have a look at our [[Project Ideas|project-Ideas]] page to see what's already going and where we are looking for help.
 
 ## Release Overview
-See the [[Release Plan|releases-ReleasePlan]] for an overview and the [[Release Information|releases-ReleaseInformation]] for details about each of our releases.
+See the [[Release Plan|Release-Plan]] for an overview and the [[Release Information|Release-Information]] for details about each of our releases.
 
 ## New Developers
 New JCrypTool developers must pay attention to the following pages and may be interested in some pages listed at **Experienced Developers** below:
