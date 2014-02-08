@@ -142,7 +142,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>011</td>
-		<td><strong>[[Huffman Code|project-HuffmanCode]]</strong><br>
+		<td><strong>[[Huffman Code|Project: Huffman Code]]</strong><br>
 		A visualization of Huffman codes.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -154,7 +154,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>012</td>
-		<td><strong>[[Entropy|project-Entropy]]</strong><br>
+		<td><strong>[[Entropy|Project: Entropy]]</strong><br>
 		Comprehensive entropy plug-in for entropy education and entropy application in cryptanalysis (for texts from different languages). Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -196,7 +196,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>016</td>
-		<td><strong>[[Stream Cipher|project-StreamCipher]]</strong><br>
+		<td><strong>[[Stream Cipher|Project: Stream Cipher]]</strong><br>
 		Stream cipher visualization for education.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -208,7 +208,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>017</td>
-		<td><strong>[[Side-Channel Attacks|project-SideChannelAttacks]]</strong><br>
+		<td><strong>[[Side-Channel Attacks|Project: Side-Channel Attacks]]</strong><br>
 		Design and prevention of side-channel attacks.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -232,7 +232,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>019</td>
-		<td><strong>[[Cube Attack|project-CubeAttack]]</strong><br>
+		<td><strong>[[Cube Attack|Project: Cube Attack]]</strong><br>
 		New attack idea against symmetric ciphers. Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -244,7 +244,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>020</td>
-		<td><strong>[[Steganography|project-Steganography]]</strong><br>
+		<td><strong>[[Steganography|Project: Steganography]]</strong><br>
 		Visualization of different methods of steganography.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -268,7 +268,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>022</td>
-		<td><strong>[[Key Storage|project-KeyStorage]]</strong><br>
+		<td><strong>[[Key Storage|Project: Key Storage]]</strong><br>
 		Alternate password storage for non-FlexiProvider algorithms.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -280,7 +280,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>023</td>
-		<td><strong>[[Cryptanalysis|project-Cryptanalysis]]</strong><br>
+		<td><strong>[[Cryptanalysis|Project: Cryptanalysis]]</strong><br>
 		Various tools for analysis of already implemented ciphers/protocols/formats.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -302,7 +302,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>025</td>
-		<td><strong>[[Hashes Visualization|project-Hashes]]</strong><br>
+		<td><strong>[[Hashes Visualization|Project: Hashes Visualization]]</strong><br>
 		Visualize hash sensitivity (analogue to CrypTool 1).<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -314,7 +314,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>026</td>
-		<td><strong>[[Certificate Validity|project-CertificateValidity]]</strong><br>
+		<td><strong>[[Certificate Validity|Project: Certificate Validity]]</strong><br>
 		Visualize the certificate validity models (shell and chain). Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -326,7 +326,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>027</td>
-		<td><strong>[[Knapsack Cipher|project-KnapsackCipher]]</strong><br>
+		<td><strong>[[Knapsack Cipher|Project: Knapsack Cipher]]</strong><br>
 		Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -338,7 +338,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>028</td>
-		<td><strong>[[Rabin Cipher|project-RabinCipher]]</strong><br>
+		<td><strong>[[Rabin Cipher|Project: Rabin Cipher]]</strong><br>
 		Implement and visualize the Rabin public key cipher (1979).<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -370,7 +370,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>031</td>
-		<td><strong>[[Screencast/ Video English|project-ScreencastCryptoEnglish]]</strong><br>
+		<td><strong>[[Screencast English|Project: Screencast English]]</strong><br>
 		Create English screencasts or videos for certain cryptographic operations (should be identical with #032). Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge, English</td>
 		<td>Bernhard Esslinger</td>
@@ -381,7 +381,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>032</td>
-		<td><strong>[[Screencast/ Video German|project-ScreencastCryptoGerman]]</strong><br>
+		<td><strong>[[Screencast German|Project: Screencast German]]</strong><br>
 		Create German screencasts or videos for certain cryptographic operations (should be identical with #031). Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge, German</td>
 		<td>Bernhard Esslinger</td>
@@ -392,7 +392,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>033</td>
-		<td><strong>[[Crypto Cheat Sheets English|project-CryptoCheatSheetsEnglish]]</strong><br>
+		<td><strong>[[Crypto Cheat Sheets English|Project: Crypto Cheat Sheets English]]</strong><br>
 		Develop English cheat sheets for certain cryptographic operations (must be identical with #034). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse plug-in developer knowledge, English</td>
@@ -404,7 +404,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>034</td>
-		<td><strong>[[Crypto Cheat Sheets German|project-CryptoCheatSheetsGerman]]</strong><br>
+		<td><strong>[[Crypto Cheat Sheets German|Project: Crypto Cheat Sheets German]]</strong><br>
 		Develop German cheat sheets for certain cryptographic operations (must be identical with #033). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse plug-in developer knowledge, German</td>
@@ -416,7 +416,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>035</td>
-		<td><strong>[[Digital Signature Visualization|project-DigitalSignatureVisualization]]</strong><br>
+		<td><strong>[[Digital Signature Visualization|Project: Digital Signature Visualization]]</strong><br>
 		Develop a digital signature visualization plug-in to fully visualize the generation process of a digital signature.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -440,7 +440,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>037</td>
-		<td><strong>[[SHA3 Candidates|project-SHA3Candidates]]</strong><br>
+		<td><strong>[[SHA3 Candidates|Project: SHA3 Candidates]]</strong><br>
 		Implement and visualize all SHA3 candidates. #018 already implemented three of them; this task 	should extend the created plug-in and provide implementations for the other SHA3 candidates.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -452,7 +452,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>038</td>
-		<td><strong>[[Steganalysis|project-Steganalysis]]</strong><br>
+		<td><strong>[[Steganalysis|Project: Steganalysis]]</strong><br>
 		Implement and visualize classic and modern methods of steganalysis.<br>
 		<strong>Knowledge prerequisite:</strong> strong
 			statistical/cryptographic knowledge, good Java and Eclipse plug-in developer skills, English</td>
@@ -464,7 +464,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>039</td>
-		<td><strong>[[Homomorphic Signatures for Digital Photographs|project-HomomorphicSignatures]]</strong><br>
+		<td><strong>[[Homomorphic Signatures for Digital Photographs|Project: Homomorphic Signatures for Digital Photographs]]</strong><br>
 		Homomorphic signatures for digital photographs.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -476,7 +476,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>040</td>
-		<td><strong>[[Comprehensive LFSR Builder|project-ComprehensiveLFSRBuilder]]</strong><br>
+		<td><strong>[[Comprehensive LFSR Builder|Project: Comprehensive LFSR Builder]]</strong><br>
 		Implement and visualize the analysis of LFSR algorithms.<br>
 		<strong>Knowledge prerequisite:</strong> strong knowledge of modern
 			symmetric cryptography, good Java and Eclipse plug-in
@@ -489,7 +489,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>041</td>
-		<td><strong>[[User Help English|project-UserHelpEnglish]]</strong><br>
+		<td><strong>[[User Help English|Project: User Help English]]</strong><br>
 		Extend the English online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be identical with #042.<br>
 		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
 			basic Eclipse plug-in developer skills, English</td>
@@ -501,7 +501,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>042</td>
-		<td><strong>[[User Help German|project-UserHelpGerman]]</strong><br>
+		<td><strong>[[User Help German|Project: User Help German]]</strong><br>
 		Extend the German online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be
 			identical with #041.<br>
 		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
