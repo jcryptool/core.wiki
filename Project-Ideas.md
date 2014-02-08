@@ -632,7 +632,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>002</td>
-		<td><strong>[[Screencast/ Video|project-ScreencastEnglish]]</strong><br>
+		<td><strong>[[Basic Screencast English|Project: Basic Screencast English]]</strong><br>
 		Create an English screencast or video demonstrating the 	general functionality/ usage of JCrypTool (should be identical with #003). Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, English</td>
 		<td>Dominik Schadow</td>
@@ -643,7 +643,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>003</td>
-		<td><strong>[[Screencast/ Video|project-ScreencastGerman]]</strong><br>
+		<td><strong>[[Basic Screencast German|Project: Basic Screencast German]]</strong><br>
 		Create a German screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #002). Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, German</td>
 		<td>Dominik Schadow</td>
@@ -654,7 +654,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>004</td>
-		<td><strong>[[Hex Editor|project-HexEditor]]</strong><br>
+		<td><strong>[[Hex Editor|Project: Hex Editor]]</strong><br>
 		Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> Good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -665,7 +665,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>005</td>
-		<td><strong>[[XML Editor|project-XMLEditor]]</strong><br>
+		<td><strong>[[XML Editor|Project: XML Editor]]</strong><br>
 		Develop a basic XML editor as Eclipse plug-in working in a RCP.<br>
 		<strong>Knowledge prerequisite:</strong> strong Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -676,7 +676,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>006</td>
-		<td><strong>[[User Feedback|project-UserFeedback]]</strong><br>
+		<td><strong>[[User Feedback|Project: User Feedback]]</strong><br>
 		Develop a plug-in which enables users to send feedback for JCrypTool from inside the RCP. Users should enter a comment and can select a mark for JCrypTool. Besides that it should be possible to submit a bug report (including a stack trace) with the same functionality.<br>
 			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -687,7 +687,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>007</td>
-		<td><strong>[[Eclipse e4 Migration Test|project-EclipseE4]]</strong><br>
+		<td><strong>[[Eclipse e4 Migration Test|Project: Eclipse e4 Migration Test]]</strong><br>
 		Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.3 release). Document all changes required to make JCrypTool compile and run under the new Eclipse version.<br>
 			<strong>Knowledge prerequisite:</strong> strong Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -698,7 +698,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>008</td>
-		<td><strong>[[Hudson Build Process|project-Hudson]]</strong><br>
+		<td><strong>[[Hudson Build Process|Project: Hudson Build Process]]</strong><br>
 		Set up and document the complete JCrypTool build process on Hudson using the existing
 			Maven/ Tycho configuration.<br>
 			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, good Hudson knowledge, good Maven/ Tycho knowledge, English</td>
@@ -710,7 +710,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>009</td>
-		<td><strong>[[Automatic Update Check|project-UpdateCheck]]</strong><br>
+		<td><strong>[[Automatic Update Check|Project: Automatic Update Check]]</strong><br>
 		Configure the JCrypTool update manager to check for updates once a month.<br>
 			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -721,7 +721,7 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 	</tr>
 	<tr>
 		<td>010</td>		
-		<td><strong>[[Automatic Tests|project-AutomaticTests]]</strong><br>
+		<td><strong>[[Automatic Tests|Project: Automatic Tests]]</strong><br>
 		Explore Eclipse Jubula and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.<br>
 			<strong>Knowledge prerequisite:</strong> Good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
