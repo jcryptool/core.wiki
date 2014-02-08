@@ -1,5 +1,3 @@
-#Project: Knapsack Cipher
-
 Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).
 
 ##Required Features
