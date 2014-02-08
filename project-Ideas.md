@@ -12,7 +12,7 @@ If you have questions or need more information on a possible development task, d
 Please [contact](http://groups.google.com/group/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will change the status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/crypto/issues) or [crypto](https://github.com/jcryptool/core/issues)), in which you track your progress.
 
 ##Specifications
-More information about a project idea is available behind the link in the **Title** column (if available). The specifications given there are not very strict and normally not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality like SWT, JFace and API.
+More information about a project idea is normally available by clicking on the project title. The specifications given there are not very strict and normally not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality like SWT, JFace and API.
 
 ##Knowledge Prerequisite
 Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! What is required from the beginning is Java knowledge and some practical experience developing in this language. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
@@ -117,8 +117,8 @@ More information is available from the JCrypTool community which you may contact
 		<td>Bernhard Esslinger</td>
 		<td>Johannes Späth</td>
 		<td>08/2008</td>
-		<td></td>
-		<td>active</td>
+		<td>12/2008</td>
+		<td>finished</td>
 	</tr>
 	<tr>
 		<td>009</td>
@@ -274,7 +274,7 @@ More information is available from the JCrypTool community which you may contact
 		Alternate password storage for non-FlexiProvider algorithms.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
+		<td>Dominik Schadow</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -354,7 +354,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>029</td>
 		<td><strong>Text Filter/Transform</strong><br>
 		Implement a general dialog to filter and transform a text document (e.g. before encrypting it)</td>
-		<td>Bernhard Esslinger</td>
+		<td>Dominik Schadow</td>
 		<td>Simon Leischnig</td>
 		<td>03/2009</td>
 		<td>12/2009</td>
@@ -364,7 +364,7 @@ More information is available from the JCrypTool community which you may contact
 		<td>030</td>
 		<td><strong>Text Filter/Transform</strong><br>
 		Improving the classic algorithms, e. g. by implementing the transformation page as a core part of the wizards</td>
-		<td>Bernhard Esslinger</td>
+		<td>Dominik Schadow</td>
 		<td>Simon Leischnig</td>
 		<td>09/2009</td>
 		<td>12/2009</td>
@@ -398,7 +398,7 @@ More information is available from the JCrypTool community which you may contact
 		Develop English cheat sheets for certain cryptographic operations (must be identical with #034). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse plug-in developer knowledge, English</td>
-		<td>Bernhard Esslinger</td>
+		<td>Dominik Schadow</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -410,7 +410,7 @@ More information is available from the JCrypTool community which you may contact
 		Develop German cheat sheets for certain cryptographic operations (must be identical with #033). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse plug-in developer knowledge, German</td>
-		<td>Bernhard Esslinger</td>
+		<td>Dominik Schadow</td>
 		<td></td>
 		<td></td>
 		<td></td>
@@ -422,7 +422,7 @@ More information is available from the JCrypTool community which you may contact
 		Develop a digital signature visualization plug-in to fully visualize the generation process of a digital signature.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
+		<td>Eckehard Hermann</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>03/2013</td>
 		<td>08/2013</td>
@@ -434,7 +434,7 @@ More information is available from the JCrypTool community which you may contact
 		Implement a visualization of the Viterbi algorithm.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
+		<td>Eckehard Hermann</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>10/2010</td>
 		<td>05/2011</td>
@@ -530,7 +530,7 @@ More information is available from the JCrypTool community which you may contact
 		Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. The secret is distributed in a way that every person receives a unique part of the secret.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
+		<td>Eckehard Hermann</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
 		<td>10/2011</td>
 		<td>02/2012</td>
@@ -554,7 +554,7 @@ More information is available from the JCrypTool community which you may contact
 		Visualization of the SSL/TLS protocols.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
+		<td>Eckehard Hermann</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg]]</td>
 		<td>10/2013</td>
 		<td></td>
@@ -566,7 +566,7 @@ More information is available from the JCrypTool community which you may contact
 		Vizualization of the Digital Signature Verification.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
+		<td>Eckehard Hermann</td>
 		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg]]</td>
 		<td>10/2013</td>
 		<td></td>
