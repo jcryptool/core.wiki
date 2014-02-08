@@ -1,9 +1,7 @@
-#Release Information
-
 This page shows an overview of the upcoming release and all shipped JCrypTool releases. Refer to each release page for detailed information.
 
 ##Overview
-* [[Release Plan|releases-ReleasePlan]]
+* [[Release Plan|Release-Plan]]
 
 ##Upcoming Releases
 * [[Final 1.0.0|release-1.0.0]]
