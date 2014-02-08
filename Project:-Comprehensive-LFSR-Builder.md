@@ -1,5 +1,3 @@
-#Project: Comprehensive LFSR Builder
-
 Implement and visualize the analysis of LFSR algorithms.
 
 ##Required Features
