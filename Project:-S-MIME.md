@@ -1,5 +1,3 @@
-#Project: S/MIME
-
 A demonstration of the S/MIME standard for secure e-mail.
 
 ##Required Features
