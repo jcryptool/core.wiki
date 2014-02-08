@@ -1,5 +1,3 @@
-#Project: Huffman Code
-
 A visualization of Huffman codes.
 
 ##Required Features
