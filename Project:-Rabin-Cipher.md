@@ -1,5 +1,3 @@
-#Project: Rabin Cipher
-
 Implement and visualize the Rabin public key cipher (1979).
 
 ##Required Features
