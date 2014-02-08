@@ -1,5 +1,3 @@
-#Project: Steganography
-
 Visualization of different methods of steganography.
 
 This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected method of steganography.
