@@ -1,5 +1,3 @@
-#Project: Key storage
-
 Develop an alternate password storage for non-FlexiProvider algorithms. Explore the Eclipse password storage mechanism which may be used to implement this task (preferred solution).
 
 ##Required Features
