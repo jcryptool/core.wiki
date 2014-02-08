@@ -1,8 +1,8 @@
 #Project Ideas
 
-The following tables contain smaller and bigger projects for the JCrypTool platform. The first table contains [crypto related project ideas](#wiki-crypto-related-ideas), the second table [non-crypto related project ideas](#wiki-non-crypto-related-ideas). Each project is either in status **idea**, currently **active** or **finished**. 
+The following two tables contain smaller and bigger projects for the JCrypTool platform. The first table contains [crypto related project ideas](#wiki-crypto-related-ideas), the second table [non-crypto related project ideas](#wiki-non-crypto-related-ideas). Each project is either in status **idea**, currently **active** or **finished**. 
 
-A finished project may be extended with new features in a new project. In case you are interested in implementing an active project, do not hesitate to [contact](http://groups.google.com/group/jcryptool-developers) us anyway; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
+Even a **finished** project may be extended with new features in a new project. In case you are interested in an active project, do not hesitate to [contact](http://groups.google.com/group/jcryptool-developers) us anyway; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
 
 Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](http://groups.google.com/group/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
 
@@ -17,7 +17,7 @@ More information about a project idea is normally available by clicking on the p
 ##Knowledge Prerequisite
 Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! What is required from the beginning is Java knowledge and some practical experience developing in this language. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
 
-Normally, all JCrypTool plug-in are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
+Normally, all JCrypTool plug-ins are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
 
 ##Contact Options
 More information is available from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
@@ -157,7 +157,7 @@ More information is available from the JCrypTool community which you may contact
 	<tr>
 		<td>012</td>
 		<td><strong>[[Entropy|project-Entropy]]</strong><br>
-		Comprehensive Entropy plug-in for Entropy education (for texts from different languages). Pre-work for this project is available.<br>
+		Comprehensive entropy plug-in for entropy education and entropy application in cryptanalysis (for texts from different languages). Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
 		<td>Bernhard Esslinger</td>
@@ -258,8 +258,8 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>021</td>
-		<td><strong>FlexiProvider Admin Tool</strong><br>
-		Admin tool (plug-in) to extract the meta data of the crypto library FlexiProvider and to update the JCrypTool integration, so that JCT adapts its menus and the dynamic wizards to match the new library version. This plugin is not intended to be shipped with JCrypTool (internal tool only).<br>
+		<td><strong>FlexiProvider und Bouncy Castle Admin Tool</strong><br>
+Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvider and Bouncycastle in order to keep the JCrypTool program up-to-date dynamically when a new library is released (this means that JCT will adapt its menus and the dynamic wizards to match the new library version). This plugin is not intended to be shipped to the end-user, it is an internal tool for the JCT developers.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
