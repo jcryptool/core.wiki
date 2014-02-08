@@ -1,5 +1,3 @@
-#Project: Homomorphic Signatures for Digital Photographs
-
 Homomorphic signatures for digital photographs.
 
 ##Required Features
