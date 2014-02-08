@@ -1,5 +1,3 @@
-#Project Ideas
-
 The following two tables contain smaller and bigger projects for the JCrypTool platform. The first table contains [crypto related project ideas](#wiki-crypto-related-ideas), the second table [non-crypto related project ideas](#wiki-non-crypto-related-ideas). Each project is either in status **idea**, currently **active** or **finished**. 
 
 Even a **finished** project may be extended with new features in a new project. In case you are interested in an active project, do not hesitate to [contact](http://groups.google.com/group/jcryptool-developers) us anyway; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
