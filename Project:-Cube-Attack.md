@@ -1,5 +1,3 @@
-#Project: Cube Attack
-
 New attack idea against symmetric ciphers.
 
 ##Required Features
