@@ -1,6 +1,8 @@
+JCrypTool (JCT) is the most wide-spread platform independent e-learning program for cryptography and cryptanalysis. It runs under Windows, MacOS and Linux. It is supported and used by universities all over the world.
+
 The following two tables contain smaller and bigger projects for the JCrypTool platform. The first table contains [crypto related project ideas](#wiki-crypto-related-ideas), the second table [non-crypto related project ideas](#wiki-non-crypto-related-ideas). Each project is either in status **idea**, currently **active** or **finished**. 
 
-Even a **finished** project may be extended with new features in a new project. In case you are interested in an active project, do not hesitate to [contact](http://groups.google.com/group/jcryptool-developers) us anyway; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
+Even a **finished** project may be extended with new features in a new project. In case you are interested in an **active** project, do not hesitate to [contact](http://groups.google.com/group/jcryptool-developers) us; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
 
 Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](http://groups.google.com/group/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
 
