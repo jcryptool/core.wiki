@@ -606,6 +606,54 @@ Admin tool (plug-in) to extract the meta data of the crypto libraries FlexiProvi
 		<td></td>
 		<td>active</td>
     </tr>
+    <tr>
+		<td>051</td>
+		<td><strong>Framework for analyzing modern symmetric ciphers</strong><br>
+		The European ECRYPT program has done research on crypto algorithms. A broad collection of tools related to cryptanalysis was [[published|http://www.ecrypt.eu.org/tools]]. The aim is to bundle these and update them within JCT.<br>
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
+			good Java and Eclipse plug-in developer skills, English/ German</td>
+		<td>Bernhard Esslinger</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+    </tr>
+    <tr>
+		<td>052</td>
+		<td><strong>Improve classroom fitness</strong><br>
+		In the article "The Design and Use of Interactive Visualization Applets for Teaching Ciphers" by Dino Schweitzer and Leemon Baird, presented at the 7th IEEE Workshop on Information Assurance, 2006 the authors evaluate several crypto tools. Despite the relative leading position of CrypTool ("Of the cryptography tools reviewed, perhaps the most comprehensive interactive one is the freeware program CrypTool.") there are several requirements they suggest to make this tool fitting better for teachers and lecturers. The aim is that the visualizations had to be quickly understood in a classroom setting.<br>
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
+			good Java and Eclipse plug-in developer skills, English/ German</td>
+		<td>Bernhard Esslinger</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+    </tr>
+    <tr>
+		<td>053</td>
+		<td><strong>Enlarge the spectrum of algorithms offered</strong><br>
+		JCrypTool already contains most or all of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).<br>
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
+			good Java and Eclipse plug-in developer skills, English/ German</td>
+		<td>Bernhard Esslinger</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+    </tr>
+    <tr>
+		<td>054</td>
+		<td><strong>Factorization framework</strong><br>
+		There is a broad set of algorithms to factorize numbers into their primes. These tools like brute-force, Pollard, Lenstra, Quadratic Sieve, General Number Field Sieve are appropriate for different numbers and given ressources. The aim is to bring them together and reuse the best tools there (like msieve), however in addition improve the decesion which algorithm to choose, avoid wrong results by currently used script.<br>
+		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
+			good Java and Eclipse plug-in developer skills, English/ German</td>
+		<td>Bernhard Esslinger</td>
+		<td></td>
+		<td></td>
+		<td></td>
+		<td>idea</td>
+    </tr>
 </table>
 
 ##Non-Crypto Related Projects
