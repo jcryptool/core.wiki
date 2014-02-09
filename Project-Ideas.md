@@ -1,4 +1,4 @@
-JCrypTool (JCT) is the most wide-spread platform independent e-learning program for cryptography and cryptanalysis. It runs under Windows, MacOS and Linux. It is supported and used by universities all over the world.
+JCrypTool (JCT) is the most wide-spread platform independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X and Linux. It is supported and used by universities all over the world.
 
 The following two tables contain smaller and bigger projects for the JCrypTool platform. The first table contains [crypto related project ideas](#wiki-crypto-related-ideas), the second table [non-crypto related project ideas](#wiki-non-crypto-related-ideas). Each project is either in status **idea**, currently **active** or **finished**. 
 
