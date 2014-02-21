@@ -258,8 +258,8 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>021</td>
-		<td><strong>Admin tool for an automatic metadata update of the integrated BouncyCastle API</strong><br>
-Currently the crypto service providers FlexiProvider (FP) and BouncyCastle (BC) are used in JCT. Only for FP versions JCT has the feature to automatically adopt its offered functions when updating the shipped FlexiProvider plug-in. The reason is, that only FP describes its functions in special metadata which is extracted into an XML file which is used at runtime by JCT. This keeps the JCrypTool program up-to-date dynamically when a new FP library is released and the corresponding JCrypTool updated with it (this means that JCT will adapt its menus and the dynamic wizards in the function-centric view to always match a new FP version).
+		<td><strong>Admin tool for an automatic metadata update of the integrated Bouncy Castle API</strong><br>
+Currently the crypto service providers FlexiProvider (FP) and Bouncy Castle (BC) are used in JCT. Only for FP versions JCT has the feature to automatically adopt its offered functions when updating the shipped FlexiProvider plug-in. The reason is, that only FP describes its functions in special metadata which is extracted into an XML file which is used at runtime by JCT. This keeps the JCrypTool program up-to-date dynamically when a new FP library is released and the corresponding JCrypTool updated with it (this means that JCT will adapt its menus and the dynamic wizards in the function-centric view to always match a new FP version).
 
 An important task for JCT and for BC will be to maintain such metadata in BC and implement an admin tool for BC, as BC will be the default crypto provider for JCT in the future. The admin tool may be an Eclipse IDE plug-in or a command line tool which is not intended to be shipped to the end-user, it is an internal tool for the JCT developers.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
