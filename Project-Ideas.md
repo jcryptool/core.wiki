@@ -564,8 +564,8 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
     </tr>
     <tr>
 		<td>047</td>
-		<td><strong>Digital Signature Verification Vizualization</strong><br>
-		Vizualization of the Digital Signature Verification.<br>
+		<td><strong>Digital Signature Verification Visualization</strong><br>
+		Visualization of the Digital Signature Verification.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English/ German</td>
 		<td>Eckehard Hermann</td>
