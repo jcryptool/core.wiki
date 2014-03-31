@@ -19,6 +19,7 @@ This [crypto plug-in list](Releases-1.0.0-Crypto-Plug-ins) shows the plug-ins **
 
 ###Plug-ins
 * New visualization plug-in SSL/TLS by FH Hagenberg
+* New visualization plug-in Signature-Verification by FH Hagenberg
 
 ##Bugfixes
 ###Core
