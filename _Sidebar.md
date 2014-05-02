@@ -5,7 +5,7 @@
 
 **Conventions**
 * [[Coding Conventions|Coding-Conventions]]
-* [[GUI Guideline|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]] (PDF)
+* [[GUI Guidelines|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]] (PDF)
 
 **Releases**
 * [[Release Plan|Release-Plan]]
