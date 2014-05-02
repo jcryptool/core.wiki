@@ -1,0 +1,1 @@
+Need help? Feel free to visit [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) and ask your question. We'll be happy to assist you!
