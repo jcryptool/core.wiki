@@ -22,7 +22,7 @@ New JCrypTool developers must pay attention to the following pages and may be in
 Pay special attention to our coding conventions and GUI guideline:
 
 * [[Coding Conventions|Coding-Conventions]]
-* [[GUI Guideline|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
+* [[GUI Guideline|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]] (PDF)
 * [[Resources|Resources]]
 
 ## Experienced Developers
