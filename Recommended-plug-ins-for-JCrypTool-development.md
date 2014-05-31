@@ -19,3 +19,6 @@ Generally we do not use UML diagrams but you are of course welcome to design and
 
 ##Build
 [EclipseNSIS](http://eclipsensis.sourceforge.net/) is used to create the exe-installers for Windows. This plug-in works on Windows operating systems only.
+
+##Eclipse 4
+The installation of some [e4 Tools](http://download.eclipse.org/e4/downloads/) are recommended. Use the latest version and copy the update site location URL into your Eclipse update manager. Only install **E4 CSS Spy** and the **Eclipse e4 Tools**, others are not required.
