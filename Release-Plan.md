@@ -157,4 +157,4 @@ Final release candidate.
 ##Final 1.0.0 (scheduled for 2014)
 First stable release 1.0.0.
 
-**Based on Eclipse 3.7.2. Each core plug-in will have 1.0.0 as version information.**
+**Based on Eclipse 4.4.0. Each core plug-in will have 1.0.0 as version information.**
