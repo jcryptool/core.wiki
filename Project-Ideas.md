@@ -88,7 +88,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>006</td>
-		<td><strong>[[S/MIME & PGP|Project: SMIME & PGP]]</strong><br>
+		<td><strong>[[S/MIME & PGP|Project - SMIME & PGP]]</strong><br>
 		A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -100,7 +100,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>007</td>
-		<td><strong>[[S/MIME|Project: SMIME]]</strong><br>
+		<td><strong>[[S/MIME|Project - SMIME]]</strong><br>
 		A demonstration of the S/MIME standard for secure e-mail. Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			basic Java and Eclipse plug-in developer skills, English</td>
@@ -144,7 +144,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>011</td>
-		<td><strong>[[Huffman Code|Project: Huffman Code]]</strong><br>
+		<td><strong>[[Huffman Code|Project - Huffman Code]]</strong><br>
 		A visualization of Huffman codes.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -156,7 +156,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>012</td>
-		<td><strong>[[Entropy|Project: Entropy]]</strong><br>
+		<td><strong>[[Entropy|Project - Entropy]]</strong><br>
 		Comprehensive entropy plug-in for entropy education and entropy application in cryptanalysis (for texts from different languages). Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -198,7 +198,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>016</td>
-		<td><strong>[[Stream Cipher|Project: Stream Cipher]]</strong><br>
+		<td><strong>[[Stream Cipher|Project - Stream Cipher]]</strong><br>
 		Stream cipher visualization for education.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -210,7 +210,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>017</td>
-		<td><strong>[[Side-Channel Attacks|Project: Side-Channel Attacks]]</strong><br>
+		<td><strong>[[Side-Channel Attacks|Project - Side-Channel Attacks]]</strong><br>
 		Design and prevention of side-channel attacks.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -234,7 +234,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>019</td>
-		<td><strong>[[Cube Attack|Project: Cube Attack]]</strong><br>
+		<td><strong>[[Cube Attack|Project - Cube Attack]]</strong><br>
 		New attack idea against symmetric ciphers. Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -246,7 +246,7 @@ More information is available from the JCrypTool community which you may contact
 	</tr>
 	<tr>
 		<td>020</td>
-		<td><strong>[[Steganography|Project: Steganography]]</strong><br>
+		<td><strong>[[Steganography|Project - Steganography]]</strong><br>
 		Visualization of different methods of steganography.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -272,7 +272,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>022</td>
-		<td><strong>[[Key Storage|Project: Key Storage]]</strong><br>
+		<td><strong>[[Key Storage|Project - Key Storage]]</strong><br>
 		Alternate password storage for non-FlexiProvider algorithms.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -284,7 +284,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>023</td>
-		<td><strong>[[Cryptanalysis|Project: Cryptanalysis]]</strong><br>
+		<td><strong>[[Cryptanalysis|Project - Cryptanalysis]]</strong><br>
 		Various tools for analysis of already implemented ciphers/protocols/formats.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -306,7 +306,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>025</td>
-		<td><strong>[[Hashes Visualization|Project: Hashes Visualization]]</strong><br>
+		<td><strong>[[Hashes Visualization|Project - Hashes Visualization]]</strong><br>
 		Visualize hash sensitivity (analogue to CrypTool 1).<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -318,7 +318,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>026</td>
-		<td><strong>[[Certificate Validity|Project: Certificate Validity]]</strong><br>
+		<td><strong>[[Certificate Validity|Project - Certificate Validity]]</strong><br>
 		Visualize the certificate validity models (shell and chain). Pre-work for this project is available.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -330,7 +330,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>027</td>
-		<td><strong>[[Knapsack Cipher|Project: Knapsack Cipher]]</strong><br>
+		<td><strong>[[Knapsack Cipher|Project - Knapsack Cipher]]</strong><br>
 		Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -342,7 +342,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>028</td>
-		<td><strong>[[Rabin Cipher|Project: Rabin Cipher]]</strong><br>
+		<td><strong>[[Rabin Cipher|Project - Rabin Cipher]]</strong><br>
 		Implement and visualize the Rabin public key cipher (1979).<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -374,7 +374,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>031</td>
-		<td><strong>[[Screencast English|Project: Screencast English]]</strong><br>
+		<td><strong>[[Screencast English|Project - Screencast English]]</strong><br>
 		Create English screencasts or videos for certain cryptographic operations (should be identical with #032). Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge, English</td>
 		<td>Bernhard Esslinger</td>
@@ -385,7 +385,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>032</td>
-		<td><strong>[[Screencast German|Project: Screencast German]]</strong><br>
+		<td><strong>[[Screencast German|Project - Screencast German]]</strong><br>
 		Create German screencasts or videos for certain cryptographic operations (should be identical with #031). Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge, German</td>
 		<td>Bernhard Esslinger</td>
@@ -396,7 +396,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>033</td>
-		<td><strong>[[Crypto Cheat Sheets English|Project: Crypto Cheat Sheets English]]</strong><br>
+		<td><strong>[[Crypto Cheat Sheets English|Project - Crypto Cheat Sheets English]]</strong><br>
 		Develop English cheat sheets for certain cryptographic operations (must be identical with #034). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse plug-in developer knowledge, English</td>
@@ -408,7 +408,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>034</td>
-		<td><strong>[[Crypto Cheat Sheets German|Project: Crypto Cheat Sheets German]]</strong><br>
+		<td><strong>[[Crypto Cheat Sheets German|Project - Crypto Cheat Sheets German]]</strong><br>
 		Develop German cheat sheets for certain cryptographic operations (must be identical with #033). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
 			basic Eclipse plug-in developer knowledge, German</td>
@@ -420,7 +420,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>035</td>
-		<td><strong>[[Digital Signature Visualization|Project: Digital Signature Visualization]]</strong><br>
+		<td><strong>[[Digital Signature Visualization|Project - Digital Signature Visualization]]</strong><br>
 		Develop a digital signature visualization plug-in to fully visualize the generation process of a digital signature.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -444,7 +444,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>037</td>
-		<td><strong>[[SHA3 Candidates|Project: SHA3 Candidates]]</strong><br>
+		<td><strong>[[SHA3 Candidates|Project - SHA3 Candidates]]</strong><br>
 		Implement and visualize all SHA3 candidates. #018 already implemented three of them; this task 	should extend the created plug-in and provide implementations for the other SHA3 candidates.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -456,7 +456,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>038</td>
-		<td><strong>[[Steganalysis|Project: Steganalysis]]</strong><br>
+		<td><strong>[[Steganalysis|Project - Steganalysis]]</strong><br>
 		Implement and visualize classic and modern methods of steganalysis.<br>
 		<strong>Knowledge prerequisite:</strong> strong
 			statistical/cryptographic knowledge, good Java and Eclipse plug-in developer skills, English</td>
@@ -468,7 +468,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>039</td>
-		<td><strong>[[Homomorphic Signatures for Digital Photographs|Project: Homomorphic Signatures for Digital Photographs]]</strong><br>
+		<td><strong>[[Homomorphic Signatures for Digital Photographs|Project - Homomorphic Signatures for Digital Photographs]]</strong><br>
 		Homomorphic signatures for digital photographs.<br>
 		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
 			good Java and Eclipse plug-in developer skills, English</td>
@@ -480,7 +480,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>040</td>
-		<td><strong>[[Comprehensive LFSR Builder|Project: Comprehensive LFSR Builder]]</strong><br>
+		<td><strong>[[Comprehensive LFSR Builder|Project - Comprehensive LFSR Builder]]</strong><br>
 		Implement and visualize the analysis of LFSR algorithms.<br>
 		<strong>Knowledge prerequisite:</strong> strong knowledge of modern
 			symmetric cryptography, good Java and Eclipse plug-in
@@ -493,7 +493,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>041</td>
-		<td><strong>[[User Help English|Project: User Help English]]</strong><br>
+		<td><strong>[[User Help English|Project - User Help English]]</strong><br>
 		Extend the English online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be identical with #042.<br>
 		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
 			basic Eclipse plug-in developer skills, English</td>
@@ -505,7 +505,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>042</td>
-		<td><strong>[[User Help German|Project: User Help German]]</strong><br>
+		<td><strong>[[User Help German|Project - User Help German]]</strong><br>
 		Extend the German online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be
 			identical with #041.<br>
 		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
@@ -684,7 +684,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>002</td>
-		<td><strong>[[Basic Screencast English|Project: Basic Screencast English]]</strong><br>
+		<td><strong>[[Basic Screencast English|Project - Basic Screencast English]]</strong><br>
 		Create an English screencast or video demonstrating the 	general functionality/ usage of JCrypTool (should be identical with #003). Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, English</td>
 		<td>Dominik Schadow</td>
@@ -695,7 +695,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>003</td>
-		<td><strong>[[Basic Screencast German|Project: Basic Screencast German]]</strong><br>
+		<td><strong>[[Basic Screencast German|Project - Basic Screencast German]]</strong><br>
 		Create a German screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #002). Output will be integrated in our portal.<br>
 		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, German</td>
 		<td>Dominik Schadow</td>
@@ -706,7 +706,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>004</td>
-		<td><strong>[[Hex Editor|Project: Hex Editor]]</strong><br>
+		<td><strong>[[Hex Editor|Project - Hex Editor]]</strong><br>
 		Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.<br>
 		<strong>Knowledge prerequisite:</strong> Good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -717,7 +717,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>005</td>
-		<td><strong>[[XML Editor|Project: XML Editor]]</strong><br>
+		<td><strong>[[XML Editor|Project - XML Editor]]</strong><br>
 		Develop a basic XML editor as Eclipse plug-in working in a RCP.<br>
 		<strong>Knowledge prerequisite:</strong> strong Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -728,7 +728,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>006</td>
-		<td><strong>[[User Feedback|Project: User Feedback]]</strong><br>
+		<td><strong>[[User Feedback|Project - User Feedback]]</strong><br>
 		Develop a plug-in which enables users to send feedback for JCrypTool from inside the RCP. Users should enter a comment and can select a mark for JCrypTool. Besides that it should be possible to submit a bug report (including a stack trace) with the same functionality.<br>
 			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -739,7 +739,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>007</td>
-		<td><strong>[[Eclipse e4 Migration Test|Project: Eclipse e4 Migration Test]]</strong><br>
+		<td><strong>[[Eclipse e4 Migration Test|Project - Eclipse e4 Migration Test]]</strong><br>
 		Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.3 release). Document all changes required to make JCrypTool compile and run under the new Eclipse version.<br>
 			<strong>Knowledge prerequisite:</strong> strong Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -750,7 +750,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>008</td>
-		<td><strong>[[Hudson Build Process|Project: Hudson Build Process]]</strong><br>
+		<td><strong>[[Hudson Build Process|Project - Hudson Build Process]]</strong><br>
 		Set up and document the complete JCrypTool build process on Hudson using the existing
 			Maven/ Tycho configuration.<br>
 			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, good Hudson knowledge, good Maven/ Tycho knowledge, English</td>
@@ -762,7 +762,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>009</td>
-		<td><strong>[[Automatic Update Check|Project: Automatic Update Check]]</strong><br>
+		<td><strong>[[Automatic Update Check|Project - Automatic Update Check]]</strong><br>
 		Configure the JCrypTool update manager to check for updates once a month.<br>
 			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
@@ -773,7 +773,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 	</tr>
 	<tr>
 		<td>010</td>		
-		<td><strong>[[Automatic Tests|Project: Automatic Tests]]</strong><br>
+		<td><strong>[[Automatic Tests|Project - Automatic Tests]]</strong><br>
 		Explore Eclipse Jubula and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.<br>
 			<strong>Knowledge prerequisite:</strong> Good Java and Eclipse plug-in developer skills, English</td>
 		<td>Dominik Schadow</td>
