@@ -2,14 +2,14 @@ JCrypTool (JCT) is the most wide-spread platform independent e-learning program 
 
 The following two tables contain smaller and bigger projects for the JCrypTool platform. The first table contains [crypto related project ideas](#wiki-crypto-related-ideas), the second table [non-crypto related project ideas](#wiki-non-crypto-related-ideas). Each project is either in status **idea**, currently **active** or **finished**. 
 
-Even a **finished** project may be extended with new features in a new project. In case you are interested in an **active** project, do not hesitate to [contact](http://groups.google.com/group/jcryptool-developers) us; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
+Even a **finished** project may be extended with new features in a new project. In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
 
-Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](http://groups.google.com/group/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
+Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
 
-If you have questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](http://groups.google.com/group/jcryptool-developers).
+If you have questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](https://groups.google.com/forum/#!forum/jcryptool-developers).
 
 ##Proceeding
-Please [contact](http://groups.google.com/group/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will change the status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/crypto/issues) or [crypto](https://github.com/jcryptool/core/issues)), in which you track your progress.
+Please [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will change the status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/crypto/issues) or [crypto](https://github.com/jcryptool/core/issues)), in which you track your progress.
 
 ##Specifications
 More information about a project idea is normally available by clicking on the project title. The specifications given there are not very strict and normally not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse compatibility, which means the usage of Eclipse functionality like SWT, JFace and API.
@@ -20,7 +20,7 @@ Most projects listed below require at least some Eclipse plug-in and RCP develop
 Normally, all JCrypTool plug-ins are available in English and German. However, in case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
 
 ##Contact Options
-More information is available from the JCrypTool community which you may contact in the [JCrypTool Developers Group](http://groups.google.com/group/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
+More information is available from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
 ##Crypto Related Projects
 
