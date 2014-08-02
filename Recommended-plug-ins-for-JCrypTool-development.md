@@ -1,4 +1,4 @@
-This list contains some recommendations for plug-ins we are using to develop JCrypTool. Code Quality plug-ins are a must use, including the JCrypTool Checkstyle configuration. Use a resource bundle editor to provide identical resource files for all plug-in languages. 
+This list contains some recommendations for plug-ins we are using to develop JCrypTool. Code Quality plug-ins are a must use, including the JCrypTool Checkstyle configuration. Use a resource bundle editor to provide identical resource files for all plug-in languages. Other plug-ins are optional.
 
 Use the Eclipse update manager or the [Eclipse Marketplace](http://marketplace.eclipse.org) for an easy installation.
 
