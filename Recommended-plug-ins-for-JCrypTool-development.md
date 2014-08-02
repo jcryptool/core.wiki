@@ -4,6 +4,8 @@ Use the Eclipse update manager or the [Eclipse Marketplace](http://marketplace.e
 
 # Required Plug-ins
 
+Execute these plug-ins frequently. FindBugs identifies a lot of nasty bugs that will cause problems sooner or later. Checkstyle configured to use the JCrypTool configuration makes sure all our code has some common structure. You are required to remove the identified warnings before pushing your sources!
+
 ## Code Quality
 [Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for configurable violations. You should use our [Checkstyle](https://raw.github.com/jcryptool/doc/master/Development/JCrypTool-Checkstyle.xml) configuration. Right click and save this file to your disk or clone our [doc](https://github.com/jcryptool/doc) repository.
 
