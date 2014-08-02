@@ -1,6 +1,6 @@
 This list contains some recommendations for plug-ins we are using to develop JCrypTool. Code Quality plug-ins are a must use, including the JCrypTool Checkstyle configuration. Other plug-ins are optional.
 
-Use the Eclipse update manager or the [Eclipse Marketplace](http://marketplace.eclipse.org) for an easy installation.
+Use the Eclipse update manager or the [Eclipse Marketplace](http://marketplace.eclipse.org) for an easy installation wherever possible.
 
 # Required Plug-ins
 
