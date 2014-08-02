@@ -12,6 +12,8 @@ Execute these plug-ins frequently. FindBugs identifies a lot of nasty bugs that 
 ### Eclipse Code Formatter
 Open the Eclipse preferences and switch to the **Java - Code Style - Formatter** page. Click on **Import...** and switch to the **doc** repository. Watch out for the **Development** folder in there and select the **JCrypTool-Formatter.xml** file. Click **Open** and after that **Apply** in the main preferences dialog.
 
+![Configure the Eclipse code formatter to use the JCrypTool code style configuration](images/plug-ins_formatter.jpg)
+
 ### Checkstyle
 [Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for configurable violations. You should use our [Checkstyle](https://raw.github.com/jcryptool/doc/master/Development/JCrypTool-Checkstyle.xml) configuration. Right click and save this file to your disk or clone our [doc](https://github.com/jcryptool/doc) repository.
 
