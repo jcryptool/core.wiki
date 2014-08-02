@@ -110,10 +110,3 @@ Open the file **jcryptool.product** file located in the **org.jcryptool.product*
 JCrypTool will be launched in the language defined in your operating systems regional settings. Follow the instructions provided [[here|Changing-the-JCrypTool-Runtime-Language]] to switch the active language.
 
 **Important:** From time to time, new plug-ins or features will be added to the default JCrypTool configuration. After checking out those projects and/ or updating the corresponding features, you must use the **Launch an Eclipse application** link again to update your run entry configuration (otherwise the projects will be available in your workspace but won't be available during JCrypTool runtime). Remember to click the **Add required plug-ins** button after that.
-
-##Configuring your development environment
-Open the Eclipse preferences and switch to the **Java - Code Style - Formatter** page. Click on **Import...** and switch to the **doc** repository. Watch out for the **Development** folder in there and select the **JCrypTool-Formatter.xml** file. Click **Open** and after that **Apply** in the main preferences dialog.
-
-In case you have installed the **Checkstyle** plug-in (we strongly encourage that), switch to the **Checkstyle** preference page and click on **New...**. Select **External Configuration File** in the **Type** drop down and enter **JCrypTool Checkstyle** as **Name**. Click on **Browse...** and navigate to the **Development** folder in the **doc** repository again. Select the **JCrypTool-Checkstyle.xml** file and click on **Open**. Highlight the new JCrypTool Checkstyle entry in the table and click on **Set as Default** and on **OK** afterwards. 
-
-**Any plug-in project in one of our official JCrypTool Git repositories is required to format its code according to our formatter configuration and to use Checkstyle to verify and rework according to our Checkstyle configuration.**
