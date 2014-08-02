@@ -2,3 +2,8 @@ This small JCrypTool coding conventions guide is a must read for any JCrypTool d
 
 # Code Quality
 We have three required plug-ins that ensure code quality: **Checkstyle**, **FindBugs** and **Eclipse ResourceBundle Editor**. You are required to use these plug-ins and configure Checkstyle to use the JCrypTool Checkstyle configuration. Plug-in information including setup instructions are available [[here|Plug-ins-for-JCrypTool-development]].
+
+Take these warnings seriously! We are thankful for every donated plug-in, but no developer wants to take over support for a crypto plug-in containing classes with thousands of lines all located in the constructor or one method. **Clean Code** is what we are looking for (read **http://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882** by Robert C. Martin in case you don't understand that).
+
+# Language
+We are an international project, all code (classes, methods, variables and so on) and all Javadoc have to be written in English.
