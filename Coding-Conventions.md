@@ -5,5 +5,8 @@ We have three required plug-ins that ensure code quality: **Checkstyle**, **Find
 
 Take these warnings seriously! We are thankful for every donated plug-in, but no developer wants to take over support for a crypto plug-in containing classes with thousands of lines all located in the constructor or one method. **Clean Code** is what we are looking for (read **http://www.amazon.de/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882** by Robert C. Martin in case you don't understand that).
 
+# Deprecation Warnings
+Don't use any deprecated classes or methods. There are always replacements for these classes, and generally these replacements are highlighted in Javadoc.
+
 # Language
 We are an international project, all code (classes, methods, variables and so on) and all Javadoc have to be written in English.
