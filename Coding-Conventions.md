@@ -10,3 +10,6 @@ Don't use any deprecated classes or methods. There are always replacements for t
 
 # Language
 We are an international project, all code (classes, methods, variables and so on) and all Javadoc have to be written in English.
+
+# Check your Build Configuration
+Other than classes new files like images or HTML help files are not automatically included in the plug-in build. In other words: These files will not be available at runtime as long as you don't configure to add them. Open the plug-in's **build.properties** file and select all files required during runtime.
