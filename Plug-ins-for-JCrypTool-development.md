@@ -21,8 +21,10 @@ Open the preferences, switch to the **Checkstyle** preference page and click on 
 
 ![Configure Checkstyle to use the JCrypTool Checkstyle configuration](images/plug-ins_checkstyle.jpg)
 
+Checkstyle is enabled now but does not scan your plug-in automatically. Right click on your plug-in in the **Package Explorer**, select the **Checkstyle** submenu and **Check Code with Checkstyle**. All violations will be listed in the normal Eclipse **Problems** view.
+
 ### FindBugs
-[FindBugs](http://findbugs.sourceforge.net/) scans your code for bugs and various other problems. We recommend scanning your code before pushing it to our repository.
+[FindBugs](http://findbugs.sourceforge.net/) on demand scans your code for bugs and various other problems. Scan your code  often, at least before pushing it to our repository.
 
 ### Eclipse ResourceBundle Editor
 As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, you should use [Eclipse ResourceBundle Editor](http://sourceforge.net/projects/eclipse-rbe). This way you can easily make sure, that all resource keys are fully available in both supported languages. Download the archive file and unzip it into the **dropins** folder in your Eclipse installation.
