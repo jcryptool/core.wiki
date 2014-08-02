@@ -1,4 +1,4 @@
-This list contains some recommendations for plug-ins we are using to develop JCrypTool. Code Quality plug-ins are a must use, including the JCrypTool Checkstyle configuration. Use a resource bundle editor to provide identical resource files for all plug-in languages. Other plug-ins are optional.
+This list contains some recommendations for plug-ins we are using to develop JCrypTool. Code Quality plug-ins are a must use, including the JCrypTool Checkstyle configuration. Other plug-ins are optional.
 
 Use the Eclipse update manager or the [Eclipse Marketplace](http://marketplace.eclipse.org) for an easy installation.
 
@@ -9,8 +9,7 @@ Use the Eclipse update manager or the [Eclipse Marketplace](http://marketplace.e
 
 [FindBugs](http://findbugs.sourceforge.net/) scans your code for bugs and various other problems. We recommend scanning your code before pushing it to our repository.
 
-## Internationalization
-As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, we recommend using the [Eclipse ResourceBundle Editor](http://sourceforge.net/projects/eclipse-rbe). This way you can easily make sure, that all resource keys are fully available in both supported languages. Download the archive file and unzip it into the **dropins** folder in your Eclipse installation.
+As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, you should use [Eclipse ResourceBundle Editor](http://sourceforge.net/projects/eclipse-rbe). This way you can easily make sure, that all resource keys are fully available in both supported languages. Download the archive file and unzip it into the **dropins** folder in your Eclipse installation.
 
 # Optional Plug-ins
 
