@@ -1,3 +1,6 @@
+**Home**
+* [[Main Page|Home]]
+
 **Developers**
 * [[Project Ideas|project-Ideas]]
 * [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
