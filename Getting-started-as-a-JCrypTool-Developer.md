@@ -111,4 +111,4 @@ JCrypTool will be launched in the language defined in your operating systems reg
 
 **Important:** From time to time, new plug-ins or features will be added to the default JCrypTool configuration. After checking out those projects and/ or updating the corresponding features, you must use the **Launch an Eclipse application** link again to update your run entry configuration (otherwise the projects will be available in your workspace but won't be available during JCrypTool runtime). Remember to click the **Add required plug-ins** button after that.
 
-**Now it is time to read all about our [[Coding Conventions|Coding-Conventions]] and to setup some required [[plug-ins|Plug-ins-for-JCrypTool-development]].**
+**Now it is time to read all about our [[Coding Conventions|Coding-Conventions]] and to setup some required [[plug-ins|Plugins-for-JCrypTool-development]].**
