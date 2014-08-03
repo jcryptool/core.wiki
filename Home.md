@@ -18,7 +18,7 @@ New JCrypTool developers must pay attention to the following pages and may be in
 * [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
 * [[Coding Conventions|Coding-Conventions]]
 * [[GUI Guidelines|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]] (PDF)
-* [[Plug-ins for JCrypTool development|Plug-ins-for-JCrypTool-development]]
+* [[Plug-ins for JCrypTool development|Plugins-for-JCrypTool-development]]
 * [[Creating a new plug-in for JCrypTool|Creating-a-new-Plug-in]]
 
 ## Experienced Developers
