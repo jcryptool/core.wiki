@@ -17,5 +17,15 @@ in your code is just wrong.
 # Language
 We are an international project, all code (classes, methods, variables and so on) and all Javadoc have to be written in English.
 
+# Logging
+Use the JCrypTool logging provided by the **org.jcryptool.core.logging** plug-in. Using
+
+    e.printStackTrace();
+
+in your code is just wrong and the exception will be lost.
+
+# Fonts, colors and other resources
+The plug-in **org.jcryptool.core.util** provides lots service classes for an easy access to system fonts and colors. You should use this plug-in instead of implementing your own solution.
+
 # Check your Build Configuration
 Other than classes new files like images or HTML help files are not automatically included in the plug-in build. In other words: These files will not be available at runtime as long as you don't configure to add them. Open the plug-in's **build.properties** file and select all files required during runtime.
