@@ -9,7 +9,7 @@ The only difference between Eclipse and JCrypTool plug-ins are the extension poi
 ##Conventions
 There are not too many conventions for developing a JCrypTool plug-in. You are required to use the JCrypTool code formatter template and the JCrypTool Checkstyle configuration as described [[here|Plugins-for-JCrypTool-development]]. Have a look at our [[Getting started as a JCrypTool Developer|Getting-started-as-a-JCrypTool-Developer]] guide for a complete introduction.
 
-For a consistent user interface, please use plug-in (English) and Plug-in (German) with a hyphen. We encourage you to take screenshots on OS X if you have the possibility.
+For a consistent user interface and spelling, please consistently write the word **plug-in** (English) and **Plug-in** (German) with a hyphen. We encourage you to take screenshots on OS X if you have the possibility.
 
 ##Adding the new plug-in to JCrypTool
 After creating a new (crypto) plug-in, this plug-in must be added to one of our features in order to be shipped with the next JCrypTool release. Simply open the feature.xml of the corresponding feature (all feature projects end with *.feature*), switch to the Plug-ins tab and use the *Add...* button to add your feature. In case your plug-in has a dependency on another new plug-in (like a supporting third party library), this plug-in must be added in the same way to the same feature.
