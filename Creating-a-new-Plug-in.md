@@ -7,7 +7,7 @@ The only difference between Eclipse and JCrypTool plug-ins are the extension poi
 **Please check your build.properties before pushing your sources. All resources, like images, icons, help files, must be added manually to the binary build section. If you don't do this, the files will be missing in the binary build. You can easily test the completeness by exporting the complete JCrypTool product.**
 
 ##Conventions
-There are not too many conventions for developing a JCrypTool plug-in. You are required to use the JCrypTool code formatter template and the JCrypTool checkstyle configuration as described [[here|Plugins-for-JCrypTool-development]]. Have a look at our [[Getting started as a JCrypTool Developer|Getting-started-as-a-JCrypTool-Developer]] guide for a complete introduction.
+There are not too many conventions for developing a JCrypTool plug-in. You are required to use the JCrypTool code formatter template and the JCrypTool Checkstyle configuration as described [[here|Plugins-for-JCrypTool-development]]. Have a look at our [[Getting started as a JCrypTool Developer|Getting-started-as-a-JCrypTool-Developer]] guide for a complete introduction.
 
 For a consistent user interface, please use plug-in (English) and Plug-in (German) with a hyphen. We encourage you to take screenshots on OS X if you have the possibility.
 
