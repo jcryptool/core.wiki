@@ -1,6 +1,8 @@
 # Welcome to the JCrypTool Wiki!
 
-Our wiki contains the latest and most important information for **JCrypTool Core** and **JCrypTool Crypto** developers and can be filled with information by any project member. Basic information on plug-in development is contained in the **Developer Guide** section in the JCrypTool online help. End-users interested in learning and using cryptography will only find information in the **User Guide** section in the JCrypTool help included in every release. 
+Our wiki contains the latest and most important information for **JCrypTool Core** and **JCrypTool Crypto** developers and can be filled with information by any project member.
+
+Basic information on plug-in development is contained in the **Developer Guide** section in the JCrypTool online help. End-users interested in learning and using cryptography will only find information in the **User Guide** section in the JCrypTool help included in every release. 
 
 Don't forget to have a look at our presentation [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true) (PDF). This presentation is intended for new developers who want to create their own crypto plug-ins for JCrypTool.
 
