@@ -1,4 +1,4 @@
-**Make sure you read and understand our [[Coding Conventions|Coding-Conventions]] and install/ configure some required [[plug-ins|Plugins-for-JCrypTool-development]] before starting a new plug-in project!**
+**Make sure you have read and understood our [[Coding Conventions|Coding-Conventions]] and installed/ configured the required [[plug-ins|Plugins-for-JCrypTool-development]] before starting a new plug-in project!**
 
 Any JCrypTool plug-in starts as a normal Eclipse plug-in project. This is the case for both, crypto and non-crypto plug-ins. Use the Eclipse wizards and tools to get started with a new plug-in. Do **not** copy an existing plug-in, this creates a total mess and requires too much refactoring. Start with a fresh project for every plug-in.
 
