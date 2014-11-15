@@ -3,10 +3,16 @@
 The following task has to be executed by a JCrypTool Core or Crypto member with write access to our repositories core and crypto. As a plug-in developer, you do not have sufficient rights to do this!
 
 `git remote add -f [remote name] [remote url]`
-Check with **git remote** for success, list must contain the new remote repository
 
-2. **git merge -s ours --no-commit _\[remote name]_/master**
-3. **git read-tree --prefix= -u _\[remote name]_/master**
-4. **git commit -m "message"**
-5. **git push**
-6. **git remote remove _\[remote name]_**
+
+Check with **git remote** for success, the list must contain the new remote repository
+
+`git merge -s ours --no-commit [remote name]/master`
+
+`git read-tree --prefix= -u [remote name]/master`
+
+`git commit -m "message"`
+
+`git push`
+
+`git remote remove [remote name]`
