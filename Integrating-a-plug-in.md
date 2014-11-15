@@ -2,6 +2,7 @@
 
 The following task has to be executed by a JCrypTool Core or Crypto member with write access to our repositories core and crypto. As a plug-in developer, you do not have sufficient rights to do this!
 
+1. Add the other repository
 `git remote add -f [remote name] [remote url]`
 
 
