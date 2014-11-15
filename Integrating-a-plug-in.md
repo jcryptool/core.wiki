@@ -14,7 +14,7 @@ The following task has to be executed by a JCrypTool Core or Crypto member with 
 
     `git merge -s ours --no-commit [remote name]/master`
 
-4. 
+4. Read the tree information into the index
 
     `git read-tree --prefix= -u [remote name]/master`
 
