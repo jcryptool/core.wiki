@@ -4,7 +4,7 @@ The following task has to be executed by a JCrypTool Core or Crypto member with 
 
 1. Add the other repository
 
-`git remote add -f [remote name] [remote url]`
+    `git remote add -f [remote name] [remote url]`
 
 2. Check for success, this list must contain the new remote repository
 
