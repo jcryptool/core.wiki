@@ -8,17 +8,22 @@ The following task has to be executed by a JCrypTool Core or Crypto member with 
 
 2. Check for success, this list must contain the new remote repository
 
-`git remote`
+    `git remote`
 
 3. Merge
 
-`git merge -s ours --no-commit [remote name]/master`
+    `git merge -s ours --no-commit [remote name]/master`
 
+4. 
 
-`git read-tree --prefix= -u [remote name]/master`
+    `git read-tree --prefix= -u [remote name]/master`
 
-`git commit -m "message"`
+5. Commit and push alll changes
 
-`git push`
+    `git commit -m "Integrated the plug-in"`
 
-`git remote remove [remote name]`
+    `git push`
+
+6. Remove the added remote repository
+    
+    `git remote remove [remote name]`
