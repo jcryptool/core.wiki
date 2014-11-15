@@ -4,8 +4,8 @@ The following task has to be executed by a JCrypTool Core or Crypto member with 
 
 1. **git remote add -f _\[remote name] \[remote url]_**
 2. Check with **git remote** for success, list must contain the new remote repository
-3. **git merge -s ours --no-commit \[remote name]/master**
-4. **git read-tree --prefix= -u \[remote name]/master**
+3. **git merge -s ours --no-commit _\[remote name]_/master**
+4. **git read-tree --prefix= -u _\[remote name]_/master**
 5. **git commit -m "message"**
 6. **git push**
-7. **git remote remove \[remote name]**
+7. **git remote remove _\[remote name]_**
