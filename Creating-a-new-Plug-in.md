@@ -25,4 +25,4 @@ Adding the plug-in to the feature does ship your plug-in with the next release. 
 4. Click on the *Apply* button and *Run* your local JCrypTool
 
 ##Releasing your plug-in
-Have a look at the description at [Releasing your plug-in or JCrypTool](https://github.com/jcryptool/core/wiki/Creating-a-new-Release).
+Have a look at the description at [[Releasing your plug-in or JCrypTool|Creating-a-new-Release]].
