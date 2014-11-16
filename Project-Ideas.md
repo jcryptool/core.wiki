@@ -50,6 +50,8 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 * **Start:** 05/2011
 * **End:**
 
+---
+
 ###[002] S/MIME & PGP (idea)
 A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.
 
