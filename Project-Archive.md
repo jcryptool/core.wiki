@@ -9,6 +9,8 @@ Command line interface for crypto functionality.
 * **Start:** 05/2009
 * **End:** 01/2010
 
+---
+
 ###[002] Actions View
 Action history view with replay functionality (like a macro recorder) for all algorithm operations (classic and modern).
 
@@ -17,6 +19,8 @@ Action history view with replay functionality (like a macro recorder) for all al
 * **Developers:** Dominik Schadow
 * **Start:** 04/2009
 * **End:** 01/2010
+
+---
 
 ###[003] Key Exchange
 An implementation of pairing based multi-partite key exchange protocols.
@@ -27,6 +31,8 @@ An implementation of pairing based multi-partite key exchange protocols.
 * **Start:** 09/2008
 * **End:** 03/2009
 
+---
+
 ###[004] Visualization
 Visualization of classic algorithms and its analysis.
 
@@ -35,6 +41,8 @@ Visualization of classic algorithms and its analysis.
 * **Developers:** Simon Leischnig
 * **Start:** 09/2008
 * **End:** 12/2009
+
+---
 
 ###[005] NumberShark
 Educational game for pupils.
@@ -45,6 +53,8 @@ Educational game for pupils.
 * **Start:** 08/2008
 * **End:** 12/2008
 
+---
+
 ###[006] Zero-Knowledge
 A visualization of zero-knowledge proofs.
 
@@ -53,6 +63,8 @@ A visualization of zero-knowledge proofs.
 * **Developers:** David Hetzl
 * **Start:** 04/2008
 * **End:** 05/2008
+
+---
 
 ###[007] Huffman Code
 A visualization of Huffman codes.
@@ -63,6 +75,8 @@ A visualization of Huffman codes.
 * **Start:** 10/2013
 * **End:** 01/2014
 
+---
+
 ###[008] Dragon Cipher
 Implementation for this modern symmetric cipher.
 
@@ -71,6 +85,8 @@ Implementation for this modern symmetric cipher.
 * **Developers:** QUT, Brisbane
 * **Start:** 09/2008
 * **End:** 02/2009
+
+---
 
 ###[009] LFSR Cipher
 Implementation for this modern symmetric cipher.
@@ -81,6 +97,8 @@ Implementation for this modern symmetric cipher.
 * **Start:** 09/2008
 * **End:** 02/2009
 
+---
+
 ###[010] Stream Cipher
 Concept/Design study: Stream cipher for education.
 
@@ -89,6 +107,8 @@ Concept/Design study: Stream cipher for education.
 * **Developers:** Christian Wagner (Uni MA)
 * **Start:** 11/2008
 * **End:** 03/2009
+
+---
 
 ###[011] SHA3
 Implement three of the SHA-3 proposals: ECHO, JH and Skein.
@@ -99,6 +119,8 @@ Implement three of the SHA-3 proposals: ECHO, JH and Skein.
 * **Start:** 10/2009
 * **End:** 03/2010
 
+---
+
 ###[012] Grille Cipher
 Visualization of the grille cipher (Fleissner Schablone).
 
@@ -107,6 +129,8 @@ Visualization of the grille cipher (Fleissner Schablone).
 * **Developers:** Patricia Quellmalz
 * **Start:** 03/2009
 * **End:** 12/2009
+
+---
 
 ###[013] Text Filter/Transform
 Implement a general dialog to filter and transform a text document (e.g. before encrypting it).
@@ -117,6 +141,8 @@ Implement a general dialog to filter and transform a text document (e.g. before 
 * **Start:** 03/2009
 * **End:** 12/2009
 
+---
+
 ###[014] Digital Signature Visualization
 Develop a digital signature visualization plug-in to fully visualize the generation process of a digital signature.
 
@@ -125,6 +151,8 @@ Develop a digital signature visualization plug-in to fully visualize the generat
 * **Developers:** FH Oberösterreich
 * **Start:** 03/2013
 * **End:** 08/2013
+
+---
 
 ###[015] Viterbi Visualization
 Implement a visualization of the Viterbi algorithm.
@@ -135,6 +163,8 @@ Implement a visualization of the Viterbi algorithm.
 * **Start:** 10/2010
 * **End:** 05/2011
 
+---
+
 ###[016] Verifiable Secret Sharing
 Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. The secret is distributed in a way that every person receives a unique part of the secret.
 
@@ -143,6 +173,8 @@ Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. Th
 * **Developers:** FH Oberösterreich
 * **Start:** 10/2011
 * **End:** 02/2012
+
+---
     
 ###[017] SSL/TLS Visualization
 Visualization of the SSL/TLS protocols.
@@ -153,6 +185,8 @@ Visualization of the SSL/TLS protocols.
 * **Start:** 10/2013
 * **End:** 03/2014
 
+---
+
 ###[018] Digital Signature Verification Visualization
 Visualization of the Digital Signature Verification.
 
@@ -161,6 +195,8 @@ Visualization of the Digital Signature Verification.
 * **Developers:** FH Oberösterreich
 * **Start:** 10/2013
 * **End:** 03/2014
+
+---
 
 ###[019] Language Switch
 Changing of the national language within JCrypTool (with automatic restart).
@@ -171,6 +207,8 @@ Changing of the national language within JCrypTool (with automatic restart).
 * **Start:** 08/2009
 * **End:** 08/2009
 
+---
+
 ###[020] Hex Editor
 Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.
 
@@ -179,6 +217,8 @@ Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replac
 * **Developers:** Anatoli Barski
 * **Start:** 11/2012
 * **End:** 11/2012
+
+---
 
 ###[021] Divider Game
 Implementation of the divider game.
