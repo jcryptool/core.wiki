@@ -1,6 +1,6 @@
 JCrypTool (JCT) is the most wide-spread platform independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X and Linux. It is supported and used by universities all over the world.
 
-The following two tables contain smaller and larger projects for the JCrypTool platform. The first table contains [crypto related project ideas](#wiki-crypto-related-ideas), the second table [non-crypto related project ideas](#wiki-non-crypto-related-ideas). Each project is either in status **idea**, **active** or **finished**. 
+The following two lists contain smaller and larger projects for the JCrypTool platform. The first list contains [crypto related project ideas](#crypto-related-projects), the second list [non-crypto related project ideas](#non-crypto-related-projects). Each project is either in status **idea**, **active** or **finished**. 
 
 Even a **finished** project may be extended with new features in a new project. In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
 
@@ -17,7 +17,7 @@ The specifications given for each task are generally not very strict and not ver
 ##Knowledge Prerequisite
 Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! What is required from the beginning is Java knowledge and some practical experience developing in this language. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
 
-Normally, all JCrypTool plug-ins are available in English and German. In case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following tables.
+Normally, all JCrypTool plug-ins are available in English and German. In case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following lists.
 
 ##Contact Options
 More information is available from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
