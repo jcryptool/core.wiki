@@ -43,7 +43,6 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 ####Knowledge Prerequisite
 * Basic cryptographic knowledge
 * Good Java and Eclipse developer plug-in knowledge
-* English
 
 ####Project Data
 * **Mentor:** Dominik Schadow
@@ -51,509 +50,787 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 * **Start:** 05/2011
 * **End:**
 
-<table>
-	<tr>
-		<th>#</th>
-		<th>Project</th>
-		<th>Mentor</th>
-		<th>Developed By</th>
-		<th>Start</th>
-		<th>End</th>
-		<th>Status</th>
-	</tr>
-	<tr>
-		<td>006</td>
-		<td><strong>[[S/MIME & PGP|Project - SMIME & PGP]]</strong><br>
-		A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>007</td>
-		<td><strong>[[S/MIME|Project - SMIME]]</strong><br>
-		A demonstration of the S/MIME standard for secure e-mail. Pre-work for this project is available.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			basic Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
+###[002] S/MIME & PGP (idea)
+A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization of the interchangeability of PGP and S/MIME formats
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[003] S/MIME (idea)
+A demonstration of the S/MIME standard for secure e-mail. Pre-work for this project is available.
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization of the S/MIME standard for secure e-mail.
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**	
 	
+###[004] Entropy (idea)
+Comprehensive Entropy plug-in for Entropy education (for texts from different languages).
+
+####Required Features
+* Plug-in for the Visualization category
+* Entropy visualization
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
 	
-	<tr>
-		<td>012</td>
-		<td><strong>[[Entropy|Project - Entropy]]</strong><br>
-		Comprehensive entropy plug-in for entropy education and entropy application in cryptanalysis (for texts from different languages). Pre-work for this project is available.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
+###[005] Stream Cipher (idea)
+Stream cipher visualization for education.
+
+####Required Features
+* Plug-in for the Visualization category
+* Stream cipher visualization
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[006] Side-Channel Attacks (idea)
+Design and prevention of side-channel attacks.
+
+####Required Features
+* Plug-in for the Visualization category
+* Design and prevention of side-channel attacks
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
 	
-	<tr>
-		<td>016</td>
-		<td><strong>[[Stream Cipher|Project - Stream Cipher]]</strong><br>
-		Stream cipher visualization for education.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>017</td>
-		<td><strong>[[Side-Channel Attacks|Project - Side-Channel Attacks]]</strong><br>
-		Design and prevention of side-channel attacks.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
+###[007] Cube Attack (idea)
+New attack idea against symmetric ciphers.
+
+####Required Features
+* Plug-in for the Visualization category
+* Cube attack visualization
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
 	
-	<tr>
-		<td>019</td>
-		<td><strong>[[Cube Attack|Project - Cube Attack]]</strong><br>
-		New attack idea against symmetric ciphers. Pre-work for this project is available.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>020</td>
-		<td><strong>[[Steganography|Project - Steganography]]</strong><br>
-		Visualization of different methods of steganography.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>021</td>
-		<td><strong>Admin tool for an automatic metadata update of the integrated Bouncy Castle API</strong><br>
+###[008] Steganography (idea)
+Visualization of different methods of steganography. This is a complex project which will be splitt into sub-tasks (issues) with the concrete selected method of steganography.
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization of different methods of steganography.
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[009] Admin tool for an automatic metadata update of the integrated Bouncy Castle API (idea)
 Currently the crypto service providers FlexiProvider (FP) and Bouncy Castle (BC) are used in JCT. Only for FP versions JCT has the feature to automatically adopt its offered functions when updating the shipped FlexiProvider plug-in. The reason is, that only FP describes its functions in special metadata which is extracted into an XML file which is used at runtime by JCT. This keeps the JCrypTool program up-to-date dynamically when a new FP library is released and the corresponding JCrypTool updated with it (this means that JCT will adapt its menus and the dynamic wizards in the function-centric view to always match a new FP version).
 
-An important task for JCT and for BC will be to maintain such metadata in BC and implement an admin tool for BC, as BC will be the default crypto provider for JCT in the future. The admin tool may be an Eclipse IDE plug-in or a command line tool which is not intended to be shipped to the end-user, it is an internal tool for the JCT developers.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java (and Eclipse plug-in) developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td>[[TU Darmstadt|http://www.tu-darmstadt.de]]</td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>022</td>
-		<td><strong>[[Key Storage|Project - Key Storage]]</strong><br>
-		Alternate password storage for non-FlexiProvider algorithms.<br>
-		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>023</td>
-		<td><strong>[[Cryptanalysis|Project - Cryptanalysis]]</strong><br>
-		Various tools for analysis of already implemented ciphers/protocols/formats.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-		<tr>
-		<td>025</td>
-		<td><strong>[[Hashes Visualization|Project - Hashes Visualization]]</strong><br>
-		Visualize hash sensitivity (analogue to CrypTool 1).<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>026</td>
-		<td><strong>[[Certificate Validity|Project - Certificate Validity]]</strong><br>
-		Visualize the certificate validity models (shell and chain). Pre-work for this project is available.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>027</td>
-		<td><strong>[[Knapsack Cipher|Project - Knapsack Cipher]]</strong><br>
-		Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>028</td>
-		<td><strong>[[Rabin Cipher|Project - Rabin Cipher]]</strong><br>
-		Implement and visualize the Rabin public key cipher (1979).<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
+An important task for JCT and for BC will be to maintain such metadata in BC and implement an admin tool for BC, as BC will be the default crypto provider for JCT in the future. The admin tool must be an JCrypTool RCP plug-in which is not intended to be shipped to the end-user, it is an internal plug-in for the JCT developers.
+
+####Required Features
+* Internal plug-in for the JCrypTool RCP
+* Updates the existing metadata by scanning the BouncyCastle library
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[010] Key Storage (idea)
+Develop an alternate password storage for non-FlexiProvider algorithms. Explore the Eclipse password storage mechanism which may be used to implement this task (preferred solution).
+
+####Required Features
+* Password storage solution for the JCrypTool platform
+* Use the Eclipse password store if possible
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Basic cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[011] Cryptanalysis (idea)
+Develop various plug-ins for analysis of already implemented cipher/protocol/format crypto plug-ins in JCrypTool. This is a complex project which will be splitt into sub-tasks (issues) with the concrete selected algorithm.
+
+####Required Features
+* Plug-in for the Analysis category
+* Analysis plug-in for a selected cipher/protocol/format crypto plug-in
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+		
+###[012] Hashes Visualization (idea)
+Visualize hash sensitivity analogue to CrypTool 1.
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization of hash sensitivity
+* Functionality must be analogue CrypTool 1
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Basic Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
 	
-	<tr>
-		<td>031</td>
-		<td><strong>[[Screencast English|Project - Screencast English]]</strong><br>
-		Create English screencasts or videos for certain cryptographic operations (should be identical with #032). Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.<br>
-		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>032</td>
-		<td><strong>[[Screencast German|Project - Screencast German]]</strong><br>
-		Create German screencasts or videos for certain cryptographic operations (should be identical with #031). Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.<br>
-		<strong>Knowledge prerequisite:</strong> Basic cryptographic knowledge, German</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>033</td>
-		<td><strong>[[Crypto Cheat Sheets English|Project - Crypto Cheat Sheets English]]</strong><br>
-		Develop English cheat sheets for certain cryptographic operations (must be identical with #034). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
-		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
-			basic Eclipse plug-in developer knowledge, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>034</td>
-		<td><strong>[[Crypto Cheat Sheets German|Project - Crypto Cheat Sheets German]]</strong><br>
-		Develop German cheat sheets for certain cryptographic operations (must be identical with #033). Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.<br>
-		<strong>Knowledge prerequisite:</strong> basic cryptographic knowledge,
-			basic Eclipse plug-in developer knowledge, German</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
+###[013] Certificate Validity (idea)
+Visualize the certificate validity models (shell and chain).
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization of the certificate validity models
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
 	
-	<tr>
-		<td>037</td>
-		<td><strong>[[SHA3 Candidates|Project - SHA3 Candidates]]</strong><br>
-		Implement and visualize all SHA3 candidates. #018 already implemented three of them; this task 	should extend the created plug-in and provide implementations for the other SHA3 candidates.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>038</td>
-		<td><strong>[[Steganalysis|Project - Steganalysis]]</strong><br>
-		Implement and visualize classic and modern methods of steganalysis.<br>
-		<strong>Knowledge prerequisite:</strong> strong
-			statistical/cryptographic knowledge, good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>039</td>
-		<td><strong>[[Homomorphic Signatures for Digital Photographs|Project - Homomorphic Signatures for Digital Photographs]]</strong><br>
-		Homomorphic signatures for digital photographs.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>040</td>
-		<td><strong>[[Comprehensive LFSR Builder|Project - Comprehensive LFSR Builder]]</strong><br>
-		Implement and visualize the analysis of LFSR algorithms.<br>
-		<strong>Knowledge prerequisite:</strong> strong knowledge of modern
-			symmetric cryptography, good Java and Eclipse plug-in
-			developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>041</td>
-		<td><strong>[[User Help English|Project - User Help English]]</strong><br>
-		Extend the English online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be identical with #042.<br>
-		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
-			basic Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>042</td>
-		<td><strong>[[User Help German|Project - User Help German]]</strong><br>
-		Extend the German online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options. Must be
-			identical with #041.<br>
-		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
-			basic Eclipse plug-in developer skills, German</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-    </tr>
-	<tr>
-		<td>043</td>
-		<td><strong>Jefferson Wheel</strong><br>
-		</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-    </tr>
+###[014] Knapsack Cipher (idea)
+Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization of the knapsack problem
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
 	
-	<tr>
-		<td>045</td>
-		<td><strong>Prime number functionality</strong><br>
-		Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, ...<br>
-		<strong>Knowledge prerequisite:</strong> broad cryptographic knowledge,
-			basic Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-    </tr>
-    <tr>
-		<td>048</td>
-		<td><strong>Divider Game</strong><br>
-		Implementation of the divider game.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td>Sebastian Roland</td>
-		<td>10/2013</td>
-		<td></td>
-		<td>active</td>
-    </tr>
-    <tr>
-		<td>049</td>
-		<td><strong>Brute-Force Attack on Modern Symmetric Ciphers</strong><br>
-		Brute-Force Attack on Modern Symmetric Ciphers.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td>Matthias Walthart</td>
-		<td>10/2013</td>
-		<td></td>
-		<td>active</td>
-    </tr>
-    <tr>
-		<td>050</td>
-		<td><strong>N-Gram Analysis</strong><br>
-		N-Gram Analysis to Determine the Origin of a Text.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td>Dmitrijs Abalenkovs</td>
-		<td>10/2013</td>
-		<td></td>
-		<td>active</td>
-    </tr>
-    <tr>
-		<td>051</td>
-		<td><strong>Framework for analyzing modern symmetric ciphers</strong><br>
-		The European ECRYPT program has done research on crypto algorithms. A broad collection of tools related to cryptanalysis was [[published|http://www.ecrypt.eu.org/tools]]. The aim is to bundle these and update them within JCT.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-    </tr>
-    <tr>
-		<td>052</td>
-		<td><strong>Improve classroom fitness</strong><br>
-		In the article "The Design and Use of Interactive Visualization Applets for Teaching Ciphers" by Dino Schweitzer and Leemon Baird, presented at the 7th IEEE Workshop on Information Assurance, 2006 the authors evaluate several crypto tools. Despite the relative leading position of CrypTool ("Of the cryptography tools reviewed, perhaps the most comprehensive interactive one is the freeware program CrypTool.") there are several requirements they suggest to make this tool fitting better for teachers and lecturers. The aim is that the visualizations had to be quickly understood in a classroom setting.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-    </tr>
-    <tr>
-		<td>053</td>
-		<td><strong>Enlarge the spectrum of algorithms offered</strong><br>
-		JCrypTool already contains most or all of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-    </tr>
-    <tr>
-		<td>054</td>
-		<td><strong>Factorization framework</strong><br>
-		There is a broad set of algorithms to factorize numbers into their primes. These tools like brute-force, Pollard, Lenstra, Quadratic Sieve, General Number Field Sieve are appropriate for different numbers and given ressources. The aim is to bring them together and reuse the best tools there (like msieve), however in addition improve the decesion which algorithm to choose, avoid wrong results by currently used script.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-    </tr>
-</table>
+###[015] Rabin Cipher (idea)
+Implement and visualize the Rabin public key cipher (1979).
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization the Rabin public key cipher
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[016] Screencast English (idea)
+Create English screencasts or videos for certain cryptographic operations. Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. This video/ screencast will be integrated in our portal.
+
+This is a complex project which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+
+####Required Features
+* English screencast or video for the selected crypto plug-in
+
+####Knowledge Prerequisite
+* Basic cryptographic knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[017] Screencast German (idea)
+Create German screencasts or videos for certain cryptographic operations. Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.
+
+This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+
+####Required Features
+* German screencast or video for the selected crypto plug-in
+
+####Knowledge Prerequisite
+* Basic cryptographic knowledge
+* German
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[018] Crypto Cheat Sheets English (idea)
+Develop English cheat sheets for certain cryptographic operations . Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
+
+This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+
+####Required Features
+* English cheat sheet for the selected crypto plug-in
+* Interactivity
+
+####Out of Scope
+* General JCrypTool usage must not be explained
+
+####Knowledge Prerequisite
+* Basic cryptographic knowledge
+* Basic Eclipse plug-in developer knowledge
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[019] Crypto Cheat Sheets German (idea)
+Develop German cheat sheets for certain cryptographic operations. Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
+
+This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+
+####Required Features
+* German cheat sheet for the selected crypto plug-in
+* Interactivity
+
+####Out of Scope
+* General JCrypTool usage must not be explained
+
+####Knowledge Prerequisite
+* Basic cryptographic knowledge
+* Basic Eclipse plug-in developer knowledge
+* German
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[020] SHA3 Candidates (idea)
+Implement and visualize the remaning SHA3 candidates (ECHO, JH and Skein are already available in JCrypTool). This task should extend the created plug-in (org.jcryptool.crypto.modern.sha3) and provide implementations for the other SHA3 candidates.
+
+####Required Features
+* Plug-in for the Visualization category
+* Implement and visualize all SHA3 candidates
+* Extension of the existing org.jcryptool.crypto.modern.sha3 plug-in
+
+####Optional Features
+* German translation of GUI and help files
+
+####Out of Scope
+* Implementation of the existing candidates ECHO, JH and Skein
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[021] Steganalysis (idea)
+Implement and visualize classic and modern methods of steganalysis.
+
+This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected method of steganalysis.
+
+####Required Features
+* Plug-in for the Visualization category
+* Implement and visualize classic and modern methods of steganalysis
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Strong statistical/cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[022] Homomorphic Signatures for Digital Photographs (idea)
+Homomorphic signatures for digital photographs.
+
+####Required Features
+* Plug-in for the Algorithm category
+* Homomorphic signatures for digital photographs
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[023] Comprehensive LFSR Builder (idea)
+Implement and visualize the analysis of LFSR algorithms.
+
+####Required Features
+* Plug-in for the Visualization category
+* Visualization of the analysis of LFSR algorithms
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Strong knowledge of modern symmetric cryptography
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[024] User Help English (idea)
+The JCrypTool help, both crypto and user, is by far not complete. This task should extend the English online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options.
+
+####Required Features
+* English online help for JCrypTool functionality
+
+####Optional Features
+* Explanation of used cryptography expression in the crypto guide
+
+####Out of Scope
+* Developers guide in online help
+
+####Knowledge Prerequisite
+* Broad cryptographic knowledge
+* Basic Eclipse plug-in developer skills
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[025] User Help German (idea)
+The JCrypTool help, both crypto and user, is by far not complete. This task should extend the German online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way the user can use the dialogs and its options.
+
+####Required Features
+* German online help for JCrypTool functionality
+
+####Optional Features
+* Explanation of used cryptography expression in the crypto guide
+
+####Out of Scope
+* Developers guide in online help
+
+####Knowledge Prerequisite
+* Broad cryptographic knowledge
+* Basic Eclipse plug-in developer skills
+* German
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+    
+###[026] Jefferson Wheel (idea)
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[027] Prime number functionality (idea)
+Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, ...
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[028] Brute-Force Attack on Modern Symmetric Ciphers (idea)
+Brute-Force attack on modern symmetric ciphers.
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[029] N-Gram Analysis (active)
+N-Gram Analysis to Determine the origin of a text.
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:**  Dmitrijs Abalenkovs
+* **Start:** 10/2013
+* **End:**
+	
+###[030] Framework for analyzing modern symmetric ciphers (idea)
+The European ECRYPT program has done research on crypto algorithms. A broad collection of tools related to cryptanalysis was [[published|http://www.ecrypt.eu.org/tools]]. The aim is to bundle these and update them within JCT.
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[031] Improve classroom fitness (idea)
+In the article "The Design and Use of Interactive Visualization Applets for Teaching Ciphers" by Dino Schweitzer and Leemon Baird, presented at the 7th IEEE Workshop on Information Assurance, 2006 the authors evaluate several crypto tools. Despite the relative leading position of CrypTool ("Of the cryptography tools reviewed, perhaps the most comprehensive interactive one is the freeware program CrypTool.") there are several requirements they suggest to make this tool fitting better for teachers and lecturers. The aim is that the visualizations had to be quickly understood in a classroom setting.
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[032] Enlarge the spectrum of algorithms offered (idea)
+JCrypTool already contains most or all of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+	
+###[033] Factorization framework (idea)
+There is a broad set of algorithms to factorize numbers into their primes. These tools like brute-force, Pollard, Lenstra, Quadratic Sieve, General Number Field Sieve are appropriate for different numbers and given ressources. The aim is to bring them together and reuse the best tools there (like msieve), however in addition improve the decesion which algorithm to choose, avoid wrong results by currently used script.
+
+####Required Features
+* 
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
 
 ##Non-Crypto Related Projects
 
-<table>
-	<tr>
-		<th>#</th>
-		<th>Project</th>
-		<th>Mentor</th>
-		<th>Developed By</th>
-		<th>Start</th>
-		<th>End</th>
-		<th>Status</th>
-	</tr>
-	<tr>
-		<td>002</td>
-		<td><strong>[[Basic Screencast English|Project - Basic Screencast English]]</strong><br>
-		Create an English screencast or video demonstrating the 	general functionality/ usage of JCrypTool (should be identical with #003). Output will be integrated in our portal.<br>
-		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>003</td>
-		<td><strong>[[Basic Screencast German|Project - Basic Screencast German]]</strong><br>
-		Create a German screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #002). Output will be integrated in our portal.<br>
-		<strong>Knowledge prerequisite:</strong> Basic Eclipse knowledge, German</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>005</td>
-		<td><strong>[[XML Editor|Project - XML Editor]]</strong><br>
-		Develop a basic XML editor as Eclipse plug-in working in a RCP.<br>
-		<strong>Knowledge prerequisite:</strong> strong Java and Eclipse plug-in developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>006</td>
-		<td><strong>[[User Feedback|Project - User Feedback]]</strong><br>
-		Develop a plug-in which enables users to send feedback for JCrypTool from inside the RCP. Users should enter a comment and can select a mark for JCrypTool. Besides that it should be possible to submit a bug report (including a stack trace) with the same functionality.<br>
-			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>008</td>
-		<td><strong>[[Hudson Build Process|Project - Hudson Build Process]]</strong><br>
-		Set up and document the complete JCrypTool build process on Hudson using the existing
-			Maven/ Tycho configuration.<br>
-			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, good Hudson knowledge, good Maven/ Tycho knowledge, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>009</td>
-		<td><strong>[[Automatic Update Check|Project - Automatic Update Check]]</strong><br>
-		Configure the JCrypTool update manager to check for updates once a month.<br>
-			<strong>Knowledge prerequisite:</strong> good Java and Eclipse plug-in developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-	<tr>
-		<td>010</td>		
-		<td><strong>[[Automatic Tests|Project - Automatic Tests]]</strong><br>
-		Explore Eclipse Jubula and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.<br>
-			<strong>Knowledge prerequisite:</strong> Good Java and Eclipse plug-in developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>idea</td>
-	</tr>
-</table>
+###[001] Basic Screencast English (idea)
+Create an English screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #003). This video/ screencast will be integrated in our portal.
+
+####Required Features
+* English screencast or video demonstrating the general JCrypTool usage
+
+####Out of Scope
+* Crypto operations in JCrypTool must not be explained
+
+####Knowledge Prerequisite
+* Basic Eclipse knowledge
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[002] Basic Screencast German (idea)
+Create an German screencast or video demonstrating the general functionality/ usage of JCrypTool. This video/ screencast will be integrated in our portal.
+
+####Required Features
+* German screencast or video demonstrating the general JCrypTool usage
+
+####Out of Scope
+* Crypto operations in JCrypTool must not be explained
+
+####Knowledge Prerequisite
+* Basic Eclipse knowledge
+* German
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[003] XML Editor (idea)
+Develop a basic and easy to use XML editor as Eclipse plug-in working in a RCP. Basic operations include syntax completion, syntax coloring, auto-closing of start tags and well-formedness checks with error markers. Consider using the Eclipse XML editor sample template as a start. However, the XML editor must work inside the JCrypTool RCP with limited plug-in dependencies (e.g. there are no IDE related plug-ins available there).
+
+An alternative would be the integration of an existing open source XML editor with license compatibility with JCrypTool (EPL).
+
+####Required Features
+* Basic XML editing functionality
+* Working in a RCP, with no Eclipse IDE plug-ins available
+* Ability to switch between text, hex and XML editors (XML files only)
+* New file/ sample file generation for the XML editor
+* Basic online help/ context sensitive help
+
+####Optional Features
+* German translation of GUI and help files
+* Schema or DTD validation functionality
+* XML code formatting (pretty print)
+
+####Out of Scope
+* A high-end XML editor with full editing functionality or any visualization/ graphical editing like Eclipse VEX
+
+####Knowledge Prerequisite
+* Strong Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[004] User Feedback (idea)
+Develop a plug-in which enables users to send feedback for JCrypTool from inside the RCP. Users should enter a comment and can select a mark for JCrypTool. Besides that it should be possible to submit a bug report (including a stack trace) with the same functionality.
+
+The messages should preferably been send to GitHub, or, if that is not possible, to our Google groups (bug reports to developers group, other feedback to users group).
+
+####Required Features
+* Feedback mechanism inside JCrypTool in a separate plug-in
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[005] Hudson Build Process (idea)
+Set up and document the complete JCrypTool build process on Hudson using the existing Maven/ Tycho configuration. Each plug-in contains a working pom-file; however the integration into Hudson is not working so far. Output must be the executables for all supported platforms (Linux, OS X (Carbon and Cocoa) and Windows) for all architectures (32 and 64 bit, except Carbon only 32 bit) as well as a complete update site (with categories like configured in category.xml (org.jcryptool.releng)).
+
+####Required Features
+* Setup Hudson locally on your computer and bring the JCrypTool build to work
+* Tycho build must work locally without Hudson (mvn execution in bash)
+* Required changes to pom files
+* Instructions (wiki) for Hudson setup
+
+####Optional Features
+* NSIS integration for Windows executables (setup-32.nsi and setup-64.nsi in org.jcryptool.releng)
+* Plug-in signing during build
+* About dialog (and some ini-files) update with current release date plus push to Git repository
+* Automatic tagging in both Git repositories
+* Sonar integration/ check in Hudson build process
+* FindBugs integration/ check in Hudson build process
+* Checkstyle integration/ check in Hudson build process (with our Checkstyle configuration)
+* Automatic upload of build artifacts and update site to our portal (via SFTP)
+
+####Knowledge Prerequisite
+* Good Java and Eclipse plug-in developer skills
+* Good Hudson knowledge
+* Good Maven/ Tycho knowledge
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
+
+###[006] Automatic Update Check (idea)
+Configure the JCrypTool update manager to check for updates once a month. At the moment this check is executed with every JCrypTool start.
+
+##Required Features
+* Configuration for an update check once a month
+
+##Knowledge Prerequisite
+* Good Java and Eclipse plug-in developer skills
+
+###[007] Automatic Tests (idea)
+Explore [Eclipse Jubula](http://www.eclipse.org/jubula/) and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.
+
+####Required Features
+* Eclipse Jubula for JCrypTool and selected plug-ins (samples)
+* A wiki page and JCrypTool help pages with instructions for developers
+
+####Knowledge Prerequisite
+* Good Java and Eclipse plug-in developer skills
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** 
+* **Start:**
+* **End:**
