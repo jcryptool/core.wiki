@@ -179,3 +179,12 @@ Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replac
 * **Developers:** Anatoli Barski
 * **Start:** 11/2012
 * **End:** 11/2012
+
+###[021] Divider Game
+Implementation of the divider game.
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** Sebastian Roland
+* **Start:** 10/2013
+* **End:** 10/2014
