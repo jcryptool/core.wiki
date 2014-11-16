@@ -2,7 +2,9 @@ JCrypTool (JCT) is the most wide-spread platform independent e-learning program 
 
 The following two lists contain smaller and larger projects for the JCrypTool platform. The first list contains [crypto related project ideas](#crypto-related-projects), the second list [non-crypto related project ideas](#non-crypto-related-projects). Each project is either in status **idea**, **active** or **finished**. 
 
-Even a **finished** project may be extended with new features in a new project. In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away!
+In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away.
+
+Finished projects are moved to our [[project archive page|Project-Archive]]. But even a **finished** project may be extended with new features in a new project. Simply [contact](http://groups.google.com/group/jcryptool-developers) us.
 
 Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
 
@@ -60,46 +62,6 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td>002</td>
-		<td><strong>Console View</strong><br>
-		Command line interface for crypto functionality</td>
-		<td>Dominik Schadow</td>
-		<td>Dominik Schadow</td>
-		<td>05/2009</td>
-		<td>01/2010</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>003</td>
-		<td><strong>Actions View</strong><br>
-		Action history view with replay functionality (like a macro recorder) for all algorithm operations (classic and modern)</td>
-		<td>Dominik Schadow</td>
-		<td>Dominik Schadow</td>
-		<td>04/2009</td>
-		<td>01/2010</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>004</td>
-		<td><strong>Key Exchange</strong><br>
-		An implementation of pairing based multi-partite key exchange protocols</td>
-		<td>Bernhard Esslinger</td>
-		<td>Cristina Onete, TU Eindhoven</td>
-		<td>09/2008</td>
-		<td>03/2009</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>005</td>
-		<td><strong>Visualization</strong><br>
-		Visualization of classic algorithms and its analysis</td>
-		<td>Bernhard Esslinger</td>
-		<td>Simon Leischnig</td>
-		<td>09/2008</td>
-		<td>12/2009</td>
-		<td>finished</td>
-	</tr>
-	<tr>
 		<td>006</td>
 		<td><strong>[[S/MIME & PGP|Project - SMIME & PGP]]</strong><br>
 		A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.<br>
@@ -123,50 +85,8 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 		<td></td>
 		<td>idea</td>
 	</tr>
-	<tr>
-		<td>008</td>
-		<td><strong>NumberShark</strong><br>
-		Educational game for pupils</td>
-		<td>Bernhard Esslinger</td>
-		<td>Johannes Späth</td>
-		<td>08/2008</td>
-		<td>12/2008</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>009</td>
-		<td><strong>Zero-Knowledge</strong><br>
-		A visualization of zero-knowledge proofs</td>
-		<td>Bernhard Esslinger</td>
-		<td>David Hetzl</td>
-		<td>04/2008</td>
-		<td>05/2008</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>010</td>
-		<td><strong>ACO Algorithm</strong><br>
-		A visualization of the ACO algorithm for cryptanalysis of simple transposition algorithms.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td></td>
-		<td></td>
-		<td></td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>011</td>
-		<td><strong>[[Huffman Code|Project - Huffman Code]]</strong><br>
-		A visualization of Huffman codes.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Bernhard Esslinger</td>
-		<td>Miray Cetin</td>
-		<td>10/2013</td>
-		<td>01/2014</td>
-		<td>finished</td>
-	</tr>
+	
+	
 	<tr>
 		<td>012</td>
 		<td><strong>[[Entropy|Project - Entropy]]</strong><br>
@@ -179,36 +99,7 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 		<td></td>
 		<td>idea</td>
 	</tr>
-	<tr>
-		<td>013</td>
-		<td><strong>Dragon Cipher</strong><br>
-		Implementation for this modern symmetric cipher</td>
-		<td>Bernhard Esslinger</td>
-		<td>[[QUT, Brisbane|http://www.qut.edu.au/]]</td>
-		<td>09/2008</td>
-		<td>02/2009</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>014</td>
-		<td><strong>LFSR Cipher</strong><br>
-		Implementation for this modern symmetric cipher</td>
-		<td>Bernhard Esslinger</td>
-		<td>[[QUT, Brisbane|http://www.qut.edu.au/]]</td>
-		<td>09/2008</td>
-		<td>02/2009</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>015</td>
-		<td><strong>Stream Cipher</strong><br>
-		Concept/Design study: Stream cipher for education</td>
-		<td>Bernhard Esslinger</td>
-		<td>Christian Wagner, Uni MA</td>
-		<td>11/2008</td>
-		<td>03/2009</td>
-		<td>finished</td>
-	</tr>
+	
 	<tr>
 		<td>016</td>
 		<td><strong>[[Stream Cipher|Project - Stream Cipher]]</strong><br>
@@ -233,18 +124,7 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 		<td></td>
 		<td>idea</td>
 	</tr>
-	<tr>
-		<td>018</td>
-		<td><strong>SHA3</strong><br>
-		Implement three of the SHA-3 proposals: ECHO, JH and Skein<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Bernhard Esslinger</td>
-		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
-		<td>10/2009</td>
-		<td>03/2010</td>
-		<td>finished</td>
-	</tr>
+	
 	<tr>
 		<td>019</td>
 		<td><strong>[[Cube Attack|Project - Cube Attack]]</strong><br>
@@ -307,17 +187,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<td></td>
 		<td>idea</td>
 	</tr>
-	<tr>
-		<td>024</td>
-		<td><strong>Grille Cipher</strong><br>
-		Visualization of the grille cipher (Fleissner Schablone)</td>
-		<td>Bernhard Esslinger</td>
-		<td>Patricia Quellmalz</td>
-		<td>03/2009</td>
-		<td></td>
-		<td>finished</td>
-	</tr>
-	<tr>
+		<tr>
 		<td>025</td>
 		<td><strong>[[Hashes Visualization|Project - Hashes Visualization]]</strong><br>
 		Visualize hash sensitivity (analogue to CrypTool 1).<br>
@@ -365,26 +235,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<td></td>
 		<td>idea</td>
 	</tr>
-	<tr>
-		<td>029</td>
-		<td><strong>Text Filter/Transform</strong><br>
-		Implement a general dialog to filter and transform a text document (e.g. before encrypting it)</td>
-		<td>Dominik Schadow</td>
-		<td>Simon Leischnig</td>
-		<td>03/2009</td>
-		<td>12/2009</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>030</td>
-		<td><strong>Text Filter/Transform</strong><br>
-		Improving the classic algorithms, e. g. by implementing the transformation page as a core part of the wizards</td>
-		<td>Dominik Schadow</td>
-		<td>Simon Leischnig</td>
-		<td>09/2009</td>
-		<td>12/2009</td>
-		<td>finished</td>
-	</tr>
+	
 	<tr>
 		<td>031</td>
 		<td><strong>[[Screencast English|Project - Screencast English]]</strong><br>
@@ -431,30 +282,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<td></td>
 		<td>idea</td>
 	</tr>
-	<tr>
-		<td>035</td>
-		<td><strong>[[Digital Signature Visualization|Project - Digital Signature Visualization]]</strong><br>
-		Develop a digital signature visualization plug-in to fully visualize the generation process of a digital signature.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English</td>
-		<td>Eckehard Hermann</td>
-		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
-		<td>03/2013</td>
-		<td>08/2013</td>
-		<td>finished</td>
-	</tr>
-	<tr>
-		<td>036</td>
-		<td><strong>Viterbi Visualization</strong><br>
-		Implement a visualization of the Viterbi algorithm.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Eckehard Hermann</td>
-		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
-		<td>10/2010</td>
-		<td>05/2011</td>
-		<td>finished</td>
-	</tr>
+	
 	<tr>
 		<td>037</td>
 		<td><strong>[[SHA3 Candidates|Project - SHA3 Candidates]]</strong><br>
@@ -539,18 +367,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<td></td>
 		<td>idea</td>
     </tr>
-	<tr>
-		<td>044</td>
-		<td><strong>Verifiable Secret Sharing</strong><br>
-		Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. The secret is distributed in a way that every person receives a unique part of the secret.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Eckehard Hermann</td>
-		<td>[[FH Oberösterreich|http://www.fh-ooe.at/fh-oberoesterreich]]</td>
-		<td>10/2011</td>
-		<td>02/2012</td>
-		<td>finished</td>
-    </tr>
+	
 	<tr>
 		<td>045</td>
 		<td><strong>Prime number functionality</strong><br>
@@ -562,30 +379,6 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<td></td>
 		<td></td>
 		<td>idea</td>
-    </tr>
-    <tr>
-		<td>046</td>
-		<td><strong>SSL/TLS Visualization</strong><br>
-		Visualization of the SSL/TLS protocols.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Eckehard Hermann</td>
-		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg]]</td>
-		<td>10/2013</td>
-		<td></td>
-		<td>active</td>
-    </tr>
-    <tr>
-		<td>047</td>
-		<td><strong>Digital Signature Verification Visualization</strong><br>
-		Visualization of the Digital Signature Verification.<br>
-		<strong>Knowledge prerequisite:</strong> good cryptographic knowledge,
-			good Java and Eclipse plug-in developer skills, English/ German</td>
-		<td>Eckehard Hermann</td>
-		<td>[[FH Oberösterreich|http://www.fh-ooe.at/campus-hagenberg]]</td>
-		<td>10/2013</td>
-		<td></td>
-		<td>active</td>
     </tr>
     <tr>
 		<td>048</td>
@@ -686,16 +479,6 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<th>Status</th>
 	</tr>
 	<tr>
-		<td>001</td>
-		<td><strong>Language Switch</strong><br>
-			Changing of the national language within JCrypTool (with automatic restart)</td>
-		<td>Dominik Schadow</td>
-		<td>Thomas Wiese</td>
-		<td>08/2009</td>
-		<td>08/2009</td>
-		<td>finished</td>
-	</tr>
-	<tr>
 		<td>002</td>
 		<td><strong>[[Basic Screencast English|Project - Basic Screencast English]]</strong><br>
 		Create an English screencast or video demonstrating the 	general functionality/ usage of JCrypTool (should be identical with #003). Output will be integrated in our portal.<br>
@@ -718,17 +501,6 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<td>idea</td>
 	</tr>
 	<tr>
-		<td>004</td>
-		<td><strong>[[Hex Editor|Project - Hex Editor]]</strong><br>
-		Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.<br>
-		<strong>Knowledge prerequisite:</strong> Good Java and Eclipse plug-in developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td>Anatoli Barski</td>
-		<td>11/2012</td>
-		<td>11/2012</td>
-		<td>finished</td>
-	</tr>
-	<tr>
 		<td>005</td>
 		<td><strong>[[XML Editor|Project - XML Editor]]</strong><br>
 		Develop a basic XML editor as Eclipse plug-in working in a RCP.<br>
@@ -749,17 +521,6 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 		<td></td>
 		<td></td>
 		<td>idea</td>
-	</tr>
-	<tr>
-		<td>007</td>
-		<td><strong>[[Eclipse e4 Migration Test|Project - Eclipse e4 Migration Test]]</strong><br>
-		Do a test migration of the complete JCrypTool platform to Eclipse e4 (latest 4.3 release). Document all changes required to make JCrypTool compile and run under the new Eclipse version.<br>
-			<strong>Knowledge prerequisite:</strong> strong Java and Eclipse plug-in developer skills, English</td>
-		<td>Dominik Schadow</td>
-		<td>Anatoli Barski</td>
-		<td>07/2013</td>
-		<td>09/2013</td>
-		<td>finished</td>
 	</tr>
 	<tr>
 		<td>008</td>
