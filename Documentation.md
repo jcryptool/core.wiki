@@ -14,6 +14,7 @@ Most of our developer help is only available in the JCrypTool online help (Engli
 * [[Coding Conventions|Coding-Conventions]]
 
 ## Releases
+* [[Integrating a plug-in into the JCrypTool repository|Integrating-a-plug-in]]
 * [[Releasing your plug-in or the complete JCrypTool platform|Creating-a-new-Release]]
 
 ### PDFs
