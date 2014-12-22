@@ -4,8 +4,6 @@ Our wiki contains the latest and most important information for **JCrypTool Core
 
 This wiki is intended for plug-in developers. Basic information for end-users on using JCrypTool functionality is available in the **User Guide** section in the JCrypTool help included in every release. 
 
-Don't forget to have a look at our presentation [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true) (PDF). This presentation is intended for new developers who want to create their own crypto plug-ins for JCrypTool.
-
 **Need more help?** Visit us in our IRC channel **#jcryptool** on [freenode](http://freenode.net). Or join us in the [JCrypTool Users Group](https://groups.google.com/forum/#!forum/jcryptool-users) or [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) (our preferred way of communication). We will be happy to assist you with any problem or question you might have!
 
 ## Project Ideas
@@ -15,7 +13,7 @@ Interested in developing a plug-in for JCrypTool and in becoming a part of the g
 Our [[Release Plan|Release-Plan]] shows an overview, the [[Release Information|Release-Information]] all details about each JCrypTool release.
 
 ## New Developers
-New JCrypTool developers must at least pay attention to the following pages (more is available on our [[Documentation|Documentation]] subpage):
+New JCrypTool developers must at least pay attention to the following pages (more is available on our [[Documentation|Documentation]] subpage). Don't forget to have a look at our presentation [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true) (PDF). This presentation is intended for new developers who want to create their own crypto plug-ins for JCrypTool.
 
 * [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
 * [[Coding Conventions|Coding-Conventions]]
