@@ -13,7 +13,7 @@ Interested in developing a plug-in for JCrypTool and in becoming a part of the g
 Our [[Release Plan|Release-Plan]] shows an overview, the [[Release Information|Release-Information]] all details about each JCrypTool release.
 
 ## Developers
-JCrypTool developers must pay attention to the following pages in our [[Documentation|Documentation]] section.
+JCrypTool developers should have a look at the following pages in our [[Documentation|Documentation]] section before developing their first plug-in.
 
 ## Weekly Builds
 Interested in the latest JCrypTool version including the latest crypto plug-ins? JCrypTool weekly builds are available in our [portal](http://www.cryptool.org/en/jct-downloads-en/jct-downloads-weekly-en). Please keep in mind that these builds are not really tested and often contain incomplete or brand new features that do not reach the quality of an official release yet. Of course your feedback (feature ideas, bug reports) is very welcome and appreciated!
