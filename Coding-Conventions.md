@@ -7,7 +7,7 @@ This small JCrypTool coding conventions guide is a must read for any JCrypTool d
 # Naming Conventions
 With regard to the category plug-ins should end with the name of the implementing algorithm or cryptographic procedure, e.g. **org.jcryptool.crypto.classic.xor** or **org.jcryptool.visual.ecdh**. 
 
-JCrypTool recommends feature usage. However it is possible to only develop plug-ins and to install them separately in JCrypTool. JCrypTool itself is segmented in different features. All feature projects end on **.feature** and in case of crypto plug-ins do contain the name of the category as well. For example **org.jcryptool.crypto.modern.feature**.
+JCrypTool recommends feature usage (Features are used for grouping of plug-ins that do belong together. A feature therefore contains no code at all. Instead it contains only a list of plug-ins (in XML), which lists all plug-ins that belong to the feature, including all required dependencies. So features are mainly used to make installation and maintenance easier for the end user.). However it is possible to only develop plug-ins and to install them separately in JCrypTool. JCrypTool itself is segmented in different features. All feature projects end on **.feature** and in case of crypto plug-ins do contain the name of the category as well. For example **org.jcryptool.crypto.modern.feature**.
 
 To use an Update Site for plug-in maintenance you have to use features, never plug-ins. Even in case only one plug-in changed in the whole feature set.
 
