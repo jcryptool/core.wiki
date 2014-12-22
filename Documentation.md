@@ -1,4 +1,6 @@
-The following pages contain information intended for different kind of developers and release managers.
+The following pages contain information intended for different kind of developers and release managers. JCrypTool is based on Eclipse (Luna Release - version 4.4) and Java 1.7 and can be extended by anyone with custom plug-ins and features. These extensions can be inserted at every place within the whole e-learning platform.
+
+To ensure a simple handling and to present a consistent appearance the JCrypTool core developers published guidelines for all plug-in developers. These guidelines of JCrypTool core consist of rules on how to extend various parts of the e-learning platform. Plug-ins which do violate these guidelines won't be included in our official release and won't be listed on our official JCrypTool Update Site.
 
 ## Getting Started
 * [[Getting started as a JCrypTool Developer|Getting-started-as-a-JCrypTool-Developer]]
