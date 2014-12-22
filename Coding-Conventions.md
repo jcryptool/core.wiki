@@ -4,11 +4,12 @@ To make following our conventions easier we provide the **org.jcryptool.core.uti
 
 This small JCrypTool coding conventions guide is a must read for any JCrypTool developer (Core and Crypto). We do not have many rules and conventions, making our documented ones even more important to follow. Any JCrypTool plug-in will be incomplete as long as there are violations against our coding conventions.
 
-# Reusing Code
-
+# Fonts, colors and other resources
 Every extension point offered by a plug-in can be used (consumed) in your own code. But even outside of extension points, JCrypTool offers various methods and services that should make your development easier and faster. You should especially have a look at the **org.jcryptool.core.util** plug-in. Besides the described services in the next table, this plug-in offers the interface IConstants, which provides different global constants usable all over JCrypTool. Apart from making the development easier, these methods and services take care of a more unique look & feel of JCrypTool.
 
 ## Services
+The plug-in **org.jcryptool.core.util** provides lots service classes for an easy access to system fonts and colors. You should use this plug-in instead of implementing your own solution.
+
 **CalendarService:** Services for date transformations in various other formats.
 
 **DirectoryService:** Offers access to the user configured home directory, the JCrypTool workspace as well as the default temp directory.
@@ -50,9 +51,6 @@ Use the JCrypTool logging provided by the **org.jcryptool.core.logging** plug-in
     e.printStackTrace();
 
 in your code is just wrong and the exception will be lost.
-
-# Fonts, colors and other resources
-The plug-in **org.jcryptool.core.util** provides lots service classes for an easy access to system fonts and colors. You should use this plug-in instead of implementing your own solution.
 
 # Check your Build Configuration
 Other than classes new files like images or HTML help files are not automatically included in the plug-in build. In other words: These files will not be available at runtime as long as you don't configure to add them. Open the plug-in's **build.properties** file and select all files required during runtime.
