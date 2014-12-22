@@ -69,4 +69,4 @@ in your code is just wrong and the exception will be lost.
 Other than classes new files like images or HTML help files are not automatically included in the plug-in build. In other words: These files will not be available at runtime as long as you don't configure to add them. Open the plug-in's **build.properties** file and select all files required during runtime.
 
 # Other Conventions
-Stick to the [Code Conventions for Java](http://www.oracle.com/technetwork/java/codeconv-138413.html) and the [Eclipse Development Conventions and Guidelines](http://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines) for other conventions.
+Stick to the [Eclipse Development Conventions and Guidelines](http://wiki.eclipse.org/index.php/Development_Conventions_and_Guidelines).
