@@ -26,6 +26,7 @@ Experienced JCrypTool developers may be interested in the following pages (more 
 
 * [[Releasing your plug-in or the complete JCrypTool platform|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
+* [[License Information|License-Information]]
 
 ## Project Leads
 * [[Integrating a plug-in into the JCrypTool repository|Integrating-a-plug-in]]
