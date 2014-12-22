@@ -12,18 +12,14 @@ Interested in developing a plug-in for JCrypTool and in becoming a part of the g
 ## Release Overview
 Our [[Release Plan|Release-Plan]] shows an overview, the [[Release Information|Release-Information]] all details about each JCrypTool release.
 
-## New Developers
-New JCrypTool developers must at least pay attention to the following pages (more is available on our [[Documentation|Documentation]] subpage). Don't forget to have a look at our presentation [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true) (PDF). This presentation is intended for new developers who want to create their own crypto plug-ins for JCrypTool.
+## Developers
+JCrypTool developers must pay attention to the following pages (more is available on our [[Documentation|Documentation]] section). Don't forget to have a look at our presentation [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true) (PDF). This presentation is intended for new developers who want to create their own crypto plug-ins for JCrypTool.
 
 * [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
 * [[Coding Conventions|Coding-Conventions]]
 * [[GUI Guidelines|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]] (PDF)
 * [[Plug-ins for JCrypTool development|Plugins-for-JCrypTool-development]]
 * [[Creating a new plug-in for JCrypTool|Creating-a-new-Plug-in]]
-
-## Experienced Developers
-Experienced JCrypTool developers may be interested in the following pages (more is available on our [[Documentation|Documentation]] subpage):
-
 * [[Releasing your plug-in or the complete JCrypTool platform|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
 * [[License information|License-Information]]
