@@ -1,14 +1,24 @@
 Most of our developer help is only available in the JCrypTool online help (English and German). After cloning our repositories, simply launch JCrypTool and open the **Developer Guide** in the online help. The help pages here are provided for an easy start and contain the latest information.
 
-##Getting Started
+## Getting Started
 * [[Getting started as a JCrypTool Developer|Getting-started-as-a-JCrypTool-Developer]]
 * [[Creating a new plug-in|Creating-a-new-Plug-in]]
-* [[Guideline for Designing the GUI in JCrypTool Plug-ins|https://github.com/jcryptool/doc/blob/master/Guidelines/JCrypTool-GUI-Guidelines.pdf?raw=true]] (PDF)
 
-##Development
+## Development
 * [[Plug-ins for JCrypTool development|Plugins-for-JCrypTool-development]]
 * [[Creating a new release|Creating-a-new-Release]]
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
+* [[License information|License-Information]]
 
-##Resources
+## Conventions
+* [[Coding Conventions|Coding-Conventions]]
+
+## Releases
+* [[Releasing your plug-in or the complete JCrypTool platform|Creating-a-new-Release]]
+
+### PDFs
+* [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true)
+* [[GUI Guidelines|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]]
+
+## Resources
 * [Resources](Resources)
