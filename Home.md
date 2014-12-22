@@ -1,6 +1,6 @@
 # Welcome to the JCrypTool Wiki!
 
-Our wiki contains the latest and most important information for **JCrypTool Core** and **JCrypTool Crypto** developers and can be filled with information by any project member.
+Our wiki contains the latest and most important information for **JCrypTool Core** and **JCrypTool Crypto** developers and can be extended with information by any project member.
 
 This wiki is intended for plug-in developers. Basic information for end-users on using JCrypTool functionality is available in the **User Guide** section in the JCrypTool help included in every release. 
 
