@@ -4,6 +4,11 @@ To make following our conventions easier we provide the **org.jcryptool.core.uti
 
 This small JCrypTool coding conventions guide is a must read for any JCrypTool developer (Core and Crypto). We do not have many rules and conventions, making our documented ones even more important to follow. Any JCrypTool plug-in will be incomplete as long as there are violations against our coding conventions.
 
+# Naming Conventions
+With regard to the category plug-ins should end with the name of the implementing algorithm or cryptographic procedure, e.g. **org.jcryptool.crypto.classic.xor** or **org.jcryptool.visual.ecdh**.
+
+Please use consistent wording in the online help by writing **Plug-in** (German) and **plug-in** (English), always with a hyphen.
+
 # Fonts, colors and other resources
 Every extension point offered by a plug-in can be used (consumed) in your own code. But even outside of extension points, JCrypTool offers various methods and services that should make your development easier and faster. You should especially have a look at the **org.jcryptool.core.util** plug-in. Besides the described services in the next table, this plug-in offers the interface IConstants, which provides different global constants usable all over JCrypTool. Apart from making the development easier, these methods and services take care of a more unique look & feel of JCrypTool.
 
@@ -49,6 +54,14 @@ We are an international project, all code (classes, methods, variables and so on
 Use the JCrypTool logging provided by the **org.jcryptool.core.logging** plug-in. Using
 
     e.printStackTrace();
+
+or
+
+    System.out.println();
+
+or 
+
+    System.err.println();
 
 in your code is just wrong and the exception will be lost.
 
