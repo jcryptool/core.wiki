@@ -25,7 +25,7 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 * [[Integrating a plug-in into the JCrypTool repository|Integrating-a-plug-in]]
 * [[Releasing your plug-in or the complete JCrypTool platform|Creating-a-new-Release]]
 
-### PDFs
+## PDFs
 * [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true)
 * [[GUI Guidelines|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]]
 
