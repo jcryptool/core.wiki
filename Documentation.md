@@ -17,10 +17,10 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 * [[Extension Points|Extension-Points]]
 * [[License information|License-Information]]
 
-## Running JCrypTool
+## Running
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
 
-## Releasing JCrypTool
+## Releasing
 * [[Integrating a plug-in into the JCrypTool repository|Integrating-a-plug-in]]
 * [[Creating a new release|Creating-a-new-Release]]
 
