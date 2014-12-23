@@ -10,14 +10,44 @@ See **org.jcryptool.crypto.classic.vigenere** for a complete example. It is impo
 
 **The following table shows some common characters and their Unicode representation**
 
-Character	Unicode
-ä	\u00e4
-Ä	\u00c4
-ö	\u00f6
-Ö	\u00d6
-ü	\u00fc
-Ü	\u00dc
-ß	\u00df
+<table>
+  <thead>
+    <tr>
+      <th style="width:50%">Character</th>
+      <th style="width:50%">Unicode</th>
+    </tr>
+  </thead>
+	<tbody>
+		<tr>
+			<td>ä</td>
+			<td>\u00e4</td>
+		</tr>
+		<tr>
+			<td>Ä</td>
+			<td>\u00c4</td>
+		</tr>
+		<tr>
+			<td>ö</td>
+			<td>\u00f6</td>
+		</tr>
+		<tr>
+			<td>Ö</td>
+			<td>\u00d6</td>
+		</tr>
+		<tr>
+			<td>ü</td>
+			<td>\u00fc</td>
+		</tr>
+		<tr>
+			<td>Ü</td>
+			<td>\u00dc</td>
+		</tr>
+		<tr>
+			<td>ß</td>
+			<td>\u00df</td>
+		</tr>
+	</tbody>
+</table>
 
 ## Testing
 Please test all available language versions of your plug-in. It is relatively easy to forget a translated file or an html page in one language, which is an annoying bug...
