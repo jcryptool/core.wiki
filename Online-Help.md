@@ -29,20 +29,77 @@ The user guide should make the first steps of new users as easy as possible. Eve
 
 ## Available IDs
 
-Description	ID
-General Information	general
-Editors	editors
-Views	views
-Preferences	preferences
-Algorithms	algorithmPlugins
-Encryption (Classic)	classicAlgorithmPlugins
-Encryption (Asymmetric)	asymmetricAlgorithmPlugins
-Encryption (Symmetric)	symmetricAlgorithmPlugins
-Encryption (Hybrid)	hybridAlgorithmPlugins
-Hash	hashPlugins
-MAC	macPlugins
-Random Number	randomNumberPlugins
-Signature	signaturePlugins
-Analysis	analysisPlugins
-Visualizations	visualizationPlugins
-Games	gamePlugins
+<table>
+  <thead>
+    <tr>
+      <th style="width:50%">Description</th>
+      <th style="width:50%">ID</th>
+    </tr>
+  </thead>
+	<tbody>
+		<tr>
+			<td>General Information</td>
+			<td>general</td>
+		</tr>
+		<tr>
+			<td>Editors</td>
+			<td>editors</td>
+		</tr>
+		<tr>
+			<td>Views</td>
+			<td>views</td>
+		</tr>
+		<tr>
+			<td>Preferences</td>
+			<td>preferences</td>
+		</tr>
+		<tr>
+			<td>Algorithms</td>
+			<td>algorithmPlugins</td>
+		</tr>
+		<tr>
+			<td>Encryption (Classic)</td>
+			<td>classicAlgorithmPlugins</td>
+		</tr>
+		<tr>
+			<td>Encryption (Asymmetric)</td>
+			<td>asymmetricAlgorithmPlugins</td>
+		</tr>
+		<tr>
+			<td>Encryption (Symmetric)</td>
+			<td>symmetricAlgorithmPlugins</td>
+		</tr>
+		<tr>
+			<td>Encryption (Hybrid)</td>
+			<td>hybridAlgorithmPlugins</td>
+		</tr>
+		<tr>
+			<td>Hash</td>
+			<td>hashPlugins</td>
+		</tr>
+		<tr>
+			<td>MAC</td>
+			<td>macPlugins</td>
+		</tr>
+		<tr>
+			<td>Random Number</td>
+			<td>randomNumberPlugins</td>
+		</tr>
+		<tr>
+			<td>Signature</td>
+			<td>signaturePlugins</td>
+		</tr>
+		<tr>
+			<td>Analysis</td>
+			<td>analysisPlugins</td>
+		</tr>
+		<tr>
+			<td>Visualizations</td>
+			<td>visualizationPlugins</td>
+		</tr>
+		<tr>
+			<td>Games</td>
+			<td>gamePlugins</td>
+		</tr>
+	</tbody>
+</table>
