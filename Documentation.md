@@ -11,19 +11,21 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 ## Getting Started
 * [[Getting started as a JCrypTool Developer|Getting-started-as-a-JCrypTool-Developer]]
 * [[Creating a new plug-in|Creating-a-new-Plug-in]]
+* [[Plug-ins for JCrypTool development|Plugins-for-JCrypTool-development]]
 
 ## Development
-* [[Plug-ins for JCrypTool development|Plugins-for-JCrypTool-development]]
-* [[Creating a new release|Creating-a-new-Release]]
-* [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
+* [[Extension Points|Extension-Points]]
 * [[License information|License-Information]]
+
+## Running JCrypTool
+* [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
+
+## Releasing JCrypTool
+* [[Integrating a plug-in into the JCrypTool repository|Integrating-a-plug-in]]
+* [[Creating a new release|Creating-a-new-Release]]
 
 ## Conventions
 * [[Coding Conventions|Coding-Conventions]]
-
-## Releases
-* [[Integrating a plug-in into the JCrypTool repository|Integrating-a-plug-in]]
-* [[Releasing your plug-in or the complete JCrypTool platform|Creating-a-new-Release]]
 
 ## PDFs
 * [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true)
