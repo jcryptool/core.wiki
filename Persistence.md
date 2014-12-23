@@ -28,4 +28,4 @@ The returned path will look like **/Users/username/.jcryptool** on OS X or **C:\
 ### Implementation sample for storing files in the workspace folder
 * AlphabetStore.java in org.jcryptool.crypto.classic.alphabets.tools, plug-in org.jcryptool.crypto.classic.alphabets
 * OperationsManager.java in org.jcryptool.crypto.flexiprovider.operations, plug-in org.jcryptool.crypto.flexiprovider.operations
-* [KeyStorePlugin.java](core/org.jcryptool.crypto.keystore/src/org/jcryptool/crypto/keystore/KeyStorePlugin.java)
+* [KeyStorePlugin.java](https://github.com/jcryptool/core/blob/master/org.jcryptool.crypto.keystore/src/org/jcryptool/crypto/keystore/KeyStorePlugin.java)
