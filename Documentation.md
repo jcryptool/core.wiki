@@ -19,7 +19,7 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 * [[License information|License-Information]]
 * [[Logging|Logging]]
 * [[Online-Help|Online-Help]]
-* [[Menus|Menus]]
+* [[Menus and Toolbars|Menus-and-Toolbars]]
 * [[Persistence|Persistence]]
 * [[Plug-ins|Plug-ins]]
 * [[Preferences|Preferences]]
