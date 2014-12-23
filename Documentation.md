@@ -16,6 +16,7 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 ## Development
 * [[Extension Points|Extension-Points]]
 * [[License information|License-Information]]
+* [[Internationalization|Internationalization]]
 
 ## Running
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
