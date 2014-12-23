@@ -13,10 +13,12 @@ The JCrypTool preference pages can be extended as (almost) everything else insid
 The preference page grouping reflects the categories used everywhere else in JCrypTool. There are categories for **Algorithms**, **Analysis**, **Games** and **Visualizations**. It is the job of every plug-in developer to integrate the plug-ins preference page(s) into the correct category.
 
 ## Cryptography
-This is the group for general cryptography settings. The ID for this category is: `org.jcryptool.preferences.crypto`
+This is the group for general cryptography settings. The ID for this category is: 
+`org.jcryptool.preferences.crypto`
 
 ## Algorithms
-This is the group for algorithm plug-ins, from classic to modern operations. The ID for this category is `org.jcryptool.preferences.algorithms`.
+This is the group for algorithm plug-ins, from classic to modern operations. The ID for this category is:
+`org.jcryptool.preferences.algorithms`
 
 ## Analysis
 This is the group for all cryptographic analysis. The ID for this category is `org.jcryptool.preferences.anlysis`.
