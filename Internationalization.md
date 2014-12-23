@@ -54,12 +54,12 @@ Please test all available language versions of your plug-in. It is relatively ea
 
 **Testing different languages is easy:**
 
-1. Open your Run Configurations dialog and select the JCrypTool entry
-1. Switch to the Arguments tab
-1. In the Program Arguments text field replace the -nl value (the text in {}) with en (so you end up with -nl en for example)
-1. Name this run entry e.g. JCrypTool English press the Apply button
-1. Copy (duplicate) your run menu entry and rename the run menu entry to JCrypTool German
-1. On the Arguments tab, replace the en with de (so you end up with -nl de)
+1. Open your **Run Configurations** dialog and select the JCrypTool entry
+1. Switch to the **Arguments** tab
+1. In the **Program Arguments** text field replace the `-nl` value (the text in `{}`) with `en` (so you end up with `-nl en`)
+1. Name this run entry e.g. **JCrypTool English** press the **Apply** button
+1. Copy (duplicate) your run menu entry and rename the run menu entry to **JCrypTool German**
+1. On the **Arguments** tab, replace the `en` with `de` (so you end up with `-nl de`)
 
 It is wise to clear the workspace at each start, which can be done automatically by selecting the clear checkbox on the first tab in the run dialog. Otherwise you may end up with a mixture of German and English.
 
