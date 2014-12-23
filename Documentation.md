@@ -23,6 +23,7 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 * [[Persistence|Persistence]]
 * [[Plug-ins|Plug-ins]]
 * [[Preferences|Preferences]]
+* [[Actions View|Actions-View]]
 
 ## Running
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
