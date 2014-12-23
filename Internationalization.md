@@ -63,5 +63,5 @@ Please test all available language versions of your plug-in. It is relatively ea
 
 It is wise to clear the workspace at each start, which can be done automatically by selecting the clear checkbox on the first tab in the run dialog. Otherwise you may end up with a mixture of German and English.
 
-## Restriction
+## Restrictions
 Following the above procedure does not translate the default Eclipse dialogs (like preferences). These dialogs must be provided in an internationalized version via the JCrypTool Core. A plug-in developer cannot provide translations for these generic parts.
