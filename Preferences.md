@@ -14,26 +14,38 @@ The preference page grouping reflects the categories used everywhere else in JCr
 
 ## Cryptography
 This is the group for general cryptography settings. The ID for this category is: 
+
 `org.jcryptool.preferences.crypto`
 
 ## Algorithms
 This is the group for algorithm plug-ins, from classic to modern operations. The ID for this category is:
+
 `org.jcryptool.preferences.algorithms`
 
 ## Analysis
-This is the group for all cryptographic analysis. The ID for this category is `org.jcryptool.preferences.anlysis`.
+This is the group for all cryptographic analysis. The ID for this category is:
+
+`org.jcryptool.preferences.anlysis`
 
 ## Games
-This is the group for all cryptographic games. The ID for this category is `org.jcryptool.preferences.games`.
+This is the group for all cryptographic games. The ID for this category is:
+
+`org.jcryptool.preferences.games`
 
 ## Visualizations
-This is the group for all cryptographic visualizations. The ID for this category is `org.jcryptool.preferences.visuals`.
+This is the group for all cryptographic visualizations. The ID for this category is:
+
+`org.jcryptool.preferences.visuals`
 
 ## Other Plug-ins
 All the other preference page groups can be extended as well.
 
 ## General
-All general settings for JCrypTool belong into this group. The ID for this category is `org.jcryptool.preferences.general`.
+All general settings for JCrypTool belong into this group. The ID for this category is:
+
+`org.jcryptool.preferences.general`
 
 ## Editors
-All editors, no matter what type they are, belong into this group. The ID for this category is `org.jcryptool.preferences.editors`.
+All editors, no matter what type they are, belong into this group. The ID for this category is:
+
+`org.jcryptool.preferences.editors`
