@@ -55,19 +55,7 @@ in your code is just wrong.
 We are an international project, all code (classes, methods, variables and so on) and all Javadoc have to be written in English.
 
 # Logging
-Use the JCrypTool logging provided by the **org.jcryptool.core.logging** plug-in. Using
-
-    e.printStackTrace();
-
-or
-
-    System.out.println();
-
-or 
-
-    System.err.println();
-
-in your code is just wrong and the exception will be lost.
+Use the JCrypTool logging provided by the **org.jcryptool.core.logging** plug-in. Using `e.printStackTrace();` or `System.out.println();` or `System.err.println();` in your code is just wrong and the exception will be lost. See [here](Logging) for more information.
 
 # Check your Build Configuration
 Other than classes new files like images or HTML help files are not automatically included in the plug-in build. In other words: These files will not be available at runtime as long as you don't configure to add them. Open the plug-in's **build.properties** file and select all files required during runtime.
