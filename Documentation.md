@@ -26,7 +26,7 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 
 ## Crypto
 * [[Actions View|Actions-View]]
-* [[Keystore Manager|Keystore-Manager]]
+* [[KeyStoreManager|KeyStoreManager]]
 
 ## Running
 * [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
