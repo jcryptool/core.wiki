@@ -73,7 +73,7 @@ The second page lists all discovered projects. Since we need all of them click o
 
 **That's it!** All projects are now available in your local workspace. In case you are interested in both JCrypTool repositories you need to clone the **crypto** repository as well; simply repeat all the steps described in the **Checking out the sources** section above. Clone the **doc** repository after that, but stop after the step **Clone Git Repository (3)** without importing projects from this repository (there aren't any).
 
-When you are done you should check your workspace: a yellow exclamation mark in a feature project (these projects normally end with **.feature**) indicates that one or more (required) plug-ins are missing. In this case open the feature in the **Feature Manifest Editor**, switch to the **Plug-ins** tab and make sure that all listed JCrypTool plug-ins are available in your workspace.
+When you are done you should check your workspace: a yellow exclamation mark in a feature project (these projects end with **.feature**) indicates that one or more (required) plug-ins are missing. In this case open the feature in the **Feature Manifest Editor**, switch to the **Plug-ins** tab and make sure that all listed JCrypTool plug-ins are available in your workspace.
 
 From time to time, new projects are added to our repository. In this case you should simply repeat the import projects steps described above to import the new projects.
 
@@ -81,6 +81,7 @@ From time to time, new projects are added to our repository. In this case you sh
 
 ##Setting up Eclipse Tycho
 JCrypTool build is based on Eclipse Tycho, which requires Maven (M2E) and Eclipse Tycho Connector. Whereas M2E can easily be installed via the Eclipse Update Site, the Eclipse Tycho Connector requires some additional steps.
+
 Until this is solved, you will see an error in the org.jcryptool.product/pom.xml file. To fix this, simply open this file in the **Maven POM Editor** and click on the error message in the title area. Click on the **Discover new m2e connectors** link. 
 
 ![Adding new m2e connector for Eclipse Tycho](images/setup_discovery.png)
