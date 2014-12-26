@@ -40,6 +40,7 @@ The first page of the wizard requires only the URI of the Git repository. This U
 
 * **core:** https://github.com/jcryptool/core
 * **crypto:** https://github.com/jcryptool/crypto
+* **tests:** https://github.com/jcryptool/tests
 * **doc:** https://github.com/jcryptool/doc
 
 At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Click **Next** to continue to the next page.
