@@ -877,7 +877,7 @@ SAT solvers may be used as a general tool for cryptanalysis after transferring t
 
 ---
 	
-###[039] (Vector-)Boolean Functions (idea)
+###[039] Boolean Functions (idea)
 Analyze boolean functions (functions that map a boolean vector to another boolean vector) from a cryptographic perspective and develop cryptographic evaluation criteria for block and stream ciphers and for hash functions.
 
 ####Required Features
