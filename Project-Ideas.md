@@ -185,7 +185,7 @@ New attack idea against symmetric ciphers.
 ---
 	
 ###[008] Steganography (idea)
-Visualization of different methods of steganography. This is a complex project which will be splitt into sub-tasks (issues) with the concrete selected method of steganography.
+Visualization of different methods of steganography. This is a complex project which will be split into sub-tasks (issues) with the concrete selected method of steganography.
 
 ####Required Features
 * Plug-in for the Visualization category
@@ -200,14 +200,14 @@ Visualization of different methods of steganography. This is a complex project w
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
-* **Developers:** 
+* **Developers:**
 * **Start:**
 * **End:**
 
 ---
 	
-###[009] Admin tool for an automatic metadata update of the integrated Bouncy Castle API (idea)
-Currently the crypto service providers FlexiProvider (FP) and Bouncy Castle (BC) are used in JCT. Only for FP versions JCT has the feature to automatically adopt its offered functions when updating the shipped FlexiProvider plug-in. The reason is, that only FP describes its functions in special metadata which is extracted into an XML file which is used at runtime by JCT. This keeps the JCrypTool program up-to-date dynamically when a new FP library is released and the corresponding JCrypTool updated with it (this means that JCT will adapt its menus and the dynamic wizards in the function-centric view to always match a new FP version).
+###[009] Admin tool for an automatic metadata update of the integrated Bouncy Castle API (active)
+Currently the crypto service providers FlexiProvider (FP) and Bouncy Castle (BC) are used in JCT. Only for FP versions, JCT has the feature to automatically adopt its offered functions when updating the shipped FlexiProvider plug-in. The reason is, that only FP describes its functions in special metadata which is extracted into an XML file which is used at runtime by JCT. This keeps the JCrypTool program up-to-date dynamically when a new FP library is released and the corresponding JCrypTool updated with it (this means that JCT will adapt its menus and the dynamic wizards in the function-centric view to always match a new FP version).
 
 An important task for JCT and for BC will be to maintain such metadata in BC and implement an admin tool for BC, as BC will be the default crypto provider for JCT in the future. The admin tool must be an JCrypTool RCP plug-in which is not intended to be shipped to the end-user, it is an internal plug-in for the JCT developers.
 
@@ -221,14 +221,14 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 
 ####Project Data
 * **Mentor:** Dominik Schadow
-* **Developers:** 
-* **Start:**
+* **Developers:** Simon
+* **Start:** 12/2014
 * **End:**
 
 ---
 
 ###[010] Key Storage (idea)
-Develop an alternate password storage for non-FlexiProvider algorithms. Explore the Eclipse password storage mechanism which may be used to implement this task (preferred solution).
+Develop an alternate password and key storage for non-FlexiProvider algorithms. This is very helpful for users in order to reuse keys linked with different identities. Explore the Eclipse password storage mechanism which may be used to implement this task (preferred solution).
 
 ####Required Features
 * Password storage solution for the JCrypTool platform
@@ -250,7 +250,7 @@ Develop an alternate password storage for non-FlexiProvider algorithms. Explore 
 ---
 
 ###[011] Cryptanalysis (idea)
-Develop various plug-ins for analysis of already implemented cipher/protocol/format crypto plug-ins in JCrypTool. This is a complex project which will be splitt into sub-tasks (issues) with the concrete selected algorithm.
+Develop various plug-ins for the analysis of already implemented cipher/protocol/format crypto plug-ins in JCrypTool. This is a complex project which will be split into sub-tasks (issues) with the concrete selected algorithm.
 
 ####Required Features
 * Plug-in for the Analysis category
@@ -272,12 +272,12 @@ Develop various plug-ins for analysis of already implemented cipher/protocol/for
 ---
 		
 ###[012] Hashes Visualization (idea)
-Visualize hash sensitivity analogue to CrypTool 1.
+Visualize hash sensitivity similar as done in CrypTool 1.
 
 ####Required Features
 * Plug-in for the Visualization category
 * Visualization of hash sensitivity
-* Functionality must be analogue CrypTool 1
+* Functionality must include the according functions from CrypTool 1
 
 ####Optional Features
 * German translation of GUI and help files
@@ -294,8 +294,8 @@ Visualize hash sensitivity analogue to CrypTool 1.
 
 ---
 	
-###[013] Certificate Validity (idea)
-Visualize the certificate validity models (shell and chain).
+###[013] Certificate Validity Verification (finished)
+Visualize the certificate validity models (shell, modified shell and chain).
 
 ####Required Features
 * Plug-in for the Visualization category
@@ -306,17 +306,18 @@ Visualize the certificate validity models (shell and chain).
 
 ####Knowledge Prerequisite
 * Good cryptographic knowledge
+* Good knowledge in the according standards (X509v3, RFC2459)
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
-* **Developers:** 
-* **Start:**
-* **End:**
+* **Mentor:** Bernhard Esslinger, Eckehard Hermann
+* **Developers:** Team of students at the University of Hagenberg
+* **Start:** 02/2014
+* **End:** 06/2014
 
 ---
 	
-###[014] Knapsack Cipher (idea)
+###[014] Knapsack Cipher (idea / active)
 Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).
 
 ####Required Features
@@ -330,9 +331,15 @@ Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and
 * Good cryptographic knowledge
 * Good Java and Eclipse developer plug-in knowledge
 
-####Project Data
+####Project Data: Part 1: Merkle-Hellman knapsack cipher visualization 
 * **Mentor:** Bernhard Esslinger
-* **Developers:** 
+* **Developers:** F. Dogan, TU Darmstadt
+* **Start:** 08/2014
+* **End:**
+
+####Project Data: Part 2: Attacks on Merkle-Hellman knapsack cipher
+* **Mentor:** Bernhard Esslinger
+* **Developers:**
 * **Start:**
 * **End:**
 
@@ -363,7 +370,7 @@ Implement and visualize the Rabin public key cipher (1979).
 ###[016] Screencast English (idea)
 Create English screencasts or videos for certain cryptographic operations. Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. This video/ screencast will be integrated in our portal.
 
-This is a complex project which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+This is a complex project which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
 
 ####Required Features
 * English screencast or video for the selected crypto plug-in
@@ -382,7 +389,7 @@ This is a complex project which will be splitt into sub-tasks (issues) with the 
 ###[017] Screencast German (idea)
 Create German screencasts or videos for certain cryptographic operations. Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.
 
-This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+This is a complex task which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
 
 ####Required Features
 * German screencast or video for the selected crypto plug-in
@@ -402,7 +409,7 @@ This is a complex task which will be splitt into sub-tasks (issues) with the con
 ###[018] Crypto Cheat Sheets English (idea)
 Develop English cheat sheets for certain cryptographic operations . Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
 
-This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+This is a complex task which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
 
 ####Required Features
 * English cheat sheet for the selected crypto plug-in
@@ -426,7 +433,7 @@ This is a complex task which will be splitt into sub-tasks (issues) with the con
 ###[019] Crypto Cheat Sheets German (idea)
 Develop German cheat sheets for certain cryptographic operations. Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
 
-This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected crypto plug-in.
+This is a complex task which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
 
 ####Required Features
 * German cheat sheet for the selected crypto plug-in
@@ -449,7 +456,7 @@ This is a complex task which will be splitt into sub-tasks (issues) with the con
 ---
 	
 ###[020] SHA3 Candidates (idea)
-Implement and visualize the remaning SHA3 candidates (ECHO, JH and Skein are already available in JCrypTool). This task should extend the created plug-in (org.jcryptool.crypto.modern.sha3) and provide implementations for the other SHA3 candidates.
+Implement and visualize the remaining SHA3 candidates (ECHO, JH and Skein are already available in JCrypTool). This task should extend the created plug-in (org.jcryptool.crypto.modern.sha3) and provide implementations for the other SHA3 candidates. As a hint how an interactive visualization could look like: See the Keccak visualization in CrypTool 2.
 
 ####Required Features
 * Plug-in for the Visualization category
@@ -477,7 +484,7 @@ Implement and visualize the remaning SHA3 candidates (ECHO, JH and Skein are alr
 ###[021] Steganalysis (idea)
 Implement and visualize classic and modern methods of steganalysis.
 
-This is a complex task which will be splitt into sub-tasks (issues) with the concrete selected method of steganalysis.
+This is a complex task which will be split into sub-tasks (issues) with the concrete selected method of steganalysis.
 
 ####Required Features
 * Plug-in for the Visualization category
@@ -522,6 +529,7 @@ Homomorphic signatures for digital photographs.
 	
 ###[023] Comprehensive LFSR Builder (idea)
 Implement and visualize the analysis of LFSR algorithms.
+The vision is to extended this to a framework which builds more complex ciphers like Trivium from FSR primitives.
 
 ####Required Features
 * Plug-in for the Visualization category
@@ -591,16 +599,18 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 
 ---
     
-###[026] Jefferson Wheel (idea)
+###[026] Jefferson Wheel / Bazeries Cylinder / M-94 (idea)
+Implement and visualize the functionality of the Jefferson wheel.
+It would be fine to also implement the classic (cribs, multiple anagramming) and modern cryptanalysis methods against it.
 
 ####Required Features
-* 
+* Plug-in for the Visualization category
 
 ####Optional Features
 * German translation of GUI and help files
 
 ####Knowledge Prerequisite
-* Good cryptographic knowledge
+* Good knowledge on classic cryptography
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
@@ -612,10 +622,10 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 ---
 	
 ###[027] Prime number functionality (idea)
-Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, ...
+Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, exponentiation, calculations in fields, ...
 
 ####Required Features
-* 
+* Arbitrary precision functions from existing libraries
 
 ####Optional Features
 * German translation of GUI and help files
@@ -633,10 +643,11 @@ Implement the typical functions around primes and for supporting the RSA method,
 ---
 	
 ###[028] Brute-Force Attack on Modern Symmetric Ciphers (idea)
-Brute-Force attack on modern symmetric ciphers.
+Brute-force attack on modern symmetric ciphers.
 
 ####Required Features
-* 
+* Offer features like partly given sessionkeys, partly given plaintext parts, ciphertext-only and known-plaintext attacks
+* Compare with task #030 (Framework for analyzing modern symmetric ciphers)
 
 ####Optional Features
 * German translation of GUI and help files
@@ -654,10 +665,10 @@ Brute-Force attack on modern symmetric ciphers.
 ---
 	
 ###[029] N-Gram Analysis (active)
-N-Gram Analysis to Determine the origin of a text.
+N-gram analysis to determine the topic of a text.
 
 ####Required Features
-* 
+* Different functions for determining the similarity of texts
 
 ####Optional Features
 * German translation of GUI and help files
@@ -678,7 +689,7 @@ N-Gram Analysis to Determine the origin of a text.
 The European ECRYPT program has done research on crypto algorithms. A broad collection of tools related to cryptanalysis was [[published|http://www.ecrypt.eu.org/tools]]. The aim is to bundle these and update them within JCT.
 
 ####Required Features
-* 
+* Similar to task #028 (Brute-Force Attack on Modern Symmetric Ciphers)
 
 ####Optional Features
 * German translation of GUI and help files
@@ -716,11 +727,54 @@ In the article "The Design and Use of Interactive Visualization Applets for Teac
 
 ---
 	
-###[032] Enlarge the spectrum of algorithms offered (idea)
-JCrypTool already contains most or all of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).
+###[032] Enlarge the spectrum of classic algorithms offered (idea)
+JCrypTool already contains most of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).
 
 ####Required Features
-* 
+* Incorporate the existing mechanisms of alphabet sets and command line support.
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good knowledge of classic cryptography
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+---
+	
+###[033] Factorization framework (idea)
+There is a broad set of algorithms to factorize numbers into their primes. These tools like brute-force, Pollard, Lenstra, Quadratic Sieve, General Number Field Sieve are appropriate for different numbers and different resources. The aim is to bring them together and reuse the best tools there (like msieve), however in addition improve the decision which algorithm to choose, avoid wrong results by currently used script.
+
+####Required Features
+* Explain the mathematical basics of each algorithm
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Very good knowledge in number theory
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+---
+	
+###[034] RSA Demonstration (idea)
+This plugin should make available all parameters of the RSA cipher: p, q, e, d, m, phi, lcm, adjustable blocksize, different modes of transforming text to numbers. Switch to the factorization algorithms, if only the public parameters are given; switch back to the private view, if m could be factorized.
+
+####Required Features
+* Similar to the RSA demonstration in CrypTool 1
 
 ####Optional Features
 * German translation of GUI and help files
@@ -737,11 +791,11 @@ JCrypTool already contains most or all of the state-of-the-art crypto algorithms
 
 ---
 	
-###[033] Factorization framework (idea)
-There is a broad set of algorithms to factorize numbers into their primes. These tools like brute-force, Pollard, Lenstra, Quadratic Sieve, General Number Field Sieve are appropriate for different numbers and given ressources. The aim is to bring them together and reuse the best tools there (like msieve), however in addition improve the decesion which algorithm to choose, avoid wrong results by currently used script.
+###[035] OpenSSL Frontend (idea)
+Add another perspective to JCT which acts as GUI for OpenSSL.
 
 ####Required Features
-* 
+* See the stopped project CryptoStudio
 
 ####Optional Features
 * German translation of GUI and help files
@@ -756,6 +810,93 @@ There is a broad set of algorithms to factorize numbers into their primes. These
 * **Start:**
 * **End:**
 
+---
+	
+###[036] Sage Frontend (idea)
+Add another perspective to JCT which acts as GUI for Sage.
+Sage is a very powerful open-source computer-algebra system (CAS).
+
+####Required Features
+* Make the installation of both packages (JCT and Sage) independent from each other.
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+---
+	
+###[037] Hill-Climbing Methods (idea)
+Implement various hill-climbing methods with different cost-functions, apply them on different cryptographic problems, and visualize the methods and the results.
+This is a complex task which should be split into sub-tasks.
+
+####Required Features
+* Graphically show how different parameter sets produce different results.
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+---
+	
+###[038] SAT Solvers (idea)
+SAT solvers may be used as a general tool for cryptanalysis after transferring the cipher algorithm into the CNF form.
+
+####Required Features
+* Check which existing libraries are portable or written in Java.
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+---
+	
+###[039] (Vector-)Boolean Functions (idea)
+Analyze boolean functions (functions that map a boolean vector to another boolean vector) from a cryptographic perspective and develop cryptographic evaluation criteria for block and stream ciphers and for hash functions.
+
+####Required Features
+* Check which existing libraries are portable or written in Java.
+
+####Optional Features
+* German translation of GUI and help files
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** 
+* **Start:**
+* **End:**
+
+---
 ---
 
 ##Non-Crypto Related Projects
@@ -833,9 +974,9 @@ An alternative would be the integration of an existing open source XML editor wi
 ---
 
 ###[004] User Feedback (idea)
-Develop a plug-in which enables users to send feedback for JCrypTool from inside the RCP. Users should enter a comment and can select a mark for JCrypTool. Besides that it should be possible to submit a bug report (including a stack trace) with the same functionality.
+Develop a plug-in which enables users to send feedback about JCrypTool from inside the RCP. Users should enter a comment and can select a mark for JCrypTool. Besides that, it should be possible to submit a bug report (including a stack trace) with the same functionality.
 
-The messages should preferably been send to GitHub, or, if that is not possible, to our Google groups (bug reports to developers group, other feedback to users group).
+The messages should preferably been sent to GitHub, or, if that is not possible, to our Google groups (bug reports to developers group, other feedback to users group).
 
 ####Required Features
 * Feedback mechanism inside JCrypTool in a separate plug-in
@@ -855,7 +996,7 @@ The messages should preferably been send to GitHub, or, if that is not possible,
 ---
 
 ###[005] Hudson Build Process (idea)
-Set up and document the complete JCrypTool build process on Hudson using the existing Maven/ Tycho configuration. Each plug-in contains a working pom-file; however the integration into Hudson is not working so far. Output must be the executables for all supported platforms (Linux, OS X (Carbon and Cocoa) and Windows) for all architectures (32 and 64 bit, except Carbon only 32 bit) as well as a complete update site (with categories like configured in category.xml (org.jcryptool.releng)).
+Set up and document the complete JCrypTool build process on Hudson using the existing Maven/ Tycho configuration. Each plug-in contains a working pom-file; however the integration into Hudson is not working so far. Output must be the executables for all supported platforms (Linux, OS X (Carbon and Cocoa), and Windows) for all architectures (32 and 64 bit, except Carbon only 32 bit) as well as a complete update site (with categories as configured in category.xml (org.jcryptool.releng)).
 
 ####Required Features
 * Setup Hudson locally on your computer and bring the JCrypTool build to work
@@ -887,7 +1028,7 @@ Set up and document the complete JCrypTool build process on Hudson using the exi
 ---
 
 ###[006] Automatic Update Check (idea)
-Configure the JCrypTool update manager to check for updates once a month. At the moment this check is executed with every JCrypTool start.
+Configure the JCrypTool update manager to check for updates once a month. At the moment, this check is executed with every JCrypTool start.
 
 ##Required Features
 * Configuration for an update check once a month
