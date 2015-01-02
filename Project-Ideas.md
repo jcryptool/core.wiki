@@ -793,6 +793,7 @@ This plugin should make available all parameters of the RSA cipher: p, q, e, d, 
 	
 ###[035] OpenSSL Frontend (idea)
 Add another perspective to JCT which acts as GUI for OpenSSL.
+All functions of OpenSSL should be offered via menu and navigation bar; all parameters should be accessible so; and the according OpenSSL commandline should be shown too for educational purposes.
 
 ####Required Features
 * See the stopped project CryptoStudio
@@ -818,6 +819,7 @@ Sage is a very powerful open-source computer-algebra system (CAS).
 
 ####Required Features
 * Make the installation of both packages (JCT and Sage) independent from each other.
+* Offer better support than the Sage notebook.
 
 ####Optional Features
 * German translation of GUI and help files
