@@ -875,8 +875,6 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 * **Start:**
 * **End:**
 
----
-
 ##Non-Crypto Related Projects
 
 ###[N001] Basic Screencast English (idea)

@@ -1,5 +1,7 @@
 These projects have been developed by the JCrypTool community. They are fully integrated in JCrypTool and shipped with our releases. Please [contact](http://groups.google.com/group/jcryptool-developers) us in case you want to extend a plug-in with new functionality
 
+##Crypto Related Projects
+
 ###[C013] Certificate Validity Verification
 Visualize the certificate validity models (shell, modified shell and chain).
 
@@ -196,7 +198,7 @@ Implementation of the divider game.
 * **Start:** 10/2013
 * **End:** 10/2014
 
----
+##Non-Crypto Related Projects
 
 ###[N006] Console View
 Command line interface for crypto functionality.
