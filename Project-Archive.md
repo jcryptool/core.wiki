@@ -1,28 +1,17 @@
 These projects have been developed by the JCrypTool community. They are fully integrated in JCrypTool and shipped with our releases. Please [contact](http://groups.google.com/group/jcryptool-developers) us in case you want to extend a plug-in with new functionality
 
-###[001] Console View
-Command line interface for crypto functionality.
+###[C013] Certificate Validity Verification
+Visualize the certificate validity models (shell, modified shell and chain).
 
 ####Project Data
-* **Mentor:** Dominik Schadow
-* **Developers:** Dominik Schadow
-* **Start:** 05/2009
-* **End:** 01/2010
+* **Mentor:** Bernhard Esslinger, Eckehard Hermann
+* **Developers:** Team of students at the University of Hagenberg
+* **Start:** 02/2014
+* **End:** 06/2014
 
 ---
 
-###[002] Actions View
-Action history view with replay functionality (like a macro recorder) for all algorithm operations (classic and modern).
-
-####Project Data
-* **Mentor:** Dominik Schadow
-* **Developers:** Dominik Schadow
-* **Start:** 04/2009
-* **End:** 01/2010
-
----
-
-###[003] Key Exchange
+###[C039] Key Exchange
 An implementation of pairing based multi-partite key exchange protocols.
 
 ####Project Data
@@ -33,7 +22,7 @@ An implementation of pairing based multi-partite key exchange protocols.
 
 ---
 
-###[004] Visualization
+###[C040] Visualization
 Visualization of classic algorithms and its analysis.
 
 ####Project Data
@@ -44,7 +33,7 @@ Visualization of classic algorithms and its analysis.
 
 ---
 
-###[005] NumberShark
+###[C041] NumberShark
 Educational game for pupils.
 
 ####Project Data
@@ -55,7 +44,7 @@ Educational game for pupils.
 
 ---
 
-###[006] Zero-Knowledge
+###[C042] Zero-Knowledge
 A visualization of zero-knowledge proofs.
 
 ####Project Data
@@ -66,7 +55,7 @@ A visualization of zero-knowledge proofs.
 
 ---
 
-###[007] Huffman Code
+###[C043] Huffman Code
 A visualization of Huffman codes.
 
 ####Project Data
@@ -77,7 +66,7 @@ A visualization of Huffman codes.
 
 ---
 
-###[008] Dragon Cipher
+###[C044] Dragon Cipher
 Implementation for this modern symmetric cipher.
 
 ####Project Data
@@ -88,7 +77,7 @@ Implementation for this modern symmetric cipher.
 
 ---
 
-###[009] LFSR Cipher
+###[C045] LFSR Cipher
 Implementation for this modern symmetric cipher.
 
 ####Project Data
@@ -99,7 +88,7 @@ Implementation for this modern symmetric cipher.
 
 ---
 
-###[010] Stream Cipher
+###[C046] Stream Cipher
 Concept/Design study: Stream cipher for education.
 
 ####Project Data
@@ -110,7 +99,7 @@ Concept/Design study: Stream cipher for education.
 
 ---
 
-###[011] SHA3
+###[C047] SHA3
 Implement three of the SHA-3 proposals: ECHO, JH and Skein.
 
 ####Project Data
@@ -121,7 +110,7 @@ Implement three of the SHA-3 proposals: ECHO, JH and Skein.
 
 ---
 
-###[012] Grille Cipher
+###[C048] Grille Cipher
 Visualization of the grille cipher (Fleissner Schablone).
 
 ####Project Data
@@ -132,7 +121,7 @@ Visualization of the grille cipher (Fleissner Schablone).
 
 ---
 
-###[013] Text Filter/Transform
+###[C049] Text Filter/Transform
 Implement a general dialog to filter and transform a text document (e.g. before encrypting it).
 
 ####Project Data
@@ -143,7 +132,7 @@ Implement a general dialog to filter and transform a text document (e.g. before 
 
 ---
 
-###[014] Digital Signature Visualization
+###[C050] Digital Signature Visualization
 Develop a digital signature visualization plug-in to fully visualize the generation process of a digital signature.
 
 ####Project Data
@@ -154,7 +143,7 @@ Develop a digital signature visualization plug-in to fully visualize the generat
 
 ---
 
-###[015] Viterbi Visualization
+###[C051] Viterbi Visualization
 Implement a visualization of the Viterbi algorithm.
 
 ####Project Data
@@ -165,7 +154,7 @@ Implement a visualization of the Viterbi algorithm.
 
 ---
 
-###[016] Verifiable Secret Sharing
+###[C052] Verifiable Secret Sharing
 Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. The secret is distributed in a way that every person receives a unique part of the secret.
 
 ####Project Data
@@ -176,7 +165,7 @@ Verifiable Secret Sharing is a secret sharing algorithm for sharing a secret. Th
 
 ---
     
-###[017] SSL/TLS Visualization
+###[C053] SSL/TLS Visualization
 Visualization of the SSL/TLS protocols.
 
 ####Project Data
@@ -187,7 +176,7 @@ Visualization of the SSL/TLS protocols.
 
 ---
 
-###[018] Digital Signature Verification Visualization
+###[C054] Digital Signature Verification Visualization
 Visualization of the Digital Signature Verification.
 
 ####Project Data
@@ -198,7 +187,40 @@ Visualization of the Digital Signature Verification.
 
 ---
 
-###[019] Language Switch
+###[C055] Divider Game
+Implementation of the divider game.
+
+####Project Data
+* **Mentor:** Bernhard Esslinger
+* **Developers:** Sebastian Roland
+* **Start:** 10/2013
+* **End:** 10/2014
+
+---
+
+###[N006] Console View
+Command line interface for crypto functionality.
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** Dominik Schadow
+* **Start:** 05/2009
+* **End:** 01/2010
+
+---
+
+###[N006] Actions View
+Action history view with replay functionality (like a macro recorder) for all algorithm operations (classic and modern).
+
+####Project Data
+* **Mentor:** Dominik Schadow
+* **Developers:** Dominik Schadow
+* **Start:** 04/2009
+* **End:** 01/2010
+
+---
+
+###[N007] Language Switch
 Changing of the national language within JCrypTool (with automatic restart).
 
 ####Project Data
@@ -209,7 +231,7 @@ Changing of the national language within JCrypTool (with automatic restart).
 
 ---
 
-###[020] Hex Editor
+###[N008] Hex Editor
 Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.
 
 ####Project Data
@@ -217,14 +239,3 @@ Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replac
 * **Developers:** Anatoli Barski
 * **Start:** 11/2012
 * **End:** 11/2012
-
----
-
-###[021] Divider Game
-Implementation of the divider game.
-
-####Project Data
-* **Mentor:** Bernhard Esslinger
-* **Developers:** Sebastian Roland
-* **Start:** 10/2013
-* **End:** 10/2014

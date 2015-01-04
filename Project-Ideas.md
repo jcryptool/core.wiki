@@ -1,6 +1,6 @@
 JCrypTool (JCT) is the most wide-spread platform independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X and Linux. It is supported and used by universities all over the world.
 
-The following two lists contain smaller and larger projects for the JCrypTool platform. The first list contains [crypto related project ideas](#crypto-related-projects), the second list [non-crypto related project ideas](#non-crypto-related-projects). Each project is either in status **idea**, **active** or **finished**. 
+The following two lists contain smaller and larger projects for the JCrypTool platform. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID). Each project is either in status **idea**, **active** or **finished**. 
 
 In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away.
 
@@ -26,7 +26,7 @@ More information is available from the JCrypTool community which you may contact
 
 ##Crypto Related Projects
 
-###[001] XML Security (active)
+###[C001] XML Security (active)
 Integrate the complete XML Security Tools plug-ins into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool. The plug-in is already partially integrated in JCrypTool. Sources are included in our crypto repository, containing _org.jcryptool.crypto.xml_ in the project name.
 
 ####Required Features
@@ -52,7 +52,7 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 
 ---
 
-###[002] S/MIME & PGP (idea)
+###[C002] S/MIME & PGP (idea)
 A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.
 
 ####Required Features
@@ -74,7 +74,7 @@ A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work fo
 
 ---
 
-###[003] S/MIME (idea)
+###[C003] S/MIME (idea)
 A demonstration of the S/MIME standard for secure e-mail. Pre-work for this project is available.
 
 ####Required Features
@@ -96,7 +96,7 @@ A demonstration of the S/MIME standard for secure e-mail. Pre-work for this proj
 
 ---
 	
-###[004] Entropy (idea)
+###[C004] Entropy (idea)
 Comprehensive Entropy plug-in for Entropy education (for texts from different languages).
 
 ####Required Features
@@ -118,7 +118,7 @@ Comprehensive Entropy plug-in for Entropy education (for texts from different la
 
 ---
 	
-###[005] Stream Cipher (idea)
+###[C005] Stream Cipher (idea)
 Stream cipher visualization for education.
 
 ####Required Features
@@ -140,7 +140,7 @@ Stream cipher visualization for education.
 
 ---
 
-###[006] Side-Channel Attacks (idea)
+###[C006] Side-Channel Attacks (idea)
 Design and prevention of side-channel attacks.
 
 ####Required Features
@@ -162,7 +162,7 @@ Design and prevention of side-channel attacks.
 
 ---
 	
-###[007] Cube Attack (idea)
+###[C007] Cube Attack (idea)
 New attack idea against symmetric ciphers.
 
 ####Required Features
@@ -184,7 +184,7 @@ New attack idea against symmetric ciphers.
 
 ---
 	
-###[008] Steganography (idea)
+###[C008] Steganography (idea)
 Visualization of different methods of steganography. This is a complex project which will be split into sub-tasks (issues) with the concrete selected method of steganography.
 
 ####Required Features
@@ -206,7 +206,7 @@ Visualization of different methods of steganography. This is a complex project w
 
 ---
 	
-###[009] Admin tool for an automatic metadata update of the integrated Bouncy Castle API (active)
+###[C009] Admin tool for an automatic metadata update of the integrated Bouncy Castle API (active)
 Currently the crypto service providers FlexiProvider (FP) and Bouncy Castle (BC) are used in JCT. Only for FP versions, JCT has the feature to automatically adopt its offered functions when updating the shipped FlexiProvider plug-in. The reason is, that only FP describes its functions in special metadata which is extracted into an XML file which is used at runtime by JCT. This keeps the JCrypTool program up-to-date dynamically when a new FP library is released and the corresponding JCrypTool updated with it (this means that JCT will adapt its menus and the dynamic wizards in the function-centric view to always match a new FP version).
 
 An important task for JCT and for BC will be to maintain such metadata in BC and implement an admin tool for BC, as BC will be the default crypto provider for JCT in the future. The admin tool must be an JCrypTool RCP plug-in which is not intended to be shipped to the end-user, it is an internal plug-in for the JCT developers.
@@ -227,7 +227,7 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 
 ---
 
-###[010] Key Storage (idea)
+###[C010] Key Storage (idea)
 Develop an alternate password and key storage for non-FlexiProvider algorithms. This is very helpful for users in order to reuse keys linked with different identities. Explore the Eclipse password storage mechanism which may be used to implement this task (preferred solution).
 
 ####Required Features
@@ -249,7 +249,7 @@ Develop an alternate password and key storage for non-FlexiProvider algorithms. 
 
 ---
 
-###[011] Cryptanalysis (idea)
+###[C011] Cryptanalysis (idea)
 Develop various plug-ins for the analysis of already implemented cipher/protocol/format crypto plug-ins in JCrypTool. This is a complex project which will be split into sub-tasks (issues) with the concrete selected algorithm.
 
 ####Required Features
@@ -271,7 +271,7 @@ Develop various plug-ins for the analysis of already implemented cipher/protocol
 
 ---
 		
-###[012] Hashes Visualization (idea)
+###[C012] Hashes Visualization (idea)
 Visualize hash sensitivity similar as done in CrypTool 1.
 
 ####Required Features
@@ -294,30 +294,7 @@ Visualize hash sensitivity similar as done in CrypTool 1.
 
 ---
 	
-###[013] Certificate Validity Verification (finished)
-Visualize the certificate validity models (shell, modified shell and chain).
-
-####Required Features
-* Plug-in for the Visualization category
-* Visualization of the certificate validity models
-
-####Optional Features
-* German translation of GUI and help files
-
-####Knowledge Prerequisite
-* Good cryptographic knowledge
-* Good knowledge in the according standards (X509v3, RFC2459)
-* Good Java and Eclipse developer plug-in knowledge
-
-####Project Data
-* **Mentor:** Bernhard Esslinger, Eckehard Hermann
-* **Developers:** Team of students at the University of Hagenberg
-* **Start:** 02/2014
-* **End:** 06/2014
-
----
-	
-###[014] Knapsack Cipher (idea / active)
+###[C014] Knapsack Cipher (idea / active)
 Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).
 
 ####Required Features
@@ -345,7 +322,7 @@ Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and
 
 ---
 	
-###[015] Rabin Cipher (idea)
+###[C015] Rabin Cipher (idea)
 Implement and visualize the Rabin public key cipher (1979).
 
 ####Required Features
@@ -367,7 +344,7 @@ Implement and visualize the Rabin public key cipher (1979).
 
 ---
 	
-###[016] Screencast English (idea)
+###[C016] Screencast English (idea)
 Create English screencasts or videos for certain cryptographic operations. Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. This video/ screencast will be integrated in our portal.
 
 This is a complex project which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
@@ -386,7 +363,7 @@ This is a complex project which will be split into sub-tasks (issues) with the c
 
 ---
 	
-###[017] Screencast German (idea)
+###[C017] Screencast German (idea)
 Create German screencasts or videos for certain cryptographic operations. Select one plug-in in each crypto category (algorithms, analysis, games, visuals) and show its possibilities in a screencast or a short video. Output will be integrated in our portal.
 
 This is a complex task which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
@@ -406,7 +383,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ---
 	
-###[018] Crypto Cheat Sheets English (idea)
+###[C018] Crypto Cheat Sheets English (idea)
 Develop English cheat sheets for certain cryptographic operations . Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
 
 This is a complex task which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
@@ -430,7 +407,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ---
 	
-###[019] Crypto Cheat Sheets German (idea)
+###[C019] Crypto Cheat Sheets German (idea)
 Develop German cheat sheets for certain cryptographic operations. Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
 
 This is a complex task which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
@@ -455,7 +432,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ---
 	
-###[020] SHA3 Candidates (idea)
+###[C020] SHA3 Candidates (idea)
 Implement and visualize the remaining SHA3 candidates (ECHO, JH and Skein are already available in JCrypTool). This task should extend the created plug-in (org.jcryptool.crypto.modern.sha3) and provide implementations for the other SHA3 candidates. As a hint how an interactive visualization could look like: See the Keccak visualization in CrypTool 2.
 
 ####Required Features
@@ -481,7 +458,7 @@ Implement and visualize the remaining SHA3 candidates (ECHO, JH and Skein are al
 
 ---
 	
-###[021] Steganalysis (idea)
+###[C021] Steganalysis (idea)
 Implement and visualize classic and modern methods of steganalysis.
 
 This is a complex task which will be split into sub-tasks (issues) with the concrete selected method of steganalysis.
@@ -505,7 +482,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ---
 	
-###[022] Homomorphic Signatures for Digital Photographs (idea)
+###[C022] Homomorphic Signatures for Digital Photographs (idea)
 Homomorphic signatures for digital photographs.
 
 ####Required Features
@@ -527,7 +504,7 @@ Homomorphic signatures for digital photographs.
 
 ---
 	
-###[023] Comprehensive LFSR Builder (idea)
+###[C023] Comprehensive LFSR Builder (idea)
 Implement and visualize the analysis of LFSR algorithms.
 The vision is to extended this to a framework which builds more complex ciphers like Trivium from FSR primitives.
 
@@ -550,7 +527,7 @@ The vision is to extended this to a framework which builds more complex ciphers 
 
 ---
 	
-###[024] User Help English (idea)
+###[C024] User Help English (idea)
 The JCrypTool help, both crypto and user, is by far not complete. This task should extend the English online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way, the user can use the dialogs and its options.
 
 ####Required Features
@@ -574,7 +551,7 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 
 ---
 	
-###[025] User Help German (idea)
+###[C025] User Help German (idea)
 The JCrypTool help, both crypto and user, is by far not complete. This task should extend the German online help in a consistent manner for all build-in functionality. Always describe the theory behind a cryptographic operation, and the way the user can use the dialogs and its options.
 
 ####Required Features
@@ -599,7 +576,7 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 
 ---
     
-###[026] Jefferson Wheel / Bazeries Cylinder / M-94 (idea)
+###[C026] Jefferson Wheel / Bazeries Cylinder / M-94 (idea)
 Implement and visualize the functionality of the Jefferson wheel.
 It would be fine to also implement the classic (cribs, multiple anagramming) and modern cryptanalysis methods against it.
 
@@ -621,7 +598,7 @@ It would be fine to also implement the classic (cribs, multiple anagramming) and
 
 ---
 	
-###[027] Prime number functionality (idea)
+###[C027] Prime number functionality (idea)
 Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, exponentiation, calculations in fields, ...
 
 ####Required Features
@@ -642,7 +619,7 @@ Implement the typical functions around primes and for supporting the RSA method,
 
 ---
 	
-###[028] Brute-Force Attack on Modern Symmetric Ciphers (idea)
+###[C028] Brute-Force Attack on Modern Symmetric Ciphers (idea)
 Brute-force attack on modern symmetric ciphers.
 
 ####Required Features
@@ -664,7 +641,7 @@ Brute-force attack on modern symmetric ciphers.
 
 ---
 	
-###[029] N-Gram Analysis (active)
+###[C029] N-Gram Analysis (active)
 N-gram analysis to determine the topic of a text.
 
 ####Required Features
@@ -685,7 +662,7 @@ N-gram analysis to determine the topic of a text.
 
 ---
 	
-###[030] Framework for analyzing modern symmetric ciphers (idea)
+###[C030] Framework for analyzing modern symmetric ciphers (idea)
 The European ECRYPT program has done research on crypto algorithms. A broad collection of tools related to cryptanalysis was [[published|http://www.ecrypt.eu.org/tools]]. The aim is to bundle these and update them within JCT.
 
 ####Required Features
@@ -706,7 +683,7 @@ The European ECRYPT program has done research on crypto algorithms. A broad coll
 
 ---
 	
-###[031] Improve classroom fitness (idea)
+###[C031] Improve classroom fitness (idea)
 In the article "The Design and Use of Interactive Visualization Applets for Teaching Ciphers" by Dino Schweitzer and Leemon Baird, presented at the 7th IEEE Workshop on Information Assurance, 2006 the authors evaluate several crypto tools. Despite the relative leading position of CrypTool ("Of the cryptography tools reviewed, perhaps the most comprehensive interactive one is the freeware program CrypTool.") there are several requirements they suggest to make this tool fitting better for teachers and lecturers. The aim is that the visualizations had to be quickly understood in a classroom setting.
 
 ####Required Features
@@ -727,7 +704,7 @@ In the article "The Design and Use of Interactive Visualization Applets for Teac
 
 ---
 	
-###[032] Enlarge the spectrum of classic algorithms offered (idea)
+###[C032] Enlarge the spectrum of classic algorithms offered (idea)
 JCrypTool already contains most of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).
 
 ####Required Features
@@ -748,7 +725,7 @@ JCrypTool already contains most of the state-of-the-art crypto algorithms. In th
 
 ---
 	
-###[033] Factorization framework (idea)
+###[C033] Factorization framework (idea)
 There is a broad set of algorithms to factorize numbers into their primes. These tools like brute-force, Pollard, Lenstra, Quadratic Sieve, General Number Field Sieve are appropriate for different numbers and different resources. The aim is to bring them together and reuse the best tools there (like msieve), however in addition improve the decision which algorithm to choose, avoid wrong results by currently used script.
 
 ####Required Features
@@ -770,7 +747,7 @@ There is a broad set of algorithms to factorize numbers into their primes. These
 
 ---
 	
-###[034] RSA Demonstration (idea)
+###[C034] RSA Demonstration (idea)
 This plugin should make available all parameters of the RSA cipher: p, q, e, d, m, phi, lcm, adjustable blocksize, different modes of transforming text to numbers. Switch to the factorization algorithms, if only the public parameters are given; switch back to the private view, if m could be factorized.
 
 ####Required Features
@@ -791,7 +768,7 @@ This plugin should make available all parameters of the RSA cipher: p, q, e, d, 
 
 ---
 	
-###[035] OpenSSL Frontend (idea)
+###[C035] OpenSSL Frontend (idea)
 Add another perspective to JCT which acts as GUI for OpenSSL.
 All functions of OpenSSL should be offered via menu and navigation bar; all parameters should be accessible so; and the according OpenSSL commandline should be shown too for educational purposes.
 
@@ -813,7 +790,7 @@ All functions of OpenSSL should be offered via menu and navigation bar; all para
 
 ---
 	
-###[036] Sage Frontend (idea)
+###[C036] Sage Frontend (idea)
 Add another perspective to JCT which acts as GUI for Sage.
 Sage is a very powerful open-source computer-algebra system (CAS).
 
@@ -836,7 +813,7 @@ Sage is a very powerful open-source computer-algebra system (CAS).
 
 ---
 	
-###[037] Hill-Climbing Methods (idea)
+###[C037] Hill-Climbing Methods (idea)
 Implement various hill-climbing methods with different cost-functions, apply them on different cryptographic problems, and visualize the methods and the results.
 This is a complex task which should be split into sub-tasks.
 
@@ -858,7 +835,7 @@ This is a complex task which should be split into sub-tasks.
 
 ---
 	
-###[038] SAT Solvers (idea)
+###[C038] SAT Solvers (idea)
 SAT solvers may be used as a general tool for cryptanalysis after transferring the cipher algorithm into the CNF form.
 
 ####Required Features
@@ -879,7 +856,7 @@ SAT solvers may be used as a general tool for cryptanalysis after transferring t
 
 ---
 	
-###[039] Boolean Functions (idea)
+###[C056] Boolean Functions (idea)
 Analyze boolean functions (functions that map a boolean vector to another boolean vector) from a cryptographic perspective and develop cryptographic evaluation criteria for block and stream ciphers and for hash functions.
 
 ####Required Features
@@ -903,7 +880,7 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 
 ##Non-Crypto Related Projects
 
-###[001] Basic Screencast English (idea)
+###[N001] Basic Screencast English (idea)
 Create an English screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #003). This video/ screencast will be integrated in our portal.
 
 ####Required Features
@@ -923,7 +900,7 @@ Create an English screencast or video demonstrating the general functionality/ u
 
 ---
 
-###[002] Basic Screencast German (idea)
+###[N002] Basic Screencast German (idea)
 Create an German screencast or video demonstrating the general functionality/ usage of JCrypTool. This video/ screencast will be integrated in our portal.
 
 ####Required Features
@@ -944,7 +921,7 @@ Create an German screencast or video demonstrating the general functionality/ us
 
 ---
 
-###[003] XML Editor (idea)
+###[N003] XML Editor (idea)
 Develop a basic and easy to use XML editor as Eclipse plug-in working in a RCP. Basic operations include syntax completion, syntax coloring, auto-closing of start tags and well-formedness checks with error markers. Consider using the Eclipse XML editor sample template as a start. However, the XML editor must work inside the JCrypTool RCP with limited plug-in dependencies (e.g. there are no IDE related plug-ins available there).
 
 An alternative would be the integration of an existing open source XML editor with license compatibility with JCrypTool (EPL).
@@ -975,7 +952,7 @@ An alternative would be the integration of an existing open source XML editor wi
 
 ---
 
-###[004] User Feedback (idea)
+###[N004] User Feedback (idea)
 Develop a plug-in which enables users to send feedback about JCrypTool from inside the RCP. Users should enter a comment and can select a mark for JCrypTool. Besides that, it should be possible to submit a bug report (including a stack trace) with the same functionality.
 
 The messages should preferably been sent to GitHub, or, if that is not possible, to our Google groups (bug reports to developers group, other feedback to users group).
@@ -997,7 +974,7 @@ The messages should preferably been sent to GitHub, or, if that is not possible,
 
 ---
 
-###[005] Hudson Build Process (idea)
+###[N005] Hudson Build Process (idea)
 Set up and document the complete JCrypTool build process on Hudson using the existing Maven/ Tycho configuration. Each plug-in contains a working pom-file; however the integration into Hudson is not working so far. Output must be the executables for all supported platforms (Linux, OS X (Carbon and Cocoa), and Windows) for all architectures (32 and 64 bit, except Carbon only 32 bit) as well as a complete update site (with categories as configured in category.xml (org.jcryptool.releng)).
 
 ####Required Features
@@ -1029,7 +1006,7 @@ Set up and document the complete JCrypTool build process on Hudson using the exi
 
 ---
 
-###[006] Automatic Update Check (idea)
+###[N006] Automatic Update Check (idea)
 Configure the JCrypTool update manager to check for updates once a month. At the moment, this check is executed with every JCrypTool start.
 
 ##Required Features
@@ -1046,7 +1023,7 @@ Configure the JCrypTool update manager to check for updates once a month. At the
 
 ---
 
-###[007] Automatic Tests (idea)
+###[N009] Automatic Tests (idea)
 Explore [Eclipse Jubula](http://www.eclipse.org/jubula/) and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.
 
 ####Required Features
