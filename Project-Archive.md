@@ -209,7 +209,7 @@ Command line interface for crypto functionality.
 
 ---
 
-###[N006] Actions View
+###[N007] Actions View
 Action history view with replay functionality (like a macro recorder) for all algorithm operations (classic and modern).
 
 ####Project Data
@@ -220,7 +220,7 @@ Action history view with replay functionality (like a macro recorder) for all al
 
 ---
 
-###[N007] Language Switch
+###[N008] Language Switch
 Changing of the national language within JCrypTool (with automatic restart).
 
 ####Project Data
@@ -231,7 +231,7 @@ Changing of the national language within JCrypTool (with automatic restart).
 
 ---
 
-###[N008] Hex Editor
+###[N009] Hex Editor
 Integrate the Eclipse Hex Editor Plugin (EHEP) into the JCrypTool RCP and replace the existing Hex editor plug-in.
 
 ####Project Data

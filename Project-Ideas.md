@@ -1022,7 +1022,7 @@ Configure the JCrypTool update manager to check for updates once a month. At the
 
 ---
 
-###[N009] Automatic Tests (idea)
+###[N010] Automatic Tests (idea)
 Explore [Eclipse Jubula](http://www.eclipse.org/jubula/) and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.
 
 ####Required Features
