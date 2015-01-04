@@ -294,7 +294,7 @@ Visualize hash sensitivity similar as done in CrypTool 1.
 
 ---
 	
-###[C014] Knapsack Cipher (idea / active)
+###[C014] Knapsack Cipher (active)
 Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and the according attacks).
 
 ####Required Features
@@ -875,7 +875,6 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 * **Start:**
 * **End:**
 
----
 ---
 
 ##Non-Crypto Related Projects
