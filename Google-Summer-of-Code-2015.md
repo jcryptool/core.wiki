@@ -879,4 +879,4 @@ Dedicated mentors for the Google Summer of Code are
 * [Simon Leischnig](https://github.com/simlei) - Crypto plug-ins, architecture and development
 * [Prof. Bernhard Esslinger](https://github.com/be4) - Cryptographic theory and algorithms, UI
 
-More information and support is available directly from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
+More information and support is available directly from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel [jcryptool](https://webchat.freenode.net/?channels=%23jcryptool) on [freenode](http://freenode.net).
