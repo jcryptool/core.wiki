@@ -21,8 +21,8 @@ Normally, all JCrypTool plug-ins are available in English and German. In case yo
 
 # Mentors
 Dedicated mentors for the Google Summer of Code are
-* Dominik Schadow - Core platform, architecture and development
-* Simon Leischnig - Crypto plug-ins, architecture and development
-* Prof. Bernhard Esslinger - Cryptographic theory and algorithms, UI
+* [Dominik Schadow](https://github.com/dschadow) - Core platform, architecture and development
+* [Simon Leischnig](https://github.com/simlei) - Crypto plug-ins, architecture and development
+* [Prof. Bernhard Esslinger](https://github.com/be4) - Cryptographic theory and algorithms, UI
 
 More information and support is available directly from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
