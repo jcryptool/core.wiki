@@ -210,7 +210,7 @@ Develop various plug-ins for the analysis of already implemented cipher/protocol
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -274,7 +274,7 @@ This is a complex project which will be split into sub-tasks (issues) with the c
 * Basic cryptographic knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Dominik Schadow
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -294,7 +294,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 * German
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Dominik Schadow
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -393,7 +393,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -530,7 +530,7 @@ Implement the typical functions around primes and for supporting the RSA method,
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -552,7 +552,7 @@ Brute-force attack on modern symmetric ciphers.
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -573,7 +573,7 @@ The European ECRYPT program has done research on crypto algorithms. A broad coll
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -615,7 +615,7 @@ JCrypTool already contains most of the state-of-the-art crypto algorithms. In th
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -637,7 +637,7 @@ There is a broad set of algorithms to factorize numbers into their primes. These
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -666,8 +666,7 @@ This plugin should make available all parameters of the RSA cipher: p, q, e, d, 
 ---
 	
 ###[C035] OpenSSL Frontend (idea)
-Add another perspective to JCT which acts as GUI for OpenSSL.
-All functions of OpenSSL should be offered via menu and navigation bar; all parameters should be accessible so; and the according OpenSSL commandline should be shown too for educational purposes.
+Create a view for OpenSSL. All functions of OpenSSL should be offered via menu and navigation bar; all parameters should be accessible so; and the according OpenSSL commandline should be shown too for educational purposes.
 
 ####Required Features
 * See the stopped project CryptoStudio
@@ -688,8 +687,7 @@ All functions of OpenSSL should be offered via menu and navigation bar; all para
 ---
 	
 ###[C036] Sage Frontend (idea)
-Add another perspective to JCT which acts as GUI for Sage.
-Sage is a very powerful open-source computer-algebra system (CAS).
+Create a view which acts as GUI for Sage. Sage is a very powerful open-source computer-algebra system (CAS).
 
 ####Required Features
 * Make the installation of both packages (JCT and Sage) independent from each other.
@@ -767,7 +765,7 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Simon Leischnig
 * **Developers:** 
 * **Start:**
 * **End:**
