@@ -356,7 +356,7 @@ This is a complex project which will be split into sub-tasks (issues) with the c
 * Basic cryptographic knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Dominik Schadow
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -376,7 +376,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 * German
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Dominik Schadow
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -769,8 +769,7 @@ This plugin should make available all parameters of the RSA cipher: p, q, e, d, 
 ---
 	
 ###[C035] OpenSSL Frontend (idea)
-Add another perspective to JCT which acts as GUI for OpenSSL.
-All functions of OpenSSL should be offered via menu and navigation bar; all parameters should be accessible so; and the according OpenSSL commandline should be shown too for educational purposes.
+Create a view for OpenSSL. All functions of OpenSSL should be offered via menu and navigation bar; all parameters should be accessible so; and the according OpenSSL commandline should be shown too for educational purposes.
 
 ####Required Features
 * See the stopped project CryptoStudio
@@ -791,8 +790,7 @@ All functions of OpenSSL should be offered via menu and navigation bar; all para
 ---
 	
 ###[C036] Sage Frontend (idea)
-Add another perspective to JCT which acts as GUI for Sage.
-Sage is a very powerful open-source computer-algebra system (CAS).
+Create a view which acts as GUI for Sage. Sage is a very powerful open-source computer-algebra system (CAS).
 
 ####Required Features
 * Make the installation of both packages (JCT and Sage) independent from each other.
