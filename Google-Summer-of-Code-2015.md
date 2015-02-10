@@ -19,6 +19,8 @@ Normally, all JCrypTool plug-ins are available in English and German. In case yo
 
 # Ideas
 
+##Crypto Related Projects
+
 ###[C002] S/MIME & PGP (idea)
 A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.
 
