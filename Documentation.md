@@ -9,7 +9,7 @@ So the moment you start putting together a feature for JCrypTool you should chec
 You will find a complete overview of all in a JCrypTool version contained Eclipse plug-ins in the **org.jcryptool.core.dependencies.feature** project. Have a look at the Plug-ins and Included Features tab for a complete list. Check out the **org.jcryptool.core.dependencies.nl_de.feature** project for a complete list of all German language packs.
 
 ## Getting Started
-* [[Getting started as a JCrypTool Developer|Getting-started-as-a-JCrypTool-Developer]]
+* [[Getting started as a JCrypTool developer|Getting-started-as-a-JCrypTool-Developer]]
 * [[Creating a new plug-in|Creating-a-new-Plug-in]]
 * [[Plug-ins for JCrypTool development|Plugins-for-JCrypTool-development]]
 
@@ -18,8 +18,8 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 * [[Internationalization|Internationalization]]
 * [[License information|License-Information]]
 * [[Logging|Logging]]
-* [[Online-Help|Online-Help]]
-* [[Menus and Toolbars|Menus-and-Toolbars]]
+* [[Online help|Online-Help]]
+* [[Menus and toolbars|Menus-and-Toolbars]]
 * [[Persistence|Persistence]]
 * [[Plug-ins|Plug-ins]]
 * [[Preferences|Preferences]]
@@ -29,18 +29,18 @@ You will find a complete overview of all in a JCrypTool version contained Eclips
 * [[KeyStoreManager|KeyStoreManager]]
 
 ## Running
-* [[Changing the JCrypTool Runtime Language|Changing-the-JCrypTool-Runtime-Language]]
+* [[Changing the JCrypTool runtime language|Changing-the-JCrypTool-Runtime-Language]]
 
 ## Releasing
 * [[Integrating a plug-in into the JCrypTool repository|Integrating-a-plug-in]]
 * [[Creating a new release|Creating-a-new-Release]]
 
 ## Conventions
-* [[Coding Conventions|Coding-Conventions]]
+* [[Coding conventions|Coding-Conventions]]
 
 ## PDFs
 * [Getting started with JCrypTool development](https://github.com/jcryptool/doc/blob/master/pdf/getting_started_with_jcryptool.pdf?raw=true)
-* [[GUI Guidelines|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]]
+* [[GUI guidelines|https://github.com/jcryptool/doc/raw/master/Guidelines/JCrypTool-GUI-Guidelines.pdf]]
 
 ## Resources
 * [Resources](Resources)
