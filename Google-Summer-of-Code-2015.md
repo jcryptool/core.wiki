@@ -1,9 +1,9 @@
 # About JCrypTool
-JCrypTool (JCT) is the most wide-spread, platform-independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X and Linux. It is supported and used by universities all over the world. JCrypTool is based on Java and the Eclipse Rich Client Platform (RCP). 
+JCrypTool (JCT) is the most wide-spread, platform-independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X, and Linux. JCT is supported and used by universities all over the world. JCrypTool is based on Java and the Eclipse Rich Client Platform (RCP). 
 
 Developed as an open-source project, it enables students, teachers, developers, and anyone else interested in cryptography to apply and analyze cryptographic algorithms in a modern, easy-to-use application. Its aim is to create a new form of e-learning by not just encouraging users to learn about cryptography and apply the algorithms themselves, but also to develop their own cryptographic plug-ins and extend the JCrypTool platform in new directions. JCrypTool already includes a wealth of cryptographic mechanisms including classic, symmetric, and asymmetric encryption, hash functions, analysis tools, visualizations and crypto related games.
 
-JCrypTool is bundled with the advanced cryptographic libraries Bouncy Castle and FlexiProvider; other libraries can easily be added to the project. FlexiProvider is the initial default provider, but users can freely change to a different default provider. A fall-through functionality searches top-down for an implementation of any given cryptographic algorithm so that even a specialized provider with only a small subset of algorithms can be selected as the default.
+JCrypTool is bundled with the cryptographic libraries Bouncy Castle and FlexiProvider; other libraries can easily be added to the project. FlexiProvider is the initial default provider, but users can freely change to a different default provider. A fall-through functionality searches top-down for an implementation of any given cryptographic algorithm so that even a specialized provider with only a small subset of algorithms can be selected as the default.
 
 The following two lists contain smaller and larger projects for the JCrypTool platform with open tasks. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID).
 
@@ -15,12 +15,12 @@ The specifications given for each task are generally not very strict and not ver
 ##Knowledge Prerequisite
 Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! Required from the beginning is Java knowledge and some practical experience developing in this language and using the GitHub repository. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
 
-Normally, all JCrypTool plug-ins are available in English and German. In case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following lists.
+Normally, all JCrypTool plug-ins are available in English and German. In case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following two lists.
 
 # Project Ideas
 You can choose any item from the lists below, or suggest an own project idea to extend JCrypTool.
 
-##Crypto Related Projects
+##List 1: Crypto Related Projects
 
 ###[C002] S/MIME & PGP
 A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work for this project is available.
@@ -520,7 +520,7 @@ It would be fine to also implement the classic (cribs, multiple anagramming) and
 ---
 	
 ###[C027] Prime number functionality
-Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, exponentiation, calculations in fields, ... This is related to [C033] and should use the already implemented factorization methods. It's also related to [C034]
+Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, exponentiation, calculations in fields, ... This is related to [C033] and should use the already implemented factorization methods. It's also related to [C034].
 
 ####Required Features
 * Arbitrary precision functions from existing libraries
@@ -587,7 +587,7 @@ The European ECRYPT program has done research on crypto algorithms. A broad coll
 In the article "The Design and Use of Interactive Visualization Applets for Teaching Ciphers" by Dino Schweitzer and Leemon Baird, presented at the 7th IEEE Workshop on Information Assurance, 2006 the authors evaluate several crypto tools. Despite the relative leading position of CrypTool ("Of the cryptography tools reviewed, perhaps the most comprehensive interactive one is the freeware program CrypTool.") there are several requirements they suggest to make this tool fitting better for teachers and lecturers. The aim is that the visualizations had to be quickly understood in a classroom setting.
 
 ####Required Features
-* Some experience in writing or designing educational software, human computing interfaces or usability engineering.
+* Some experience in writing or designing educational software, human computing interfaces or in usability engineering.
 
 ####Optional Features
 * German translation of GUI and help files
@@ -655,7 +655,7 @@ This plugin should make available all parameters of the RSA cipher: p, q, e, d, 
 
 ####Optional Features
 * German translation of GUI and help files
-* Add the different padding methods as further options
+* Add the different padding methods as further option
 
 ####Knowledge Prerequisite
 * Good cryptographic knowledge
@@ -771,7 +771,7 @@ http://huelsing.files.wordpress.com/2013/05/wotsspr.pdf
 
 
 
-##Non-Crypto Related Projects
+##List 2: Non-Crypto Related Projects
 
 ###[N001] Basic Screencast English
 Create an English screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #003). This video/ screencast will be integrated in our portal.
