@@ -873,6 +873,46 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 * **Start:**
 * **End:**
 
+---
+	
+###[C057] Digital signatures based on cryptographic hash functions (idea)
+This project aims at the implementation of a hash-based digital signature 
+scheme including its visualization. The Merkle signature scheme (MSS) can 
+be instantiated with every cryptographic hash function. Unlike, for 
+example, RSA or ECDSA, it is secure even in the presence of quantum 
+computers.
+
+####Required Features
+* Implementation of the Winternitz one-time signature scheme (WOTS, [1]) 
+with exchangeable hash-function
+* Implementation of the Merkle signature scheme (MSS, [2]) based on WOTS
+* Plug-in for the Visualization category for both schemes
+
+####Optional Features
+* German translation of GUI and help files
+* Enhancements of the algorithms (WOTS+, Generalized MSS)
+
+####Knowledge Prerequisite
+* Good cryptographic knowledge
+* Good Java and Eclipse developer plug-in knowledge
+
+####Literature
+* [1] Buchmann, Dahmen, Ereth, Hülsing, Rückert - On the Security of the 
+Winternitz One-Time Signature Scheme, Chapter 2.1,
+https://eprint.iacr.org/2011/191
+* [2] Andreas Hülsing - WOTS+ – Shorter Signatures for Hash-Based Signature 
+Schemes, Chapter 2.2 
+http://huelsing.files.wordpress.com/2013/05/wotsspr.pdf
+
+####Project Data
+* **Mentor:** Michael Schneider
+* **Developers:** 
+* **Start:**
+* **End:**
+
+
+
+
 ##Non-Crypto Related Projects
 
 ###[N001] Basic Screencast English (idea)
