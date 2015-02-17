@@ -1,11 +1,11 @@
 # About JCrypTool
-JCrypTool (JCT) is the most wide-spread platform independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X and Linux. It is supported and used by universities all over the world. JCrypTool is the Java and Eclipse Rich Client Platform (RCP) based cryptography e-learning platform. 
+JCrypTool (JCT) is the most wide-spread, platform-independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X and Linux. It is supported and used by universities all over the world. JCrypTool is based on Java and the Eclipse Rich Client Platform (RCP). 
 
-Developed as an open-source project, it enables students, teachers, developers, and anyone else interested in cryptography to apply and analyze cryptographic algorithms in a modern, easy-to-use application. Its aim is to create a new form of e-learning by not just encouraging users to learn about cryptography and apply the algorithms themselves, but also to develop their own cryptographic plug-ins and extend the JCrypTool platform in new directions. JCrypTool already includes a wealth of cryptographic mechanisms including classic, symmetric, and asymmetric encryption, hash functions, analysis tools, visualizations and crypto games.
+Developed as an open-source project, it enables students, teachers, developers, and anyone else interested in cryptography to apply and analyze cryptographic algorithms in a modern, easy-to-use application. Its aim is to create a new form of e-learning by not just encouraging users to learn about cryptography and apply the algorithms themselves, but also to develop their own cryptographic plug-ins and extend the JCrypTool platform in new directions. JCrypTool already includes a wealth of cryptographic mechanisms including classic, symmetric, and asymmetric encryption, hash functions, analysis tools, visualizations and crypto related games.
 
-JCrypTool is bundled with the advanced cryptographic libraries BouncyCastle and FlexiProvider; other libraries can be easily added to the project. FlexiProvider is the initial default provider, but users can freely change to a different default provider. A fall-through functionality searches top-down for an implementation of any given cryptographic algorithm so that even a specialized provider with only a small subset of algorithms can be selected as the default.
+JCrypTool is bundled with the advanced cryptographic libraries Bouncy Castle and FlexiProvider; other libraries can easily be added to the project. FlexiProvider is the initial default provider, but users can freely change to a different default provider. A fall-through functionality searches top-down for an implementation of any given cryptographic algorithm so that even a specialized provider with only a small subset of algorithms can be selected as the default.
 
-The following two lists contain smaller and larger projects for the JCrypTool platform. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID).
+The following two lists contain smaller and larger projects for the JCrypTool platform with open tasks. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID).
 
 If you have questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](https://groups.google.com/forum/#!forum/jcryptool-developers).
 
@@ -13,11 +13,12 @@ If you have questions or need more information on a possible development task, d
 The specifications given for each task are generally not very strict and not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse 4.x compatibility, which means the usage of Eclipse functionality like SWT and JFace and no deprecated methods.
 
 ##Knowledge Prerequisite
-Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! What is required from the beginning is Java knowledge and some practical experience developing in this language. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
+Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! Required from the beginning is Java knowledge and some practical experience developing in this language and using the GitHub repository. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
 
 Normally, all JCrypTool plug-ins are available in English and German. In case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following lists.
 
-# Ideas
+# Project Ideas
+You can choose any item from the lists below, or suggest an own project idea to extend JCrypTool.
 
 ##Crypto Related Projects
 
@@ -66,7 +67,7 @@ A demonstration of the S/MIME standard for secure e-mail. Pre-work for this proj
 ---
 	
 ###[C004] Entropy
-Comprehensive Entropy plug-in for Entropy education (for texts from different languages).
+Comprehensive Entropy plug-in for Entropy education (for texts from different languages). Pre-work for this project is available.
 
 ####Required Features
 * Plug-in for the Visualization category
@@ -304,7 +305,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 ---
 	
 ###[C018] Crypto Cheat Sheets English
-Develop English cheat sheets for certain cryptographic operations . Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
+Develop English cheat sheets for certain cryptographic operations. Create interactive cheat sheets for one plug-in in each crypto category (algorithms, analysis, games, visuals) and describe the usage of the plug-in.
 
 This is a complex task which will be split into sub-tasks (issues) with the concrete selected crypto plug-in.
 
@@ -426,7 +427,7 @@ Homomorphic signatures for digital photographs.
 	
 ###[C023] Comprehensive LFSR Builder
 Implement and visualize the analysis of LFSR algorithms.
-The vision is to extended this to a framework which builds more complex ciphers like Trivium from FSR primitives.
+The vision is to extend this to a framework which also includes more complex ciphers like Trivium from FSR primitives.
 
 ####Required Features
 * Plug-in for the Visualization category
@@ -519,7 +520,7 @@ It would be fine to also implement the classic (cribs, multiple anagramming) and
 ---
 	
 ###[C027] Prime number functionality
-Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, exponentiation, calculations in fields, ...
+Implement the typical functions around primes and for supporting the RSA method, like a prime number test, the generation of primes, the factorization of compound numbers, exponentiation, calculations in fields, ... This is related to [C033] and should use the already implemented factorization methods. It's also related to [C034]
 
 ####Required Features
 * Arbitrary precision functions from existing libraries
@@ -540,7 +541,7 @@ Implement the typical functions around primes and for supporting the RSA method,
 ---
 	
 ###[C028] Brute-Force Attack on Modern Symmetric Ciphers
-Brute-force attack on modern symmetric ciphers.
+Brute-force attack on modern symmetric ciphers. Pre-work for this project is available.
 
 ####Required Features
 * Offer features like partly given sessionkeys, partly given plaintext parts, ciphertext-only and known-plaintext attacks
@@ -565,7 +566,7 @@ Brute-force attack on modern symmetric ciphers.
 The European ECRYPT program has done research on crypto algorithms. A broad collection of tools related to cryptanalysis was [[published|http://www.ecrypt.eu.org/tools]]. The aim is to bundle these and update them within JCT.
 
 ####Required Features
-* Similar to task #028 (Brute-Force Attack on Modern Symmetric Ciphers)
+* Similar to task #028 (Brute-Force Attack on Modern Symmetric Ciphers). However, #030 does not only use simple brute-force but modern methods from algebraic cryptanalysis.
 
 ####Optional Features
 * German translation of GUI and help files
@@ -575,7 +576,7 @@ The European ECRYPT program has done research on crypto algorithms. A broad coll
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Simon Leischnig
+* **Mentor:** Frederik Armknecht
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -586,7 +587,7 @@ The European ECRYPT program has done research on crypto algorithms. A broad coll
 In the article "The Design and Use of Interactive Visualization Applets for Teaching Ciphers" by Dino Schweitzer and Leemon Baird, presented at the 7th IEEE Workshop on Information Assurance, 2006 the authors evaluate several crypto tools. Despite the relative leading position of CrypTool ("Of the cryptography tools reviewed, perhaps the most comprehensive interactive one is the freeware program CrypTool.") there are several requirements they suggest to make this tool fitting better for teachers and lecturers. The aim is that the visualizations had to be quickly understood in a classroom setting.
 
 ####Required Features
-* 
+* Some experience in writing or designing educational software, human computing interfaces or usability engineering.
 
 ####Optional Features
 * German translation of GUI and help files
@@ -604,7 +605,7 @@ In the article "The Design and Use of Interactive Visualization Applets for Teac
 ---
 	
 ###[C032] Enlarge the spectrum of classic algorithms offered
-JCrypTool already contains most of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).
+JCrypTool already contains most of the state-of-the-art crypto algorithms. In the area of historical ciphers many are missing. A head start to change this could be incorporating existing Java libraries (like [[http://awr.free.fr|http://awr.free.fr]] for French speaking developers, or [[http://members.aon.at/cipherclerk|http://members.aon.at/cipherclerk]]).
 
 ####Required Features
 * Incorporate the existing mechanisms of alphabet sets and command line support.
@@ -650,10 +651,11 @@ There is a broad set of algorithms to factorize numbers into their primes. These
 This plugin should make available all parameters of the RSA cipher: p, q, e, d, m, phi, lcm, adjustable blocksize, different modes of transforming text to numbers. Switch to the factorization algorithms, if only the public parameters are given; switch back to the private view, if m could be factorized.
 
 ####Required Features
-* Similar to the RSA demonstration in CrypTool 1
+* Use the RSA demonstration in CrypTool 1 as a starting point for the GUI
 
 ####Optional Features
 * German translation of GUI and help files
+* Add the different padding methods as further options
 
 ####Knowledge Prerequisite
 * Good cryptographic knowledge
@@ -729,6 +731,8 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 * **Start:**
 * **End:**
 
+
+
 ##Non-Crypto Related Projects
 
 ###[N001] Basic Screencast English
@@ -752,7 +756,7 @@ Create an English screencast or video demonstrating the general functionality/ u
 ---
 
 ###[N002] Basic Screencast German
-Create an German screencast or video demonstrating the general functionality/ usage of JCrypTool. This video/ screencast will be integrated in our portal.
+Create a German screencast or video demonstrating the general functionality/ usage of JCrypTool. This video/ screencast will be integrated in our portal.
 
 ####Required Features
 * German screencast or video demonstrating the general JCrypTool usage
@@ -773,7 +777,7 @@ Create an German screencast or video demonstrating the general functionality/ us
 ---
 
 ###[N003] XML Editor
-Develop a basic and easy to use XML editor as Eclipse plug-in working in a RCP. Basic operations include syntax completion, syntax coloring, auto-closing of start tags and well-formedness checks with error markers. Consider using the Eclipse XML editor sample template as a start. However, the XML editor must work inside the JCrypTool RCP with limited plug-in dependencies (e.g. there are no IDE related plug-ins available there).
+Develop a basic and easy to use XML editor as Eclipse plug-in working in a RCP. Basic operations include syntax completion, syntax coloring, auto-closing of start tags and well-formedness checks with error markers. Consider using the Eclipse XML editor sample template as a start. However, the XML editor must work inside the JCrypTool RCP with limited plug-in dependencies (e.g. there are no IDE related plug-ins available yet).
 
 An alternative would be the integration of an existing open source XML editor with license compatibility with JCrypTool (EPL).
 
@@ -841,7 +845,7 @@ Set up and document the complete JCrypTool build process on Hudson using the exi
 * Automatic tagging in both Git repositories
 * Sonar integration/ check in Hudson build process
 * FindBugs integration/ check in Hudson build process
-* Checkstyle integration/ check in Hudson build process (with our Checkstyle configuration)
+* Checkstyle integration/ check in Hudson build process (with our checkstyle configuration)
 * Automatic upload of build artifacts and update site to our portal (via SFTP)
 
 ####Knowledge Prerequisite
@@ -859,6 +863,7 @@ Set up and document the complete JCrypTool build process on Hudson using the exi
 
 ###[N010] Automatic Tests
 Explore [Eclipse Jubula](http://www.eclipse.org/jubula/) and provide sample tests to test JCrypTool. These tests should be integrated in the not yet complete Hudson build process.
+Further test strategies for GUI, different monitor resolutions, and all three main operating systems are welcome.
 
 ####Required Features
 * Eclipse Jubula for JCrypTool and selected plug-ins (samples)
@@ -873,10 +878,13 @@ Explore [Eclipse Jubula](http://www.eclipse.org/jubula/) and provide sample test
 * **Start:**
 * **End:**
 
+
 # Mentors
 Dedicated mentors for the Google Summer of Code are
 * [Dominik Schadow](https://github.com/dschadow) - Core platform, architecture and development
 * [Simon Leischnig](https://github.com/simlei) - Crypto plug-ins, architecture and development
-* [Prof. Bernhard Esslinger](https://github.com/be4) - Cryptographic theory and algorithms, UI
+* [Prof. Bernhard Esslinger](https://github.com/be4) - Cryptographic theory and algorithms, UI, project management
+* Prof. Frederik Armknecht - Cryptographic theory and algorithms, especially modern symmetric encryption
+* Dr. Michael Schneider - Cryptographic theory and algorithms, especially modern asymmetric crypto
 
 More information and support is available directly from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel [jcryptool](https://webchat.freenode.net/?channels=%23jcryptool) on [freenode](http://freenode.net).
