@@ -9,9 +9,10 @@
 
 **Developers**
 * [[Documentation|Documentation]]
-
-**Conventions**
 * [[Coding Conventions|Coding-Conventions]]
+
+**Users**
+* [[User Praesentation -- What you can get from JCT?|User-Praesentation]]
 
 **Releases**
 * [[Release Plan|Release-Plan]]
