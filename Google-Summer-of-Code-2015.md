@@ -733,7 +733,7 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 
 ---
 	
-###[C057] Digital signatures based on cryptographic hash functions (idea)
+###[C057] Digital signatures based on cryptographic hash functions
 This project aims at the implementation of a hash-based digital signature 
 scheme including its visualization. The Merkle signature scheme (MSS) can 
 be instantiated with every cryptographic hash function. Unlike, for 
