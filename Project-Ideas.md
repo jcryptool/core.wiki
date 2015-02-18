@@ -634,7 +634,7 @@ Brute-force attack on modern symmetric ciphers. Pre-work for this project is ava
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Bernhard Esslinger
+* **Mentor:** Matthias Walthart
 * **Developers:** 
 * **Start:**
 * **End:**
