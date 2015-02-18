@@ -1,18 +1,17 @@
-This page shows you the release plan for JCrypTool. Each version contains a short description of the required and optional included parts and at least a time-frame as release date. See our issue trackers for detailed information about a task.
+This page shows the release plan for JCrypTool. Each version contains a short description of the required and optional included parts and at least a time-frame as release date. See our issue trackers for detailed information about a task.
 
 ##Milestone 1 (2007-08-23)
-JCrypTool Milestone 1 is intended as a stable basis for developers who would like to join the JCrypTool bandwagon and contribute
-plug-ins for JCrypTool.
+JCrypTool Milestone 1 is intended as a stable basis for developers who would like to join the JCrypTool bandwagon and contribute plug-ins for JCrypTool.
 
 * Core Features: runtime, logging, wizards, online-help
 * Text- and HexEditor
 * Internationalization (as a sample in the Caesar plug-in and the core)
-* Crypto Provider integration: FlexiProvider (as default) and BouncyCastle
+* Crypto Provider integration: FlexiProvider (as default) and Bouncy Castle
 * Sample plug-ins for classic and modern algorithms
-** Classic: ADFGVX, Caesar, Substitution, Transposition and Vigenere
+** Classic: ADFGVX, Caesar, Substitution, Transposition and Vigenère
 ** Modern: AES, RSA, hybrid operations with RSA and AES, MD5, SHA-1 and WHIRLPOOL
 
-**Each plug-in will have 0.1.0 as version information, except third party plug-ins (like FlexiProvider or BouncyCastle) which depend on their release information.**
+**Each plug-in will have 0.1.0 as version information, except third party plug-ins (like FlexiProvider or Bouncy Castle) which depend on their release information.**
 
 ##Milestone 2 (2008-08-21)
 Milestone 2 is intended for end users and plug-in developers. With Milestone 2, JCrypTool will follow in the footsteps of CrypTool by introducing e-learning capabilities.
@@ -27,7 +26,7 @@ Milestone 2 is intended for end users and plug-in developers. With Milestone 2, 
 * Views/Perspectives
 * Welcome Page
 
-**Each plug-in will have 0.2.0 as version information, except third party plug-ins (like FlexiProvider or BouncyCastle) which depend on their release information.**
+**Each plug-in will have 0.2.0 as version information, except third party plug-ins (like FlexiProvider or Bouncy Castle) which depend on their release information.**
 
 ##Milestone 3 (2008-12-04)
 Milestone 3 of JCrypTool improves the changes started in the Milestone 2 release.
