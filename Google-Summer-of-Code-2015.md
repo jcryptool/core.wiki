@@ -555,7 +555,7 @@ Brute-force attack on modern symmetric ciphers. Pre-work for this project is ava
 * Good Java and Eclipse developer plug-in knowledge
 
 ####Project Data
-* **Mentor:** Simon Leischnig
+* **Mentor:** Matthias Walthart
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -918,11 +918,12 @@ Further test strategies for GUI, different monitor resolutions, and all three ma
 
 
 # Mentors
-Dedicated mentors for the Google Summer of Code are
+Dedicated mentors for Google Summer of Code are
 * [Dominik Schadow](https://github.com/dschadow) - Core platform, architecture and development
 * [Simon Leischnig](https://github.com/simlei) - Crypto plug-ins, architecture and development
 * [Prof. Bernhard Esslinger](https://github.com/be4) - Cryptographic theory and algorithms, UI, project management
 * Prof. Frederik Armknecht - Cryptographic theory and algorithms, especially modern symmetric encryption
 * Dr. Michael Schneider - Cryptographic theory and algorithms, especially modern asymmetric crypto
+* Matthias Walthart - Oracle and Java expert
 
 More information and support is available directly from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel [jcryptool](https://webchat.freenode.net/?channels=%23jcryptool) on [freenode](http://freenode.net).
