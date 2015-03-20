@@ -46,6 +46,7 @@ Integrate the complete XML Security Tools plug-ins into JCrypTool to enable user
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Medium
 * **Developers:** Dominik Schadow
 * **Start:** 05/2011
 * **End:**
@@ -68,6 +69,7 @@ A demonstration of the interchangeability of PGP and S/MIME formats. Pre-work fo
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -90,6 +92,7 @@ A demonstration of the S/MIME standard for secure e-mail. Pre-work for this proj
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**	
@@ -112,6 +115,7 @@ Comprehensive Entropy plug-in for Entropy education (for texts from different la
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -134,6 +138,7 @@ Stream cipher visualization for education.
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -156,6 +161,7 @@ Design and prevention of side-channel attacks.
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -178,6 +184,7 @@ New attack idea against symmetric ciphers.
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -200,6 +207,7 @@ Visualization of different methods of steganography. This is a complex project w
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:**
 * **Start:**
 * **End:**
@@ -221,7 +229,8 @@ An important task for JCT and for BC will be to maintain such metadata in BC and
 
 ####Project Data
 * **Mentor:** Dominik Schadow
-* **Developers:** Simon
+* **Level of difficulty:** High
+* **Developers:** Simon Leischnig
 * **Start:** 12/2014
 * **End:**
 
@@ -243,6 +252,7 @@ Develop an alternate password and key storage for non-FlexiProvider algorithms. 
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -265,6 +275,7 @@ Develop various plug-ins for the analysis of already implemented cipher/protocol
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -288,6 +299,7 @@ Visualize hash sensitivity similar as done in CrypTool 1.
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -310,12 +322,14 @@ Implement and visualize the knapsack problem (Merkle-Hellman knapsack cipher and
 
 ####Project Data: Part 1: Merkle-Hellman knapsack cipher visualization 
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** F. Dogan, TU Darmstadt
 * **Start:** 08/2014
 * **End:**
 
 ####Project Data: Part 2: Attacks on Merkle-Hellman knapsack cipher
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:**
 * **Start:**
 * **End:**
@@ -338,6 +352,7 @@ Implement and visualize the Rabin public key cipher (1979).
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -357,6 +372,7 @@ This is a complex project which will be split into sub-tasks (issues) with the c
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -377,6 +393,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -401,6 +418,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -426,6 +444,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -452,6 +471,7 @@ Implement and visualize the remaining SHA3 candidates (ECHO, JH and Skein are al
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -476,6 +496,7 @@ This is a complex task which will be split into sub-tasks (issues) with the conc
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -498,6 +519,7 @@ Homomorphic signatures for digital photographs.
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -521,6 +543,7 @@ The vision is to extend this to a framework which also includes more complex cip
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -534,10 +557,10 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 * English online help for JCrypTool functionality
 
 ####Optional Features
-* Explanation of used cryptography expression in the crypto guide
+* 
 
 ####Out of Scope
-* Developers guide in online help
+* 
 
 ####Knowledge Prerequisite
 * Broad cryptographic knowledge
@@ -545,6 +568,7 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -558,10 +582,10 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 * German online help for JCrypTool functionality
 
 ####Optional Features
-* Explanation of used cryptography expression in the crypto guide
+* 
 
 ####Out of Scope
-* Developers guide in online help
+* 
 
 ####Knowledge Prerequisite
 * Broad cryptographic knowledge
@@ -570,6 +594,7 @@ The JCrypTool help, both crypto and user, is by far not complete. This task shou
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -592,6 +617,7 @@ It would be fine to also implement the classic (cribs, multiple anagramming) and
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -613,6 +639,7 @@ Implement the typical functions around primes and for supporting the RSA method,
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -635,6 +662,7 @@ Brute-force attack on modern symmetric ciphers. Pre-work for this project is ava
 
 ####Project Data
 * **Mentor:** Matthias Walthart
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -656,6 +684,7 @@ N-gram analysis to determine the topic of a text.
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:**  Dmitrijs Abalenkovs
 * **Start:** 10/2013
 * **End:**
@@ -677,6 +706,7 @@ The European ECRYPT program has done research on crypto algorithms. A broad coll
 
 ####Project Data
 * **Mentor:** Frederik Armknecht
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -698,6 +728,7 @@ In the article "The Design and Use of Interactive Visualization Applets for Teac
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -719,6 +750,7 @@ JCrypTool already contains most of the state-of-the-art crypto algorithms. In th
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -741,6 +773,7 @@ There is a broad set of algorithms to factorize numbers into their primes. These
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -763,6 +796,7 @@ This plugin should make available all parameters of the RSA cipher: p, q, e, d, 
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -784,6 +818,7 @@ Create a view for OpenSSL. All functions of OpenSSL should be offered via menu a
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** High
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -806,6 +841,7 @@ Create a view which acts as GUI for Sage. Sage is a very powerful open-source co
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -828,6 +864,7 @@ This is a complex task which should be split into sub-tasks.
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -849,6 +886,7 @@ SAT solvers may be used as a general tool for cryptanalysis after transferring t
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -870,6 +908,7 @@ Analyze boolean functions (functions that map a boolean vector to another boolea
 
 ####Project Data
 * **Mentor:** Bernhard Esslinger
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -907,6 +946,7 @@ http://huelsing.files.wordpress.com/2013/05/wotsspr.pdf
 
 ####Project Data
 * **Mentor:** Michael Schneider
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -930,6 +970,7 @@ Create an English screencast or video demonstrating the general functionality/ u
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -951,6 +992,7 @@ Create a German screencast or video demonstrating the general functionality/ usa
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -982,6 +1024,7 @@ An alternative would be the integration of an existing open source XML editor wi
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -1004,6 +1047,7 @@ The messages should preferably been sent to GitHub, or, if that is not possible,
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -1036,6 +1080,7 @@ Set up and document the complete JCrypTool build process on Hudson using the exi
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -1053,6 +1098,7 @@ Configure the JCrypTool update manager to check for updates once a month. At the
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Easy
 * **Developers:** 
 * **Start:**
 * **End:**
@@ -1072,6 +1118,7 @@ Further test strategies for GUI, different monitor resolutions, and all three ma
 
 ####Project Data
 * **Mentor:** Dominik Schadow
+* **Level of difficulty:** Medium
 * **Developers:** 
 * **Start:**
 * **End:**
