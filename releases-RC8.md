@@ -8,4 +8,4 @@ This release candidate completes different features and fixes known bugs. End us
 
 ##New or Enhanced Features
 * [Core project changes](https://github.com/jcryptool/core/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Release+Candidate+8%22)
-* [Crypto project changes](https://github.com/jcryptool/crypto/issues?milestone=4&state=closed)
+* [Crypto project changes](https://github.com/jcryptool/crypto/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Release+Candidate+8%22)
