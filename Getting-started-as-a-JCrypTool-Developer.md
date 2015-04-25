@@ -26,9 +26,9 @@ Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other p
 ![Execution Environment](images/manifest_execution_environment.png)
 
 ##Setting up your workspace
-When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this is not the Eclipse default you need to change this right away once for your workspace. Open the Eclipse **Preferences** and look for the **Workspace** page in the **General** section. Locate the **Text file encoding** group, select **Other** and choose **UTF-8** in the drop down box. Leave the preferences (click on **OK**).
+When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not tbe he Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Ohterwise you have to select **Other** and choose **UTF-8** in the drop down box. Click on **OK** to exit the preferences.
 
-![Setting up the workspace encoding](images/setup_workspace_encoding.png)
+![Setting up the workspace encoding](images/setup_workspace_encoding.jpg)
 
 ###Creating a GitHub user
 In case you want to use a named user with or without write access you need to create an account on [GitHub](https://github.com).  The initial GitHub setup description is available in the [GitHub help](https://help.github.com/articles/set-up-git) section.
@@ -43,11 +43,11 @@ The first page of the wizard requires only the URI of the Git repository. This U
 * **tests:** https://github.com/jcryptool/tests
 * **doc:** https://github.com/jcryptool/doc
 
-At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Click **Next** to continue to the next page.
+At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Fill in your GitHub user name and your password (dependending on your GitHub security settings your password might be an application specific token). Click **Next** to continue to the next page.
 
 ![Clone Git Repository (1)](images/git_clone_wizard_1.png)
 
-The branches textfield will be updated with our branch information. Keep the selections and click on **Next** to continue.
+The branches textfield will be updated with our branch information. Keep all selections and click on **Next** to continue.
 
 ![Clone Git Repository (2)](images/git_clone_wizard_2.png)
 
@@ -93,9 +93,9 @@ This will start the Eclipse Marketplace and discover the Tycho Configurator.
 Follow the installation instructions and restart Eclipse. The error will be gone after that.
 
 ##Setting up a target platform
-JCrypTool should already compile and run in your environment. However, we strongly recommend setting up a target platform. In case you do not want to setup a target platform you might skip this section. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** and **Zest** is available in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile and run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
+JCrypTool may already compile and run in your environment. However, we strongly recommend setting up a target platform. In case you do not want to setup a target platform you might skip this section. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** and **Zest** is available in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Juno Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile and run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
 
-1. Open the **jcryptool.target** file in the **org.jcryptool.product** project. This will take some time since all our target plug-ins must be resolved first.
+1. Open the **jcryptool.target** file in the **org.jcryptool.product** project. This will take some time since all required target plug-ins must be resolved first.
 2. After all plug-ins are resolved (see the progress indicator in the lower right), simply click the **Set as Target Platform** link in the upper right. This again will take some time.
 
 ![Starting JCrypTool in your Eclipse environment (IDE)](images/setup_target_platform.png)
