@@ -26,9 +26,15 @@ Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other p
 ![Execution Environment](images/manifest_execution_environment.png)
 
 ##Setting up your workspace
-When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not tbe he Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Ohterwise you have to select **Other** and choose **UTF-8** in the drop down box. Click on **OK** to exit the preferences.
+When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not tbe he Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Ohterwise you have to select **Other** and choose **UTF-8** in the drop down box. 
 
-![Setting up the workspace encoding](images/setup_workspace_encoding.jpg)
+![Select UTF-8 as workspace encoding](images/setup_workspace_encoding.jpg)
+
+Select the **Compiler** page in the **Java** section after that. Locate the **Java compliance level** drop down box and set it to **1.7**. 
+
+![Select 1.7 as Java compliance level](images/setup_compiler.jpg)
+
+Click on **OK** to exit the preferences.
 
 ###Creating a GitHub user
 In case you want to use a named user with or without write access you need to create an account on [GitHub](https://github.com).  The initial GitHub setup description is available in the [GitHub help](https://help.github.com/articles/set-up-git) section.
