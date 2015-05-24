@@ -14,7 +14,7 @@ The following task has to be executed by a JCrypTool Core or Crypto member with 
 
     `git merge -s ours --no-commit [remote name]/master`
 
-4. Read the tree information into the index
+4. Read the tree information into the index (set prefix to a subdirectory in case the repository to integrate does not contain a valid structure)
 
     `git read-tree --prefix= -u [remote name]/master`
 
