@@ -15,13 +15,11 @@ In case of any GitHub questions or trouble with Git or GitHub have a look at the
 ##Prerequisites
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
-* A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 7 or newer.
+* A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 8 or newer.
 * [Eclipse Luna](http://www.eclipse.org) - download the **Eclipse for RCP and RAP Developers** package in version 4.4.x. **Eclipse Classic** is an alternative, other packages are not suitable for plug-in development without downloading additional plug-ins. 
 * The **EGit/JGit** plug-in, which may already be contained in the downloaded Eclipse package. Install it via the update manager (Eclipse Luna update site) otherwise. 
 
 Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Plugins-for-JCrypTool-development]] we do recommend.
-
-**Important:** You can use a newer Java version as 7, but all JCrypTool Core plug-ins have to be Java 7 compatible (set JavaSE-1.7 as Execution-Environment in the plug-in manifest as shown below). Plug-ins that require Java 8 or higher will not be shipped with the core release but will be available through our update site. So we recommend using Java 7 and to set Java 1.7 as minimum execution environment for your plug-in as shown below (this is done in the plugin.xml/ MANIFEST.MF file).
 
 ![Execution Environment](images/manifest_execution_environment.png)
 
