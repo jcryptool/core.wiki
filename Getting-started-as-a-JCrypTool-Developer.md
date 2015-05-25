@@ -21,16 +21,16 @@ In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
 Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Plugins-for-JCrypTool-development]] we do recommend.
 
-![Execution Environment](images/manifest_execution_environment.png)
+![Execution Environment](images/manifest_execution_environment.jpg)
 
 ##Setting up your workspace
 When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not tbe he Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Ohterwise you have to select **Other** and choose **UTF-8** in the drop down box. 
 
 ![Select UTF-8 as workspace encoding](images/setup_workspace_encoding.jpg)
 
-Select the **Compiler** page in the **Java** section after that. Locate the **Java compliance level** drop down box and set it to **1.7**. 
+Select the **Compiler** page in the **Java** section after that. Locate the **Java compliance level** drop down box and set it to **1.8**. 
 
-![Select 1.7 as Java compliance level](images/setup_compiler.jpg)
+![Select 1.8 as Java compliance level](images/setup_compiler.jpg)
 
 Click on **OK** to exit the preferences.
 
