@@ -29,7 +29,7 @@ Before starting the first build you need to configure Maven once by increasing t
 ### Windows
 Open the **mvn.bat** file in MAVEN_HOME/bin and add the following line
 
-    set MAVEN_OPTS=-Xmx512m"
+    set MAVEN_OPTS="-Xmx512m"
 
 ### Linux/ OS X
 Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line
