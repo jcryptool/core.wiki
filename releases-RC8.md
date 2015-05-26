@@ -6,6 +6,6 @@
 
 This release candidate completes different features and fixes known bugs. End user documentation (online help) is updated and finalized to match the usage of our latest release candidate.
 
-##New or Enhanced Features
+##Features and Bugfixes
 * [Core project changes](https://github.com/jcryptool/core/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Release+Candidate+8%22)
 * [Crypto project changes](https://github.com/jcryptool/crypto/issues?q=is%3Aissue+is%3Aclosed+milestone%3A%22Release+Candidate+8%22)
