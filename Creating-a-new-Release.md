@@ -1,4 +1,4 @@
-The required steps described below depend on what you intend to release. The typical case is that you want to release your new (crypto) plug-in and test or use it outside Eclipse in JCrypTool. This is described in **[Releasing your (crypto) plug-in](Creating-a-new-Release#releasing-your-crypto-plug-in)**.
+The required steps described below depend on what you intend to release. The typical case is that you want to release your new (crypto) plug-in and test it outside the Eclipse IDE directly in the JCrypTool platform. This is described in **[Releasing your (crypto) plug-in](Creating-a-new-Release#releasing-your-crypto-plug-in)**.
 
 In case you want to create a complete JCrypTool release you need to follow the instructions given at **[Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)](Creating-a-new-Release#executing-the-automatic-ziptargz-file-release-eclipse-tycho-build)** (preferred) or **[Executing the manual zip file release (Eclipse PDE Build)](Creating-a-new-Release#executing-the-manual-zip-file-release-eclipse-pde-build)**.
 
@@ -18,9 +18,9 @@ In case your plug-in is separated across more than one plug-in projects you will
 
 # Executing the automatic zip/tar.gz file release (Eclipse Tycho Build)
 
-The preferred way of building a JCrypTool release is to use the Eclipse Tycho based build ([Apache Maven](http://maven.apache.org/)). The whole process takes some time (5 to 10 min, first time longer) but is as much automated as possible.
+The preferred way of building a JCrypTool release is to use the Eclipse Tycho based build (requires [Apache Maven](http://maven.apache.org) version 3.x). The build process may take several minutes but is fully automated.
 
-The main pom file (parent pom) to generate a release for all supported platforms is located in the **org.jcryptool.releng** project. This file (pom.xml) generates the artifacts for all platforms using Maven (version 3.x is required). Using this variant automatically updates the release date in each property file and the about dialog. This pom file therefore contains a timestamp element which not only formats the timestamp but sets the build type as well (weekly, release candidate or final).
+The main pom file (the JCrypTool parent pom) to generate a release for all supported platforms is located in the **org.jcryptool.releng** project. This file (pom.xml) generates the artifacts for all platforms using Maven. Using this variant automatically updates the release date in each plug-in property file and the JCrypTool about dialog. This pom file therefore contains a timestamp element which not only formats the timestamp but sets the build type as well (*weekly*, *release candidate* or *final*).
 
 ## Initial Configuration
 
@@ -37,9 +37,9 @@ Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line
     export MAVEN_OPTS="-Xmx512m"
 
 ## Starting the build
-Open the **org.jcryptool.releng** directory in your terminal and execute **mvn clean package** to build a normal release for all supported platforms. This will take a while. 
+Open the **org.jcryptool.releng** directory in a terminal and execute **mvn clean package** to build a normal release for all supported platforms. This will take a while. 
 
-Execute **mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]** to build and sign all generated artifacts with the JCrypTool key. This key is not available in the GitHub repository.
+Execute **mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]** instead to build and sign all generated artifacts with the JCrypTool key. This key is not available in the GitHub repository.
 
 Signed or not, all generated artifacts will be stored in the **core/org.jcryptool.product/target/products** directory. These files are ready to ship. The categorized and therefore ready to ship p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
 
@@ -53,7 +53,7 @@ Deselect the **Export for multiple platforms** checkbox in case you only want to
 
 ![Eclipse Product export wizard page 2](images/export_wizard_2.jpg)
 
-Required platforms for a complete JCrypTool release are Linux (gtk/x86, gtk/x86_64), OS X (carbon/x86, cocoa/x86, cocoa/x86_64) and Windows (win32/x86, win32/x86_64).
+Required platforms for a complete JCrypTool release are Linux (*gtk/x86*, *gtk/x86_64*), Mac OS X (*cocoa/x86*, *cocoa/x86_64*) and Windows (*win32/x86*, *win32/x86_64*).
 
 ## Categorizing the update site
 This step is only required if you intend to publish the update site created before. You do not need the update site in case you only want to test your plug-in in the JCrypTool runtime. 
