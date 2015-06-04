@@ -10,14 +10,14 @@ Execute these plug-ins frequently. FindBugs identifies a lot of nasty bugs that 
 
 ## Code Quality
 ### Eclipse Code Formatter
-Open the Eclipse preferences and switch to the **Java - Code Style - Formatter** page. Click on **Import...** and switch to the JCrypTool **doc** repository you have previously cloned. Locate the **Development** folder in there and select the **JCrypTool-Formatter.xml** file. Click **Open** and after that **Apply** in the main preferences dialog:
+Open the Eclipse preferences and switch to the **Java - Code Style - Formatter** page. Click on **Import...** and switch to the JCrypTool **core** repository you have previously cloned. Locate the **org.jcryptool.releng** folder in there and select the **formatter.xml** file. Click **Open** and after that **Apply** in the main preferences dialog:
 
 ![Configure the Eclipse code formatter to use the JCrypTool code style configuration](images/plug-ins_formatter.jpg)
 
 ### Checkstyle
-[Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for configurable violations. You should use our [Checkstyle](https://raw.github.com/jcryptool/doc/master/Development/JCrypTool-Checkstyle.xml) configuration. Right click and save this file to your disk or clone our [doc](https://github.com/jcryptool/doc) repository.
+[Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for configurable violations. You should use our [Checkstyle](https://raw.githubusercontent.com/jcryptool/core/master/org.jcryptool.releng/checkstyle.xml) configuration. Right click and save this file to your disk or clone our [doc](https://github.com/jcryptool/doc) repository.
 
-Open the preferences, switch to the **Checkstyle** preference page and click on **New...**. Select **External Configuration File** in the **Type** drop down and enter **JCrypTool Checkstyle** as **Name**. Click on **Browse...** and navigate to the **Development** folder in the **doc** repository again. Select the **JCrypTool-Checkstyle.xml** file and click on **Open**. Highlight the new JCrypTool Checkstyle entry in the table and click on **Set as Default** and on **OK** afterwards:
+Open the preferences, switch to the **Checkstyle** preference page and click on **New...**. Select **External Configuration File** in the **Type** drop down and enter **JCrypTool Checkstyle** as **Name**. Click on **Browse...** and navigate to the **org.jcryptool.releng** folder in the **core** repository again. Select the **checkstyle.xml** file and click on **Open**. Highlight the new JCrypTool Checkstyle entry in the table and click on **Set as Default** and on **OK** afterwards:
 
 ![Configure Checkstyle to use the JCrypTool Checkstyle configuration](images/plug-ins_checkstyle.jpg)
 

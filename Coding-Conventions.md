@@ -1,6 +1,6 @@
 JCrypTool consists of many different plug-ins, developed by many different people. This inevitably results into many differences in plug-in development. To minimize those differences we do give some conventions and recommendations, which all developers should keep in mind.
 
-To make following our conventions easier we provide the **org.jcryptool.core.uti**l plug-in which represents a utility plug-in. You are strongly encouraged to use the functionality provided here in your plug-in.
+To make following our conventions easier we provide the **org.jcryptool.core.util** plug-in which represents a utility plug-in. You are strongly encouraged to use the functionality provided here in your plug-in.
 
 This small JCrypTool coding conventions guide is a must read for any JCrypTool developer (Core and Crypto). We do not have many rules and conventions, making our documented ones even more important to follow. Any JCrypTool plug-in will be incomplete as long as there are violations against our coding conventions.
 
