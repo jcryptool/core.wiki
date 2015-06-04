@@ -37,9 +37,11 @@ Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line
     export MAVEN_OPTS="-Xmx512m"
 
 ## Starting the build
-Open the **org.jcryptool.releng** directory in a terminal and execute **mvn clean package** to build a normal release for all supported platforms. This will take a while. 
+Open the **org.jcryptool.releng** directory in a terminal. There are three different types of releases available:
 
-Execute **mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]** instead to build and sign all generated artifacts with the JCrypTool key. This key is not available in the GitHub repository.
+1. Enter and execute **mvn clean package** to build a stable release for all supported platforms.
+2. Enter and execute **mvn clean package -Dbuild=weekly** to build a weekly build for all supported platforms (a weekly build contains the *weekly* in the release id in the about dialog). 
+3. Enter and execute **mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]** to build and sign all generated artifacts with the JCrypTool key. This key is not available in the GitHub repository.
 
 Signed or not, all generated artifacts will be stored in the **core/org.jcryptool.product/target/products** directory. These files are ready to ship. The categorized and therefore ready to ship p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
 
