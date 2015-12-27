@@ -30,6 +30,8 @@ Checkstyle is enabled now but does not scan your plug-in automatically. Right cl
 ### FindBugs
 [FindBugs](http://findbugs.sourceforge.net/) on demand scans your code for bugs and various other problems. Scan your code  often, at least before pushing it to our repository.
 
+**Install via Eclipse Marketplace.**
+
 ### Eclipse ResourceBundle Editor
 As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, you should use [Eclipse ResourceBundle Editor](https://github.com/essiembre/eclipse-rbe). This way you can easily make sure, that all resource keys are fully available in both supported languages.
 
