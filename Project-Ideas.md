@@ -24,7 +24,7 @@ Normally, all JCrypTool plug-ins are available in English and German. In case yo
 ##Contact Options
 More information is available from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
 
-##List 1: Crypto Related Projects
+##Crypto Related Projects
 
 ###[C001] XML Security (active)
 Integrate the complete XML Security Tools plug-ins into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool. The plug-in is already partially integrated in JCrypTool. Sources are included in our crypto repository, containing _org.jcryptool.crypto.xml_ in the project name.
@@ -952,9 +952,7 @@ http://huelsing.files.wordpress.com/2013/05/wotsspr.pdf
 * **End:**
 
 
-
-
-##List 2: Non-Crypto Related Projects
+##Non-Crypto Related Projects
 
 ###[N001] Basic Screencast English (idea)
 Create an English screencast or video demonstrating the general functionality/ usage of JCrypTool (should be identical with #003). This video/ screencast will be integrated in our portal.
