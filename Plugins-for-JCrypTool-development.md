@@ -4,7 +4,7 @@ Use the Eclipse update manager or the [Eclipse Marketplace](http://marketplace.e
 
 # Required Plug-ins
 
-Use these plug-ins frequently. [FindBugs](#findbugs)identifies a lot of nasty bugs that will cause problems sooner or later. [Checkstyle](#checkstyle)configured to use the JCrypTool configuration makes sure all our code shares a common structure. You are required to remove the identified warnings before pushing your sources! 
+Use these plug-ins frequently. [FindBugs](#findbugs) identifies a lot of nasty bugs that will cause problems sooner or later. [Checkstyle](#checkstyle) configured to use the JCrypTool configuration makes sure all our code shares a common structure. You are required to remove the identified warnings before pushing your sources! 
 
 **Any plug-in project in one of our official JCrypTool Git repositories is required to format its code according to our formatter configuration and to use Checkstyle to verify and rework according to our Checkstyle configuration.**
 
