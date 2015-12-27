@@ -15,7 +15,7 @@ Open the Eclipse preferences and switch to the **Java - Code Style - Formatter**
 ![Configure the Eclipse code formatter to use the JCrypTool code style configuration](images/plug-ins_formatter.jpg)
 
 ### Checkstyle
-[Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for configurable violations. You have to use our [checkstyle.xml](https://raw.githubusercontent.com/jcryptool/core/master/org.jcryptool.releng/checkstyle.xml) configuration available in the [org.jcryptool.releng](https://github.com/jcryptool/core/tree/master/org.jcryptool.releng) project as well.
+[Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for violations against Java and JCrypTool policies. You have to use our [checkstyle.xml](https://raw.githubusercontent.com/jcryptool/core/master/org.jcryptool.releng/checkstyle.xml) configuration available in the [org.jcryptool.releng](https://github.com/jcryptool/core/tree/master/org.jcryptool.releng) project as well.
 
 Open the Eclipse preferences, switch to the **Checkstyle** preference page and click on **New...**. Select **External Configuration File** in the **Type** drop down and enter **JCrypTool Checkstyle** as **Name**. Click on **Browse...** and navigate to the **org.jcryptool.releng** folder in the **core** repository again. Select the **checkstyle.xml** file and click on **Open**. Highlight the new JCrypTool Checkstyle entry in the table and click on **Set as Default** and on **OK** afterwards:
 
