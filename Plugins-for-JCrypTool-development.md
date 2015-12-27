@@ -14,6 +14,8 @@ Open the Eclipse preferences and switch to the **Java - Code Style - Formatter**
 
 ![Configure the Eclipse code formatter to use the JCrypTool code style configuration](images/plug-ins_formatter.jpg)
 
+**No installation required, included in every Eclipse bundle.**
+
 ### Checkstyle
 [Checkstyle](http://eclipse-cs.sourceforge.net) checks your code for violations against Java and JCrypTool policies. You have to use our [checkstyle.xml](https://raw.githubusercontent.com/jcryptool/core/master/org.jcryptool.releng/checkstyle.xml) configuration available in the [org.jcryptool.releng](https://github.com/jcryptool/core/tree/master/org.jcryptool.releng) project as well.
 
@@ -23,25 +25,29 @@ Open the Eclipse preferences, switch to the **Checkstyle** preference page and c
 
 Checkstyle is enabled now but does not scan your plug-in automatically. Right click on your plug-in in the **Package Explorer**, select the **Checkstyle** submenu and **Check Code with Checkstyle**. All violations will be listed in the normal Eclipse **Problems** view.
 
+**Install via Eclipse Marketplace.**
+
 ### FindBugs
 [FindBugs](http://findbugs.sourceforge.net/) on demand scans your code for bugs and various other problems. Scan your code  often, at least before pushing it to our repository.
 
 ### Eclipse ResourceBundle Editor
-As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, you should use [Eclipse ResourceBundle Editor](http://sourceforge.net/projects/eclipse-rbe). This way you can easily make sure, that all resource keys are fully available in both supported languages. Download the archive file and unzip it into the **dropins** folder in your Eclipse installation.
+As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, you should use [Eclipse ResourceBundle Editor](https://github.com/essiembre/eclipse-rbe). This way you can easily make sure, that all resource keys are fully available in both supported languages.
+
+**Install via Eclipse Marketplace.**
 
 # Optional Plug-ins
 
 ## Graphical Design
-[WindowBuilder](http://www.eclipse.org/windowbuilder) is the recommended visual GUI builder for JCrypTool plug-ins. Can be installed via the Indigo Update Site.
+[WindowBuilder](http://www.eclipse.org/windowbuilder) is the recommended visual GUI builder for JCrypTool plug-ins.
+
+**Install via Eclipse Update Manager.**
 
 ## Testing
 We are using JUnit tests to test the JCrypTool Core and certain JCrypTool Crypto plug-ins. [EclEmma](http://www.eclemma.org) is the perfect tool to verify that your tests cover all available code.
 
+**Install via Eclipse Marketplace.**
+
 ## UML
 Generally we do not use UML diagrams but you are of course welcome to design and use diagrams. Our recommended plug-in is [Papyrus UML](http://www.eclipse.org/modeling/mdt/papyrus).
 
-## Build
-[EclipseNSIS](http://eclipsensis.sourceforge.net/) is used to create the exe-installers for Windows. This plug-in works on Windows operating systems only.
-
-## Eclipse 4
-The installation of some [e4 Tools](http://download.eclipse.org/e4/downloads/) are recommended. Use the latest version and copy the update site location URL into your Eclipse update manager. Only install **E4 CSS Spy** and the **Eclipse e4 Tools**, others are not required.
+**Install via Eclipse Update Manager.**
