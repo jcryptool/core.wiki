@@ -5,7 +5,7 @@ Developed as an open-source project, it enables students, teachers, developers, 
 
 JCrypTool is bundled with the cryptographic libraries Bouncy Castle and FlexiProvider; other libraries can easily be added to the project. FlexiProvider is the initial default provider, but users can freely change to a different default provider. A fall-through functionality searches top-down for an implementation of any given cryptographic algorithm so that even a specialized provider with only a small subset of algorithms can be selected as the default.
 
-The following two lists contain smaller and larger projects for the JCrypTool platform with open tasks. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID).
+The following two lists contain smaller and larger projects for the JCrypTool platform with open tasks. The first list contains [crypto related project ideas](#crypto-related-projects), the second list [non-crypto related project ideas](#non-crypto-related-projects).
 
 If you have questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](https://groups.google.com/forum/#!forum/jcryptool-developers).
 
@@ -19,9 +19,9 @@ Normally, all JCrypTool plug-ins are available in English and German. In case yo
 
 # Project Ideas
 
-##List 1: Crypto Related Projects
+##Crypto Related Projects
 
-##List 2: Non-Crypto Related Projects
+##Non-Crypto Related Projects
 
 # Mentors
 Dedicated mentors for Google Summer of Code are
