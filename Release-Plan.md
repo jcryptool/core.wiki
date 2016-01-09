@@ -152,7 +152,7 @@ Sixth release candidate.
 
 **Based on Eclipse 3.7.2. Each core plug-in will have 0.9.8 as version information.**
 
-##Release Candidate 8 (scheduled for 2015)
+##Release Candidate 8 (scheduled for 2016)
 
 * Completed Online Help/ context help in German and English
 * Bugfixes and minor feature updates
