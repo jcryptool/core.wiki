@@ -7,6 +7,7 @@
 
 **Developers**
 * [[Documentation|Documentation]]
+* [[Getting Started|Getting-started-as-a-JCrypTool-Developer]]
 * [[Coding Conventions|Coding-Conventions]]
 
 **Users**
