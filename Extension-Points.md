@@ -15,22 +15,22 @@ The most used extension points in JCrypTool are the ones required for cryptograp
 
 One of these extension points is required to extend JCrypTool with a new crypto plug-in. This extension point takes care of adding the cryptographic extension (e.g. an algorithm) to the corresponding menu and to the Crypto Explorer view. This means you do not have to provide any more information than the required fields (highlighted with a *) to make your new extension available in JCrypTool.
 
-The following code snippet shows a visualization view configured in the plugin.xml. Note the two extension points **org.eclipse.ui.views** and **org.jcryptool.core.operations.visuals** and how the later references your view id defined the first extension points. These two ids must be identical, otherwise your view will not show up!
+The following code snippet shows a visualization view configured in a plugin.xml. Note the two extension points **org.eclipse.ui.views** and **org.jcryptool.core.operations.visuals** and how the later references your view id defined the first extension points. These two ids must be identical, otherwise your view will not show up!
 
-   <extension point="org.eclipse.ui.views">
-      <view
-         category="org.jcryptool.visual"
-         class="org.jcryptool.visual.MySampleView"
-         icon="icons/view.gif"
-         id="org.jcryptool.visual.MySampleView"
-         name="My Sample View">
-      </view>
-   </extension>
+	<extension point="org.eclipse.ui.views">
+		<view
+			category="org.jcryptool.visual"
+			class="org.jcryptool.visual.MySampleView"
+			icon="icons/view.gif"
+			id="org.jcryptool.visual.MySampleView"
+			name="My Sample View">
+		</view>
+	</extension>
    
-   <extension point="org.jcryptool.core.operations.visuals">
-      <Visual
-         name="My Sample View"
-         viewId="org.jcryptool.visual.MySampleView"
-         contextHelpId="org.jcryptool.visual.MySampleView">
-      </Visual>
-   </extension>
+	<extension point="org.jcryptool.core.operations.visuals">
+		<Visual
+			name="My Sample View"
+			viewId="org.jcryptool.visual.MySampleView"
+			contextHelpId="org.jcryptool.visual.MySampleView">
+		</Visual>
+	</extension>
