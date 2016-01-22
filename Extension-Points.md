@@ -21,21 +21,21 @@ The following code snippet shows a visualization view. Note the two extension po
    <?xml version="1.0" encoding="UTF-8"?>
    <?eclipse version="3.4"?>
    <plugin>
-   	 <extension point="org.eclipse.ui.views">
+      <extension point="org.eclipse.ui.views">
          <view
-               category="org.jcryptool.visual"
-               class="org.jcryptool.visual.MySampleView"
-               icon="icons/view.gif"
-               id="org.jcryptool.visual.MySampleView"
-               name="My Sample View">
+            category="org.jcryptool.visual"
+            class="org.jcryptool.visual.MySampleView"
+            icon="icons/view.gif"
+            id="org.jcryptool.visual.MySampleView"
+            name="My Sample View">
          </view>
       </extension>
       
       <extension point="org.jcryptool.core.operations.visuals">
          <Visual
-               name="My Sample View"
-               viewId="org.jcryptool.visual.MySampleView"
-               contextHelpId="org.jcryptool.visual.MySampleView">
+            name="My Sample View"
+            viewId="org.jcryptool.visual.MySampleView"
+            contextHelpId="org.jcryptool.visual.MySampleView">
          </Visual>
       </extension>
    </plugin>
