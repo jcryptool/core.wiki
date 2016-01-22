@@ -18,8 +18,6 @@ One of these extension points is required to extend JCrypTool with a new crypto 
 The following code snippet shows a visualization view. Note the two extension points **org.eclipse.ui.views** and 
 **org.jcryptool.core.operations.visuals** and how the later references your view id defined the first extension points. These two ids must be identical, otherwise your view will not show up!
 
-   <?xml version="1.0" encoding="UTF-8"?>
-   <?eclipse version="3.4"?>
    <plugin>
       <extension point="org.eclipse.ui.views">
          <view
