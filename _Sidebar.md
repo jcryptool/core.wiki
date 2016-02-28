@@ -3,7 +3,6 @@
 
 **Project Ideas**
 * [[Project Ideas|project-Ideas]]
-* [[Google Summer of Code 2016|Google-Summer-of-Code-2016]]
 
 **Developers**
 * [[Documentation|Documentation]]
