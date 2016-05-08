@@ -4,7 +4,7 @@ Keep in mind that JCrypTool actually consists of multiple Git repositories: The 
 
 **Which repositories you do need to clone or fork depends on the kind of development you have in mind. Depending on your kind of development you may need your own GitHub user or you may be happy with anonymous read access.**
 
-JCrypTool development is based on [GitFlow](https://github.com/nvie/gitflow), and you have to familiarize yourself with this concepts before starting to develop. And always remember that our default development branch is **develop**, not **master** (it is impossible to push directly into master).
+JCrypTool development is based on [GitFlow](https://github.com/nvie/gitflow), and you have to familiarize yourself with these concepts before starting to develop. And always remember that our default development branch is **develop**, not **master** (it is impossible to push directly into master).
 
 * In case you are a **qualified member** of the JCrypTool Core or Crypto team, you need to clone all repositories. 
 * In case you want to **improve an existing core or crypto plug-in** simply fork the **core**, **crypto** and **test** repositories and develop against this fork. Send a pull request when you are done, we will check and integrate your changes afterwards.
