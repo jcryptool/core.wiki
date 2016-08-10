@@ -70,19 +70,6 @@ This step is only required if you intend to publish the update site created befo
 
 The update site (the created repository folder) requires categorization when created with the manual process (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project (in Eclipse). This categorizes the update site and updates two files in the repository project. Simply upload the folders' contents to our webspace.
 
-# Creating executable installers for Windows
-
-This part does not replace the zip-file generation described before. Instead, the two exe installers for Windows must be generated in a separate step (both for automatic and manual build), which requires the [Nullsoft Scriptable Install System (NSIS)](http://sourceforge.net/projects/nsis) as well as the [Eclipse NSIS plug-in](http://eclipsensis.sourceforge.net) on Windows (other operating systems are not supported). This plug-in is incompatible with Eclipse 4 and newer, you have to use Eclipse 3.7 (Indigo).
-
-The configuration files **setup-32.nsi** and **setup-64.nsi** contain several version information properties, which must be updated before executing the script.
-
-1. Start with the x86 Windows zip file created before (automatic or manual build) and extract this file into the **org.jcryptool.releng** project. This creates a **jcryptool** folder in this project.
-2. Run the **setup-32.nsi** file (**Run As - NSIS Script**).
-3. Move the generated exe file to a different folder and delete the **jcryptool** folder in the **org.jcryptool.releng** project.
-4. Now extract the x86_64 Windows zip file in **org.jcryptool.releng**.
-5. Run the **setup-64.nsi** file (**Run As - NSIS Script**).
-6. Move the generated exe file to the other exe file created in step 3. 
-
 #Tagging the Repositories
 
 Both repositories, core and crypto, must be tagged with the release name, e.g. RC5.
