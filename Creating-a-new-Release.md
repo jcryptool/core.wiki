@@ -63,7 +63,7 @@ Deselect the **Export for multiple platforms** checkbox in case you only want to
 
 ![Eclipse Product export wizard page 2](images/export_wizard_2.jpg)
 
-Required platforms for a complete JCrypTool release are Linux (*gtk/x86*, *gtk/x86_64*), Mac OS X (*cocoa/x86*, *cocoa/x86_64*) and Windows (*win32/x86*, *win32/x86_64*).
+Required platforms for a complete JCrypTool release are Linux (*gtk/x86*, *gtk/x86_64*), Mac OS X (*cocoa/x86_64*) and Windows (*win32/x86*, *win32/x86_64*).
 
 ## Categorizing the update site
 This step is only required if you intend to publish the update site created before. You do not need the update site in case you only want to test your plug-in in the JCrypTool runtime. 
