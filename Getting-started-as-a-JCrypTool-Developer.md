@@ -18,8 +18,8 @@ In case of any GitHub questions or trouble with Git or GitHub have a look at the
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
 * A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 8 or newer.
-* [Eclipse Mars](http://www.eclipse.org) - download the **Eclipse for RCP and RAP Developers** package in version 4.5.x. Other packages are not suitable for plug-in development without downloading additional features and plug-ins. 
-* The **EGit/JGit** plug-in, which should already be contained in the downloaded Eclipse package. Install it via the update manager (Eclipse Luna update site) otherwise. 
+* [Eclipse Neon](http://www.eclipse.org) - download the **Eclipse for RCP and RAP Developers** package in version 4.6.x. Other packages are not suitable for plug-in development without downloading additional features and plug-ins. 
+* The **EGit/JGit** plug-in, which should already be contained in the downloaded Eclipse package. Install it via the update manager otherwise. 
 
 Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Plugins-for-JCrypTool-development]] we do recommend.
 
@@ -99,7 +99,7 @@ This will start the Eclipse Marketplace and discover the Tycho Configurator.
 Follow the installation instructions and restart Eclipse. The error will be gone after that.
 
 ##Setting up a target platform
-JCrypTool may already compile and run in your environment. However, we strongly recommend setting up a target platform. In case you do not want to setup a target platform you might skip this section. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** and **Zest** is available in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Eclipse Mars Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile and run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
+JCrypTool may already compile and run in your environment. However, we strongly recommend setting up a target platform. In case you do not want to setup a target platform you might skip this section. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** and **Zest** is available in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Eclipse Neon Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile and run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
 
 1. Open the **jcryptool.target** file in the **org.jcryptool.product** project. This will take some time since all required target plug-ins must be resolved first.
 2. After all plug-ins are resolved (see the progress indicator in the lower right), simply click the **Set as Target Platform** link in the upper right. This again will take some time.
