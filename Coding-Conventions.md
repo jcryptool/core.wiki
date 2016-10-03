@@ -53,19 +53,20 @@ in your code is just wrong.
 
 # User Interface Layout
 
-The UI framework used in JCrypTool is SWT and JFace. For developers not comfortable with creating UI solely by Java code only from the get-go Eclipse provides the WindowBuilder plugin, which does a quite good job at the WYSIWYG approach to UI creation. You will notice though, that the more complicated your UI gets, the less useful WindowBuilder becomes, as the code parsing gets slow very quickly and it is prone to restructuring the code in a fashion not always comprehensible to the user. At this point, you should have gotten the basic idea of how to write UI code with SWT and consulted some online tutorials.
-WindowBuilder Wizards: Context menu "New..." > "Other..." > "WindowBuilder" > "SWT Designer" > "Jface or SWT", or just try to open an existing Java file with "Open with..." > "WindowBuilder"
+The UI framework used in JCrypTool is SWT and JFace. For developers not comfortable with creating a UI solely with Java code  the IDE Eclipse provides the WindowBuilder plugin, which does quite a good job at the WYSIWYG approach. However, you will notice soon, that the more complicated your UI gets, the less useful WindowBuilder becomes, as the code parsing gets slow very quickly and it is prone to restructuring the code in a fashion not always comprehensible to the user.
+At this point, you should have gotten the basic idea of how to write UI code with SWT and consulted some online tutorials, for instance via the WindowBuilder wizards: Context menu "New..." > "Other..." > "WindowBuilder" > "SWT Designer" > "Jface or SWT", or just try to open an existing Java file with "Open with..." > "WindowBuilder".
 
-Regardless of how you approach your UI programming, here are some guidelines and 
+Regardless of how you approach your UI programming, here are some really important guidelines:
 
-* no fixed positioning and sizing of UI components. This means, no FormLayout and AbsoluteLayout. It is a well-known source of problems with OS DPI scaling and translations (non-english word being longer than the english one and getting cut-off, e.g.). No rule is without exceptions, but in general, it is a bad idea to use these kinds of layouts.
-* If a simple layout manager (e.g. RowLayout) doesn't fit, GridLayout is often the go-to manager with which virtually everything can be positioned neatly. Recommended tutorial for the common layout managers: [Understanding Layouts in SWT](http://www.eclipse.org/articles/article.php?file=Article-Understanding-Layouts/index.html)
-* With complex UIs, consider splitting your code into modules. Where you would normally create a Composite object and add children to it, you can also create a new class, extending the Composite class, and adding these components in the constructor. When you pass the 1000-lines-limit in a View, WizardPage or Composite implementation, it is probably time to think about where you can load off UI- and Model code into external classes.
+* No fixed positioning and sizing of UI components. This means, no FormLayout and AbsoluteLayout. It is a well-known source of problems with OS DPI scaling and translations (non-English word being longer than the English one and getting cut-off, e.g.). No rule is without exceptions, but in general, it is a very bad idea to use these kinds of layouts.
+* If a simple layout manager (e.g. RowLayout) doesn't fit, GridLayout is often the layout manager of choice with which virtually everything can be positioned neatly. A recommended tutorial for the common layout managers is: Understanding Layouts in SWT
+* With complex UIs, consider splitting your code into modules. Where you would normally create a Composite object and add children to it, you can also create a new class, extending the Composite class, and adding these components in the constructor. When you pass the 1000 lines limit in a View, WizardPage, or Composite implementation, it is probably time to think about where you can off-load UI and Model code into external classes.
 
 Common problems and their solutions:
 
-* [Stackoverflow SWT tag as a go-to page] (http://stackoverflow.com/questions/tagged/swt)
-* "Manual line-breaks" (adding newline characters) in a text field are not neceassary, every Text Widget supports the constructor modifier "SWT.WRAP" and "SWT.MULTI" which adds word-wrapping behaviour to it. With GridLayout, the widthHint property of GridData should be set to the width from which the text field should start wrapping words unconditionally.
+* Stackoverflow SWT tag as a go-to page
+* "Manual line-breaks" (adding newline characters) in a text field are not necessary, every text widget supports the constructor modifier "SWT.WRAP" and "SWT.MULTI" which adds word-wrapping behavior to it. With GridLayout, the widthHint property of GridData should be set to the width from which the text field should start wrapping words unconditionally.
+
 
 # Language
 We are an international project, all code (classes, methods, variables and so on) and all Javadoc have to be written in English.
