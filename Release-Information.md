@@ -4,10 +4,10 @@ This page shows an overview of the upcoming release and all shipped JCrypTool re
 * [[Release Plan|Release-Plan]]
 
 ##Upcoming Releases
-* [[Release Candidate 8|releases-RC8]]
 * [[Final 1.0.0|release-1.0.0]]
 
 ##Shipped Releases
+* [[Release Candidate 8|releases-RC8]]
 * [[Release Candidate 7|releases-RC7]]
 * [[Release Candidate 6|releases-RC6]]
 * [[Release Candidate 5a|releases-RC5a]]
