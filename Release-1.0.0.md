@@ -2,7 +2,7 @@
 
 **Release version:** Final 1.0.0 (version 1.0.0)
 
-**Release date:** 2016-08-xx
+**Release date:** 2017-04-xx
 
 ##Requirements
 In order to be a part of JCrypTool 1.0.0, a plug-in must fulfill the following requirements:
