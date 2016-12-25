@@ -1,14 +1,14 @@
 This introduction is intended for new JCrypTool developers who need to set up their Eclipse development environment and the JCrypTool workspace for the first time. In order to get you started as easy and fast as possible, please follow these instructions carefully.
 
-Keep in mind that JCrypTool actually consists of multiple Git repositories: The **core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) contained in this repository are always required. The **crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided here are not required to run the JCrypTool platform, but they do provide useful samples and may give you some ideas. The optional **tests** repository contains all test fragments and plug-ins available for the JCrypTool platform. The **doc repository** is another repository. This repository is not directly required for JCrypTool development, but it does contain useful resources like our Checkstyle and Java Code Formatter configurations for your development work.
+Keep in mind that JCrypTool actually consists of multiple Git repositories: The **core repository** takes care of the JCrypTool runtime, editors, basic views, etc. The plug-ins (projects) contained in this repository are always required. The **crypto repository** contains different crypto plug-ins for the JCrypTool platform. All plug-ins (projects) provided here are not required to run the JCrypTool platform, but they do provide useful samples and may give you some ideas. The optional **tests repository** contains all test fragments and plug-ins available for the JCrypTool platform. The **doc repository** is another repository. This repository is not directly required for JCrypTool development, but it does contain useful resources like our [[Checkstyle and Java Code Formatter|Plugins-for-JCrypTool-development]] configurations for your development work.
 
 **Which repositories you do need to clone or fork depends on the kind of development you have in mind. Depending on your kind of development you may need your own GitHub user or you may be happy with anonymous read access.**
 
-JCrypTool development is based on [GitFlow](https://github.com/nvie/gitflow), and you have to familiarize yourself with these concepts before starting to develop. And always remember that our default development branch is **develop**, not **master** (it is impossible to push directly into master).
+JCrypTool development is based on [GitFlow](https://github.com/nvie/gitflow), and you have to familiarize yourself with these concepts before starting to develop. And always remember that our default development branch is **develop**, not **master** (it is impossible to push directly to master).
 
 * In case you are a **qualified member** of the JCrypTool Core or Crypto team, you need to clone all repositories. 
 * In case you want to **improve an existing core or crypto plug-in** simply fork the **core**, **crypto** and **test** repositories and develop against this fork. Send a pull request when you are done, we will check and integrate your changes afterwards.
-* In case you are **developing a new crypto plug-in** (e.g. in a university project) you simply clone or fork our repositories and push your new plug-in into your own and separate GitHub repository. If you want, we will integrate your new plug-in into our crypto repository when you are done.
+* In case you are **developing a new crypto plug-in** (e.g. in a university project) you simply clone or fork our repositories and push your new plug-in into your own and separate GitHub repository. If you like we will integrate your new plug-in into our crypto repository when you are done.
 
 We strongly encourage you to clone our **doc repository** and to set up your development environment as described below.
 
@@ -17,16 +17,15 @@ In case of any GitHub questions or trouble with Git or GitHub have a look at the
 ##Prerequisites
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
-* A [Java SE Runtime Environment (JRE) or Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) version 8 or newer.
+* The [Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) in version 8.
 * [Eclipse Neon](http://www.eclipse.org) - download the **Eclipse for RCP and RAP Developers** package in version 4.6.x. Other packages are not suitable for plug-in development without downloading additional features and plug-ins. 
-* The **EGit/JGit** plug-in, which should already be contained in the downloaded Eclipse package. Install it via the update manager otherwise. 
 
-Install the Java Runtime, Eclipse and, if required, the EGit plug-in. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Plugins-for-JCrypTool-development]] we do recommend.
+Install the Java Development Kit and Eclipse. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Plugins-for-JCrypTool-development]] we do recommend.
 
 ![Execution Environment](images/manifest_execution_environment.jpg)
 
 ##Setting up your workspace
-When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not tbe he Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Ohterwise you have to select **Other** and choose **UTF-8** in the drop down box. 
+When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not be he Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Otherwise you have to select **Other** and choose **UTF-8** in the drop down box. 
 
 ![Select UTF-8 as workspace encoding](images/setup_workspace_encoding.jpg)
 
@@ -49,7 +48,7 @@ The first page of the wizard requires only the URI of the Git repository. This U
 * **tests:** https://github.com/jcryptool/tests
 * **doc:** https://github.com/jcryptool/doc
 
-At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Fill in your GitHub user name and your password (dependending on your GitHub security settings your password might be an application specific token). Click **Next** to continue to the next page.
+At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Fill in your GitHub user name and your password (depending on your GitHub security settings your password might be an application specific token). Click **Next** to continue to the next page.
 
 ![Clone Git Repository (1)](images/git_clone_wizard_1.png)
 
