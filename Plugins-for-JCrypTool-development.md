@@ -32,8 +32,8 @@ Checkstyle is enabled now but does not scan your plug-in automatically. Right cl
 
 **Install via Eclipse Marketplace.**
 
-### Eclipse ResourceBundle Editor
-As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, you should use [Eclipse ResourceBundle Editor](https://github.com/essiembre/eclipse-rbe). This way you can easily make sure, that all resource keys are fully available in both supported languages.
+### ResourceBundle Editor
+As JCrypTool supports English and German, you are required to provide two resource files for these languages in your plug-in. To make editing easier and less error prone, you should use the ResourceBundle Editor. This way you can easily make sure, that all resource keys are fully available in both supported languages.
 
 **Install via Eclipse Marketplace.**
 
@@ -45,7 +45,7 @@ As JCrypTool supports English and German, you are required to provide two resour
 **Install via Eclipse Update Manager.**
 
 ## Testing
-We are using JUnit tests to test the JCrypTool Core and certain JCrypTool Crypto plug-ins. [EclEmma](http://www.eclemma.org) is the perfect tool to verify that your tests cover all available code.
+We are using JUnit tests to test the JCrypTool Core and certain JCrypTool Crypto plug-ins. [EclEmma](http://www.eclemma.org) is the perfect tool to verify that your tests cover all available code and may already be installed (depending on your Eclipse package).
 
 **Install via Eclipse Marketplace.**
 
