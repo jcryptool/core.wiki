@@ -1,4 +1,4 @@
-The following pages contain information intended for different kind of developers and release managers. JCrypTool is based on Eclipse (Neon Release - version 4.6) and Java 8 and can be extended by anyone with custom plug-ins and features. These extensions can be inserted at every place within the whole e-learning platform.
+The following pages contain information intended for different kind of developers and release managers. JCrypTool is based on Eclipse (Oxygen Release - version 4.7) and Java 8 and can be extended by anyone with custom plug-ins and features. These extensions can be inserted at every place within the whole e-learning platform.
 
 To ensure a simple handling and to present a consistent appearance the JCrypTool core developers published guidelines for all plug-in developers. These guidelines of JCrypTool core consist of rules on how to extend various parts of the e-learning platform. Plug-ins which do violate these guidelines won't be included in our official release and won't be listed on our official JCrypTool Update Site.
 
