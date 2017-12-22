@@ -18,7 +18,7 @@ You can push your committed changes to your fork by **right-clicking on the cryp
 
 Push1.png
 
-A dialog will open in which you must **select the destination repository**. There you **select your fork** and **click on Next**. On the next page you decide which local branch should be pushed in which branch on your fork. Select the appropriate branches in the group "Add create / update specification" and press Add Spec. By clicking on Finish all committed changes will be pushed onto your fork.
+A dialog will open in which you must **select the destination repository**. There you **select your fork** and click on **Next**. On the next page you decide which local branch should be pushed in which branch on your fork. Select the appropriate branches in the group "Add create / update specification" and press **Add Spec**. By clicking on **Finish** all committed changes will be pushed onto your fork.
 
 Push2.png
 
