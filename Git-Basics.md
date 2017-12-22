@@ -42,7 +42,7 @@ The default settings for the Fetch Ref Specifications can be left that way. With
 
 Fetch2.png
 
-To merge the downloaded changes into your current branch, **right-click on the crypto repository**, press **Merge ...** -> select the jcryptool/crypto develop branch (in the Remote Tracking category) and press **Merge**. 
+To merge the downloaded changes into your current branch, **right-click on the crypto repository**, press **Merge ...** -> **select the jcryptool/crypto develop branch** (in the Remote Tracking category) and press **Merge**. 
 
 Merge1.png
 
