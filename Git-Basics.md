@@ -1,9 +1,9 @@
-If you've already worked through the [getting started as JCrypTool Developer](https://github.com/jcryptool/core/wiki/Getting-started-as-a-JCrypTool-Developer) tutorial you have the four JCrypTool-Git repositories, core, crypto, tests and doc on your PC, in your local git repository. Now the question arises, how do I get my changes to the JCrypTool repository on GitHub. The two main steps for this, committing and pushing, are explained here.
+If you've already worked through the [Getting started as JCrypTool Developer](https://github.com/jcryptool/core/wiki/Getting-started-as-a-JCrypTool-Developer) tutorial you have the four JCrypTool-Git repositories, core, crypto, tests and doc on your PC, in your local git repository. Now the question arises, how do I get my changes back to the JCrypTool repository on GitHub. The two main steps for this, committing and pushing, are explained here.
 
-In this tutorial the graphical user interface of built in git client in Eclipse RCP is used.
+In this tutorial the graphical user interface (GUI) of built-in git client in Eclipse RCP is used.
 
 # How do I commit my changes?
-Committing using the graphical user interface of the built in git client in Eclipse RCP is quite simple. **Right-click on a plugin, folder or class**, then select **Team** -> **commit**. 
+Committing using the GUI of the built-in git client in Eclipse RCP is quite simple. **Right-click on a plugin, folder or class**, then select **Team** -> **commit**. 
 
 commit1.png
 
@@ -14,16 +14,16 @@ commit2.png
 Note: Your changes are not yet on your fork or in the JCrypTool repository. See the next chapter to learn how to push the committed changes onto your fork. 
 
 # How do I push my changes to my fork?
-You can push your committed changes to your fork by **right-clicking on the crypto repository** in the Eclipse repository explorer. Then you choose **Remote ...** -> **Push ...**. 
+You can push your committed changes to your fork by **right-clicking on the repository** in the Eclipse repository explorer. Then you choose **Remote ...** -> **Push ...**. 
 
 Push1.png
 
-A dialog will open in which you must **select the destination repository**. There you **select your fork** and click on **Next**. On the next page you decide which local branch should be pushed in which branch on your fork. Select the appropriate branches in the group "Add create / update specification" and press **Add Spec**. By clicking on **Finish** all committed changes will be pushed onto your fork.
+A dialog will open in which you must **select the destination repository**. There you **select your fork** and click on **Next**. On the next page you decide which local branch should be pushed into which branch on your fork. Select the appropriate branches in the group "Add create / update specification" and press **Add Spec**. By clicking on **Finish** all committed changes will be pushed onto your fork.
 
 Push2.png
 
 # How do I create a pull request?
-You can create a Pull Request, by pressing **New Pull Request** on the main page of your Fork in GitHub. As base fork jcryptool/crypto should be selected, as base develop. As head fork select your fork of the the jcryptool repository, as compare select the branch you made your changes in.
+You can create a Pull Request (PR) by pressing **New Pull Request** on the main page of your Fork in GitHub. As base fork, for instance **jcryptool/crypto** should be selected, as base branch there **develop**. As head fork select your fork of the the jcryptool repository, as compare select the branch you made your changes in.
 
 PR2.png
 
@@ -31,7 +31,7 @@ Give your Pull Request a title and enter a description, so that others can recog
 
 For more information see: https://help.github.com/articles/creating-a-pull-request/
 
-# How do I keep my local repository and GitHub fork up to date?
+# How do I keep my local repository and my GitHub fork up to date?
 Keeping your GitHub fork up to date requires two basic steps. First, you need to bring your local repository up to date. Then you must push the changes onto your GitHub fork.
 
 To bring your local repository to the current state of the jcryptool/crypto repository, right-click on the crypto repository in the git repository explorer. Then press **Remote ...** -> **Fetch ...** and **select the jcryptool/crypto repository**.
@@ -46,7 +46,7 @@ To merge the downloaded changes into your current branch, **right-click on the c
 
 Merge1.png
 
-Your clone is now on the same status as the jcryptool/crypto repository.
+Your local repository is now on the same status as the jcryptool/crypto repository.
 
 To bring your GitHub fork up to date, push your clone to your fork. You do this by **right-clicking on the crypto repository** in git repository explorer -> **Remote ...** -> **Push ...**. 
 
