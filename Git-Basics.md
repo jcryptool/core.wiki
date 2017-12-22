@@ -1,4 +1,4 @@
-If you've already worked through the [Getting started as JCrypTool Developer](https://github.com/jcryptool/core/wiki/Getting-started-as-a-JCrypTool-Developer) tutorial you have the four JCrypTool-Git repositories, core, crypto, tests and doc on your PC, in your local git repository. Now the question arises, how do I get my changes back to the JCrypTool repository on GitHub. The two main steps for this, committing and pushing, are explained here.
+If you've already worked through the [[Getting started as a JCrypTool Developer|Getting started as a JCrypTool Developer]] tutorial you have the four JCrypTool-Git repositories, core, crypto, tests and doc on your PC, in your local git repository. Now the question arises, how do I get my changes back to the JCrypTool repository on GitHub. The two main steps for this, committing and pushing, are explained here.
 
 In this tutorial the graphical user interface (GUI) of built-in git client in Eclipse RCP is used.
 
