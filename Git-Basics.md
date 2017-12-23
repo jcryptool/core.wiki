@@ -36,7 +36,7 @@ Keeping your GitHub fork up to date requires two basic steps. First, you need to
 
 To bring your local repository to the current state of the jcryptool/crypto repository, right-click on the crypto repository in the git repository explorer. Then press **Remote ...** -> **Fetch ...** and **select the jcryptool/crypto repository**.
 
-![Right click on the crypto repository](images/git_fetch_1)
+![Right click on the crypto repository](images/git_fetch_1.png)
 
 The default settings for the Fetch Ref Specifications can be left that way. With a click on **Finish** the changes made in jcryptool/crypto are downloaded to your PC.
 
