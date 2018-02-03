@@ -4,7 +4,7 @@ Our wiki contains the latest and most important information for **JCrypTool Core
 
 This wiki is intended for plug-in developers. Basic information for end-users on using JCrypTool functionality is available in the **User Guide** section in the JCrypTool help included in every release. 
 
-**Need more help?** Visit us in our IRC channel [jcryptool](https://webchat.freenode.net/?channels=%23jcryptool) on [freenode](irc://irc.freenode.net/jcryptool). Or join us in the [JCrypTool Users Group](https://groups.google.com/forum/#!forum/jcryptool-users) or [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) (our preferred way of communication). We will be happy to assist you with any problem or question you might have!
+**Need more help?** Join us in the [JCrypTool Users Group](https://groups.google.com/forum/#!forum/jcryptool-users) or [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) (our preferred way of communication). We will be happy to assist you with any problem or question you might have!
 
 ## Project Ideas
 Interested in developing a plug-in for JCrypTool and in becoming part of the growing JCrypTool community? Have a look at our [[Project Ideas|project-Ideas]] page to see what's already going on and where we are looking for help.
