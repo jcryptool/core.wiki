@@ -1,6 +1,6 @@
 This page shows the release plan for JCrypTool. Each version contains a short description of the required and optional included parts and at least a time-frame as release date. See our issue trackers for detailed information about a task.
 
-##Milestone 1 (2007-08-23)
+## Milestone 1 (2007-08-23)
 JCrypTool Milestone 1 is intended as a stable basis for developers who would like to join the JCrypTool bandwagon and contribute plug-ins for JCrypTool.
 
 * Core Features: runtime, logging, wizards, online-help
@@ -13,7 +13,7 @@ JCrypTool Milestone 1 is intended as a stable basis for developers who would lik
 
 **Each plug-in will have 0.1.0 as version information, except third party plug-ins (like FlexiProvider or Bouncy Castle) which depend on their release information.**
 
-##Milestone 2 (2008-08-21)
+## Milestone 2 (2008-08-21)
 Milestone 2 is intended for end users and plug-in developers. With Milestone 2, JCrypTool will follow in the footsteps of CrypTool by introducing e-learning capabilities.
 
 * Branding
@@ -28,7 +28,7 @@ Milestone 2 is intended for end users and plug-in developers. With Milestone 2, 
 
 **Each plug-in will have 0.2.0 as version information, except third party plug-ins (like FlexiProvider or Bouncy Castle) which depend on their release information.**
 
-##Milestone 3 (2008-12-04)
+## Milestone 3 (2008-12-04)
 Milestone 3 of JCrypTool improves the changes started in the Milestone 2 release.
 
 * Final Update Site
@@ -43,7 +43,7 @@ Milestone 3 of JCrypTool improves the changes started in the Milestone 2 release
 
 **Based on Eclipse 3.4.1. Each core plug-in will have 0.3.0 as version information.**
 
-##Milestone 4 (2009-02-04)
+## Milestone 4 (2009-02-04)
 Milestone 4 will complete the JCrypTool platform and will move closer to the final version.
 
 * Extended Algorithm View
@@ -52,14 +52,14 @@ Milestone 4 will complete the JCrypTool platform and will move closer to the fin
 
 **Based on Eclipse 3.4.1. Each core plug-in will have 0.4.0 as version information.**
 
-##Milestone 4a (2009-02-28)
+## Milestone 4a (2009-02-28)
 Milestone 4a is a maintenance release which improves the milestone 4 release.
 
 * Bugfixes and lots of minor enhancements
 
 **Based on Eclipse 3.4.2. Each core plug-in will have 0.4.2 as version information.**
 
-##Milestone 5 (2009-09-20)
+## Milestone 5 (2009-09-20)
 Milestone 5 will complete the JCrypTool platform and will move really close to the final version.
 
 * Extended Online Help/ context help in German and English
@@ -70,7 +70,7 @@ Milestone 5 will complete the JCrypTool platform and will move really close to t
 
 **Based on Eclipse 3.5.0. Each core plug-in will have 0.5.0 as version information.**
 
-##Milestone 6 (2009-11-29)
+## Milestone 6 (2009-11-29)
 Milestone 6 will be the last milestone version of JCrypTool.
 
 * Extended Online Help/ context help in German and English
@@ -82,7 +82,7 @@ Milestone 6 will be the last milestone version of JCrypTool.
 
 **Based on Eclipse 3.5.1. Each core plug-in will have 0.6.0 as version information.**
 
-##Release Candidate 1 (2009-12-28)
+## Release Candidate 1 (2009-12-28)
 First release candidate which begins to complete all features and provides more end user documentation.
 
 * Extended Online Help/ context help in German and English
@@ -90,14 +90,14 @@ First release candidate which begins to complete all features and provides more 
 
 **Based on Eclipse 3.5.1. Each core plug-in will have 0.9.0 as version information.**
 
-##Release Candidate 1a (2010-01-17)
+## Release Candidate 1a (2010-01-17)
 First release candidate which begins to complete all features and provides more end user documentation.
 
 * Major Bugfixes
 
 **Based on Eclipse 3.5.1. Each core plug-in will have 0.9.1 as version information.**
 
-##Release Candidate 2 (2010-05-16)
+## Release Candidate 2 (2010-05-16)
 Second release candidate which finalizes all features and the documentation.
 
 * Extended Online Help/ context help in German and English
@@ -105,7 +105,7 @@ Second release candidate which finalizes all features and the documentation.
 
 **Based on Eclipse 3.5.2. Each core plug-in will have 0.9.2 as version information.**
 
-##Release Candidate 3 (2010-07-29)
+## Release Candidate 3 (2010-07-29)
 Third release candidate which finalizes all features and the documentation.
 
 * Extended Online Help/ context help in German and English
@@ -113,7 +113,7 @@ Third release candidate which finalizes all features and the documentation.
 
 **Based on Eclipse 3.5.2. Each core plug-in will have 0.9.3 as version information.**
 
-##Release Candidate 4 (2010-12-29)
+## Release Candidate 4 (2010-12-29)
 Fourth release candidate which finalizes all features and the documentation.
 
 * Extended Online Help/ context help in German and English
@@ -122,7 +122,7 @@ Fourth release candidate which finalizes all features and the documentation.
 
 **Based on Eclipse 3.6.1. Each core plug-in will have 0.9.4 as version information.**
 
-##Release Candidate 5 (2011-12-29)
+## Release Candidate 5 (2011-12-29)
 Fifth release candidate which finalizes all features and the documentation.
 
 * Extended Online Help/ context help in German and English
@@ -132,12 +132,12 @@ Fifth release candidate which finalizes all features and the documentation.
 
 **Based on Eclipse 3.7.1. Each core plug-in will have 0.9.5 as version information.**
 
-##Release Candidate 5a (2012-01-28)
+## Release Candidate 5a (2012-01-28)
 Maintenance release for RC5 with the new update site URL.
 
 **Based on Eclipse 3.7.1. Each core plug-in will have 0.9.6 as version information.**
 
-##Release Candidate 6 (2012-07-15)
+## Release Candidate 6 (2012-07-15)
 Sixth release candidate.
 
 * Completed Online Help/ context help in German and English
@@ -145,21 +145,21 @@ Sixth release candidate.
 
 **Based on Eclipse 3.7.2. Each core plug-in will have 0.9.7 as version information.**
 
-##Release Candidate 7 (2013-12-30)
+## Release Candidate 7 (2013-12-30)
 
 * Completed Online Help/ context help in German and English
 * Bugfixes and minor feature updates
 
 **Based on Eclipse 3.7.2. Each core plug-in will have 0.9.8 as version information.**
 
-##Release Candidate 8 (2016-10-03)
+## Release Candidate 8 (2016-10-03)
 
 * Completed Online Help/ context help in German and English
 * Bugfixes and minor feature updates
 
 **Based on Eclipse 4.6.1. Each core plug-in will have 0.9.9 as version information.**
 
-##Final 1.0.0 (scheduled for 2017)
+## Final 1.0.0 (scheduled for 2018)
 First stable release 1.0.0.
 
-**Based on Eclipse 4.6.2. Each core plug-in will have 1.0.0 as version information.**
+**Based on Eclipse 4.7. Each core plug-in will have 1.0.0 as version information.**
