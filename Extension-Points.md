@@ -8,7 +8,7 @@ Add the extension point as described above to your plug-in. After selecting the 
 ## Important Extension Points
 The most used extension points in JCrypTool are the ones required for cryptographic extensions (crypto plug-ins):
 
-* org.jcryptool.core.operations.algorithms
+* org.jcryptool.core.operations.algorithms_cmd
 * org.jcryptool.core.operations.analysis
 * org.jcryptool.core.operations.games
 * org.jcryptool.core.operations.visuals
