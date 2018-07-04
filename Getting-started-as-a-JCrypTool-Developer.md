@@ -100,7 +100,7 @@ Follow the installation instructions and restart Eclipse. The error will be gone
 ## Setting up a target platform
 JCrypTool may already compile and run in your environment. However, we strongly recommend setting up a target platform. In case you do not want to setup a target platform you might skip this section. This however requires that a version of [Eclipse GEF](http://www.eclipse.org/gef/), the **Graphical Editing Framework**, including **Draw2d** and **Zest** is available in your Eclipse installation. GEF is included in the **Eclipse for RCP and RAP Developers** package, but might be missing in other editions. In this case use the Eclipse Oxygen Update Site to add GEF (and automatically its dependencies) to your environment. You do need GEF to compile and run JCrypTool. Besides that, without a target platform JCrypTool will not be fully translated since all the Eclipse translations will not be available in your environment.
 
-1. Open the **jcryptool.target** file in the **org.jcryptool.product** project. This will take some time since all required target plug-ins must be resolved first.
+1. Open the **org.jcryptool.target.target** file in the **org.jcryptool.target** project. This will take some time since all required target plug-ins must be resolved first.
 2. After all plug-ins are resolved (see the progress indicator in the lower right), simply click the **Set as Target Platform** link in the upper right. This again will take some time.
 
 ![Starting JCrypTool in your Eclipse environment (IDE)](images/setup_target_platform.png)
