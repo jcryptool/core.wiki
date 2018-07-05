@@ -25,7 +25,7 @@ Install the Java Development Kit and Eclipse. No other plug-ins are required for
 ![Execution Environment](images/manifest_execution_environment.jpg)
 
 ## Setting up your workspace
-When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not be he Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Otherwise you have to select **Other** and choose **UTF-8** in the drop down box. 
+When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not be the Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Otherwise you have to select **Other** and choose **UTF-8** in the drop down box. 
 
 ![Select UTF-8 as workspace encoding](images/setup_workspace_encoding.jpg)
 
