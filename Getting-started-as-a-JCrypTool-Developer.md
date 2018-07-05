@@ -106,7 +106,8 @@ JCrypTool may already compile and run in your environment. However, we strongly 
 ![Starting JCrypTool in your Eclipse environment (IDE)](images/setup_target_platform.png)
 
 At this point, no build errors should be left. The two features **org.jcryptool.core.dependencies.feature** and **org.jcryptool.core.dependencies.nl_de.feature** should be clear, no warnings left. Otherwise redo the first two steps from the list above.
-##Starting JCrypTool in your Eclipse environment (IDE)
+
+## Starting JCrypTool in your Eclipse environment (IDE)
 Open the file **jcryptool.product** file located in the **org.jcryptool.product** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
 
 ![Setting up the product configuration](images/setup_product_configuration.png)
