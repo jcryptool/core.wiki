@@ -1,4 +1,4 @@
-JCrypTool (JCT) is the most wide-spread, platform-independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X, and Linux. JCT is supported and used by universities all over the world.
+JCrypTool (JCT) is the most wide-spread, free, and platform-independent e-learning program for cryptography and cryptanalysis. It runs under Windows, Mac OS X, and Linux. JCT is supported and used by universities and schools all over the world.
 
 The following two lists contain smaller and larger projects for the JCrypTool platform with open tasks. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID). Each project is either in status **idea**, **active** or **finished**. 
 
@@ -6,23 +6,23 @@ In case you are interested in an **active** project, do not hesitate to [contact
 
 Finished projects are moved to our [[project archive page|Project-Archive]]. But even a **finished** project may be extended with new features in a new project. Simply [contact](http://groups.google.com/group/jcryptool-developers) us.
 
-Nothing of interest available for you but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
+Nothing of interest available for you, but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
 
 If you have questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](https://groups.google.com/forum/#!forum/jcryptool-developers).
 
 ##Proceeding
-Please [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will update its status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/core/issues), [crypto](https://github.com/jcryptool/crypto/issues) or [incubator](https://github.com/jcryptool/incubator/issues)), in which you track your progress.
+Please [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will update its status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/core/issues), [crypto](https://github.com/jcryptool/crypto/issues) or [incubator](https://github.com/jcryptool/incubator/issues)), in which you track your progress. You also can come up with your own suggestion for a project.
 
 ##Specifications
-The specifications given for each task are generally not very strict and not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse 4.x compatibility, which means the usage of Eclipse functionality like SWT and JFace and no deprecated methods.
+The specifications given for each task are generally not very strict and not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards, and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse 4.x compatibility, which means the usage of Eclipse functionality like SWT and JFace, but no deprecated methods.
 
 ##Knowledge Prerequisite
 Most projects listed below require at least some Eclipse plug-in and RCP development knowledge as well as cryptographic knowledge. This knowledge is of course not required from the beginning, you can learn this while developing your project! Required from the beginning is Java knowledge and some practical experience developing in this language and using the GitHub repository. What we expect is curiosity and a lot of interest in learning and experimenting with new technologies.
 
-Normally, all JCrypTool plug-ins are available in English and German. In case you don't speak any German we will find somebody else to translate your plug-in. This is why German is an optional requirement most of the time in the following two lists.
+Normally, all JCrypTool plug-ins are available in English and German. In case you don't speak any German we will find someone else to translate your plug-in. This is why German is an optional requirement most of the time in the following two lists.
 
 ##Contact Options
-More information is available from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net).
+More information is available from the JCrypTool community which you may contact in the [JCrypTool Developers Group](https://groups.google.com/forum/#!forum/jcryptool-developers) or in our IRC channel **#jcryptool** on [freenode](http://freenode.net). Another good opportunity to get in touch is the [Gitter chat room](https://gitter.im/dschadow/jcryptool).
 
 ##Crypto Related Projects
 
