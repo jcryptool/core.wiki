@@ -29,22 +29,22 @@ More information is available from the JCrypTool community which you may contact
 ### [C001] XML Security (active)
 Integrate the complete XML Security Tools plug-ins into JCrypTool to enable users to sign/verify/encrypt/decrypt XML documents in JCrypTool. The plug-in is already partially integrated in JCrypTool. Sources are included in our crypto repository, containing _org.jcryptool.crypto.xml_ in the project name.
 
-####Required Features
+#### Required Features
 * Plug-in for the Algorithm category
 * Integration of all XML Security wizards into the JCrypTool cryptographic extension points
 * Usage of the JCrypTool keystore, replace all proprietary keystore functionality in the XML Security Tools 
 * Help update to match the new GUI/ functionality
 * Context help update to match the new GUI/ functionality
 
-####Optional Features
+#### Optional Features
 * German translation of GUI and help files
 * Cheat Sheet updates
 
-####Knowledge Prerequisite
+#### Knowledge Prerequisite
 * Basic cryptographic knowledge
 * Good Java and Eclipse developer plug-in knowledge
 
-####Project Data
+#### Project Data
 * **Mentor:** Dominik Schadow
 * **Level of difficulty:** Medium
 * **Developers:** Dominik Schadow
