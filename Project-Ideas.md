@@ -2,18 +2,18 @@ JCrypTool (JCT) is the most wide-spread, free, and platform-independent e-learni
 
 The following two lists contain smaller and larger projects for the JCrypTool platform with open tasks. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list contains [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID). Each project is either in status **idea**, **active**, or **finished**. 
 
-In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member already working on it and bring in your own thoughts.
+* In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member already working on it and bring in your own thoughts.
 
-Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away.
+* Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away.
 
-Finished projects are moved to our [[project archive page|Project-Archive]]. But even a **finished** project may be extended with new features in a new project. Simply [contact](http://groups.google.com/group/jcryptool-developers) us.
+* Finished projects are moved to our [[project archive page|Project-Archive]]. But even a **finished** project may be extended with new features in a new project. Simply [contact](http://groups.google.com/group/jcryptool-developers) us.
 
 Nothing of interest available for you, but you do like the JCrypTool project and you want to be a part of it? Feel free to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us: We might have some more ideas at an early stage that are not quite ready for our lists here; and of course we are open to any further ideas you might have!
 
 If you have questions or need more information on a possible development task, don't hesitate to post a question in our [developers group](https://groups.google.com/forum/#!forum/jcryptool-developers).
 
 ## Proceeding
-Please [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will update its status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/core/issues), [crypto](https://github.com/jcryptool/crypto/issues) or [incubator](https://github.com/jcryptool/incubator/issues)), in which you track your progress. You also can come up with your own suggestion for a project.
+Please [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) Dominik Schadow or Bernhard Esslinger in case you want to work on a project listed on this page. We will update its status and add your name to the selected task. At the same time, we will create a new entry in one of our issue trackers ([core](https://github.com/jcryptool/core/issues), [crypto](https://github.com/jcryptool/crypto/issues), or [incubator](https://github.com/jcryptool/incubator/issues)), in which you track your progress. You also can come up with your own suggestion for a project.
 
 ## Specifications
 The specifications given for each task are generally not very strict and not very extensive. This is on purpose. The main intention of these lists is to give you some project ideas. You can be creative and develop a solution with fancy cryptographic animations, easy to use wizards, and lots of support for the user. Everything is up to you. The only important thing we strongly ask for is full Eclipse 4.x compatibility, which means the usage of Eclipse functionality like SWT and JFace, but no deprecated methods.
