@@ -2,7 +2,9 @@ JCrypTool (JCT) is the most wide-spread, free, and platform-independent e-learni
 
 The following two lists contain smaller and larger projects for the JCrypTool platform with open tasks. The first list contains [crypto related project ideas](#crypto-related-projects) (all items starting with a **C** in their ID), the second list contains [non-crypto related project ideas](#non-crypto-related-projects) (all items starting with a **N** in their ID). Each project is either in status **idea**, **active**, or **finished**. 
 
-In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member already working on it and bring in your own thoughts. Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away.
+In case you are interested in an **active** project, do not hesitate to [contact](https://groups.google.com/forum/#!forum/jcryptool-developers) us; it might be possible to complete this project together with another team member already working on it and bring in your own thoughts.
+
+Projects with status **idea** are waiting for any interested developer or developers. Please [contact](http://groups.google.com/group/jcryptool-developers) us right away.
 
 Finished projects are moved to our [[project archive page|Project-Archive]]. But even a **finished** project may be extended with new features in a new project. Simply [contact](http://groups.google.com/group/jcryptool-developers) us.
 
