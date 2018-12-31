@@ -58,7 +58,7 @@ This step is only required if you intend to publish the update site created befo
 
 The update site (the created repository folder) requires categorization when created with the manual process (the automatic release does that automatically). Copy the whole repository folder to **org.jcryptool.repository/target/repository** and launch the **Update Site Categorization.launch** file in the **org.jcryptool.repository** project (in Eclipse). This categorizes the update site and updates two files in the repository project. Simply upload the folders' contents to our webspace.
 
-#Tagging the Repositories
+# Tagging the Repositories
 
 Both repositories, core and crypto, must be tagged with the release name, e.g. RC5.
 
