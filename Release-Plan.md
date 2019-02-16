@@ -159,7 +159,14 @@ Sixth release candidate.
 
 **Based on Eclipse 4.6.1. Each core plug-in will have 0.9.9 as version information.**
 
-## Final 1.0.0 (scheduled for 2018)
-First stable release 1.0.0.
+## Release Candidate 9 (2019-02-16)
 
-**Based on Eclipse 4.7. Each core plug-in will have 1.0.0 as version information.**
+* Completed Online Help/ context help in German and English
+* Bugfixes and minor feature updates
+
+**Based on Eclipse 4.10. Each core plug-in will have 1.0.0 as version information.**
+
+## Final 1.0.0 (scheduled for 2019)
+First stable release 1.1.0.
+
+**Each core plug-in will have 1.0.0 as version information.**
