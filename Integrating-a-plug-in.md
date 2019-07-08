@@ -1,4 +1,4 @@
-# Integrating a plug-in into the JCrypTool repository
+### Integrating a plug-in into the JCrypTool repository
 
 The following task has to be executed by a JCrypTool Core or Crypto member with write access to our repositories core and crypto. As a plug-in developer, you do not have sufficient rights to do this!
 
