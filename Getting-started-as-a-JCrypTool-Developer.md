@@ -18,7 +18,7 @@ In case of any GitHub questions or trouble with Git or GitHub have a look at the
 In order to develop for **JCrypTool Core** and/ or **JCrypTool Crypto** you need
 
 * The [Java SE Development Kit (JDK)](http://www.oracle.com/technetwork/java/javase/downloads/index.html) in version 8.
-* [Eclipse Oxygen](http://www.eclipse.org) - download and launch the installer and select **Eclipse for RCP and RAP Developers**. Other packages may not be suitable for plug-in development without downloading additional features and plug-ins. 
+* [Eclipse 2019-06](http://www.eclipse.org) - download and launch the installer and select **Eclipse for RCP and RAP Developers**. Other packages may not be suitable for plug-in development without downloading additional features and plug-ins. 
 
 Install the Java Development Kit and Eclipse. No other plug-ins are required for your JCrypTool development. However, there are a couple of other useful [[plug-ins|Plugins-for-JCrypTool-development]] we do recommend.
 
