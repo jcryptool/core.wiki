@@ -51,7 +51,9 @@ Enter and execute the following line to build and sign all generated artifacts w
 
     mvn clean package -Djcryptool.keystore=[path to jks file] -Djcryptool.alias=[key alias] -Djcryptool.storepass=[store password] -Djcryptool.keypass=[key password]
 
-Signed or not, all generated artifacts will be stored in the **core/org.jcryptool.product/target/products** directory. These files are ready to ship. The categorized and therefore ready to ship p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
+Signed or not, all generated artifacts will be stored in the **core/org.jcryptool.product/target/products** directory. These files are ready to ship.
+
+The categorized and therefore ready to ship p2 repository (a.k.a. p2 update site) is generated in **org.jcryptool.repository/target/repository**.
 
 ## Categorizing the update site
 This step is only required if you intend to publish the update site created before. You do not need the update site in case you only want to test your plug-in in the JCrypTool runtime. 
