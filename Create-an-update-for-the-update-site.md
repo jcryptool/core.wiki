@@ -52,7 +52,7 @@ Now you can adjust the MANIFEST.MF. Therefore, open the plugin.xml the plugin th
 ![Fix issues in MANIFEST.MF's](create_update_images/ehep_MANIFEST.PNG)
 
 ### 7. Step: Push your changes to your fork and create a PR.
-Push your changes to your fork. This is described here  !!!!!!Enter LInk !!!!  if you do not now to do this. Create a Pull Request and wait untill Travis has tried a test build based on your Pull Request. If this has gone through successfully you can merge your changes.
+Push your changes to your fork. This is described here  https://github.com/jcryptool/core/wiki/Git-Basics  if you do not now to do this. Create a Pull Request and wait untill Travis has tried a test build based on your Pull Request. If this has gone through successfully you can merge your changes.
 
 ### 8. Step: Copy the repository folder to https://www.cryptool.org/jct/update
 Copy the repository folder that is created during the build by maven to the update site. Now everybody who starts his JCT will get a notification that updates are available, like in the following Screenshot.
