@@ -57,4 +57,4 @@ Push your changes to your fork. This is described here  !!!!!!Enter LInk !!!!  i
 ### 8. Step: Copy the repository folder to https://www.cryptool.org/jct/update
 Copy the repository folder that is created during the build by maven to the update site. Now everybody who starts his JCT will get a notification that updates are available, like in the following Screenshot.
 
-![Notification for updates available](create_update_images/updates-available.png)
+![Notification for updates available](create_update_images/updates_available.png)
