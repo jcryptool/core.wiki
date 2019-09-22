@@ -1,6 +1,6 @@
 # How to create a new update 
 In this Tutorial it is shown how to create an update for the update site of the JCT at the example of increasing the version number from 1.0.0 to 1.0.1.
-### 1. Step: Update the product Version
+### 1. Step: Update the product version
 
 ![Update the jcryptool.product file](create_update_images/update_product.PNG)
 
