@@ -10,7 +10,7 @@
 * [[Coding Conventions|Coding-Conventions]]
 
 **Users**
-* [[User Presentation -- What you can get from JCT? (PDF)]](jcryptool_user_presentation/JCrypTool User Presentation.pdf)
+* [[User Presentation -- What you can get from JCT? (PDF)|jcryptool_user_presentation/JCrypTool User Presentation.pdf]]
 
 **Releases**
 * [[Release Plan|Release-Plan]]
