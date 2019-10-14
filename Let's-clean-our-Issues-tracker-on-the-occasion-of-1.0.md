@@ -67,7 +67,7 @@ Probable 2dos:
 **[1]** Referencing code meaningfully:
 
 - For files without lines, just go to the file path on github and copy the url. There is a button "Find file" at the top of every repository. 
-- For specific places in a file, do it like this: https://ibb.co/LPMgdfb -> "Copy permalink". (in an issue, github hides the huge string. This includes the exact version which is useful, and looks nice as an added bonus in an issue)
+- For specific places in a file, do it like this: ![copy location](https://i.ibb.co/H20PTQ1/image.png) -> "Copy permalink". (in an issue, github hides the huge string. This includes the exact version which is useful, and looks nice as an added bonus in an issue)
 
 # Appendix: Closer look at identified "problems" vs ideal state, Issue "Phases"
 
