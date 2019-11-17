@@ -50,6 +50,6 @@ You can find your ```PLUGIN_ID```  in the class of your plugin that extends the 
 
 The ```filepath``` looks like ```images/myFile.png```.
 
+## Misc
 
-
-
+The Image Service follows the @2x convention. The @2x convention ensures that high-resolution images are displayed on high-resolution displays. For more information about the @2x convention, see https://www.eclipse.org/eclipse/news/4.6/platform_isv.php#high-dpi-icons.
