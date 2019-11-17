@@ -15,7 +15,17 @@ The Image Service contains the following icons. How to show them in your plugin 
 
 ![Visualizations Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/eview16/defaultview_misc.png) ImageService.ICON_VISUALIZATIONS (platform:/plugin/org.eclipse.ui/icons/full/eview16/defaultview_misc.png)
 
+![Analysis Icon](ImageService/analysis_icon.gif) ImageService.ICON_ANALYSIS (platform:/plugin/org.jcryptool.core.util/icons/analysis_icon.gif)
+
 ![Checkbox Icon](ImageService/check.png) ImageService.ICON_CHECKBOX (platform:/plugin/org.jcryptool.core.util/icons/check.png)
+
+![Search Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/search.png) ImageService.ICON_SEARCH (platform:/plugin/org.eclipse.search/icons/full/etool16/search.png)
+
+![Run Icon](ImageService/run_exc.png) ImageService.ICON_RUN (platform:/plugin/org.jcryptool.core.util/icons/run_exc.png)
+
+![File Icon](ImageService/fileType_filter.png) ImageService.ICON_FILE (platform:/plugin/org.jcryptool.core.util/icons/fileType_filter.png)
+
+
 
 
 
