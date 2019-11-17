@@ -3,31 +3,29 @@ The ImageService is an easy to use service for showing images and icons in your 
 ## Standard icons
 The Image Service contains the following icons. How to show them in your plugin is explained in chapter Usage.
 
-![Info Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.jface/icons/full/message_info.png) ImageService.ICON_INFO (platform:/plugin/org.eclipse.jface/org/eclipse/jface/dialogs/images/message_info.png)
+![Info Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.jface/icons/full/message_info.png) **ImageService.ICON_INFO** (platform:/plugin/org.eclipse.jface/org/eclipse/jface/dialogs/images/message_info.png)
 
-![Warning Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/obj16/warn_tsk.png) ImageService.ICON_WARNING (platform:/plugin/org.eclipse.ui/icons/full/obj16/warn_tsk.png)
+![Warning Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/obj16/warn_tsk.png) **ImageService.ICON_WARNING** (platform:/plugin/org.eclipse.ui/icons/full/obj16/warn_tsk.png)
 
-![Error Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/obj16/error_tsk.png) ImageService.ICON_ERROR (platform:/plugin/org.eclipse.ui/icons/full/obj16/error_tsk.png)
+![Error Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/obj16/error_tsk.png) **ImageService.ICON_ERROR** (platform:/plugin/org.eclipse.ui/icons/full/obj16/error_tsk.png)
 
-![Help Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/help_contents.png) ImageService.ICON_HELP (platform:/plugin/org.eclipse.ui/icons/full/etool16/help_contents.png)
+![Help Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/help_contents.png) **ImageService.ICON_HELP** (platform:/plugin/org.eclipse.ui/icons/full/etool16/help_contents.png)
 
-![Reset Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/new_wiz.png) ImageService.ICON_RESET (platform:/plugin/org.eclipse.ui/icons/full/etool16/new_wiz.png)
+![Reset Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/new_wiz.png) **ImageService.ICON_RESET** (platform:/plugin/org.eclipse.ui/icons/full/etool16/new_wiz.png)
 
-![Visualizations Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/eview16/defaultview_misc.png) ImageService.ICON_VISUALIZATIONS (platform:/plugin/org.eclipse.ui/icons/full/eview16/defaultview_misc.png)
+![Visualizations Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/eview16/defaultview_misc.png) **ImageService.ICON_VISUALIZATIONS** (platform:/plugin/org.eclipse.ui/icons/full/eview16/defaultview_misc.png)
 
-![Analysis Icon](ImageService/analysis_icon.gif) ImageService.ICON_ANALYSIS (platform:/plugin/org.jcryptool.core.util/icons/analysis_icon.gif)
+![Analysis Icon](ImageService/analysis_icon.gif) **ImageService.ICON_ANALYSIS** (platform:/plugin/org.jcryptool.core.util/icons/analysis_icon.gif)
 
-![Checkbox Icon](ImageService/check.png) ImageService.ICON_CHECKBOX (platform:/plugin/org.jcryptool.core.util/icons/check.png)
+![Checkbox Icon](ImageService/check.png) **ImageService.ICON_CHECKBOX** (platform:/plugin/org.jcryptool.core.util/icons/check.png)
 
-![Search Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/search.png) ImageService.ICON_SEARCH (platform:/plugin/org.eclipse.search/icons/full/etool16/search.png)
+![Search Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/search.png) **ImageService.ICON_SEARCH** (platform:/plugin/org.eclipse.search/icons/full/etool16/search.png)
 
-![Run Icon](ImageService/run_exc.png) ImageService.ICON_RUN (platform:/plugin/org.jcryptool.core.util/icons/run_exc.png)
+![Run Icon](ImageService/run_exc.png) **ImageService.ICON_RUN** (platform:/plugin/org.jcryptool.core.util/icons/run_exc.png)
 
-![File Icon](ImageService/fileType_filter.png) ImageService.ICON_FILE (platform:/plugin/org.jcryptool.core.util/icons/fileType_filter.png)
+![File Icon](ImageService/fileType_filter.png) **ImageService.ICON_FILE** (platform:/plugin/org.jcryptool.core.util/icons/fileType_filter.png)
 
-
-
-
+The link in brackets (platform:/...) can be used in the plugin.xml to get the specific icon.
 
 The icon service can either provide an Image or an ImageDescriptor, depending on what you need. The previous examples show how to get the Image. If you need an ImageDescriptor just use ``` ImageService.IMAGEDESCRIPTOR_INFO``` instead of ```ImageService.ICON_INFO```.
 
