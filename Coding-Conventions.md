@@ -25,6 +25,8 @@ The plug-in **org.jcryptool.core.util** provides lots service classes for an eas
 
 **FontService:** Offers easy access on used fonts in JCrypTool wizards and views, without requiring to clean up used resources after usage.
 
+**[ImageService:](https://github.com/jcryptool/core/wiki/ImageService)** Provides different default icons and and a simple way for loading own images and icons.
+
 # Categories
 Normally interested developers do contribute crypto plug-ins. The official JCrypTool Plug-ins in this category always start with **org.jcryptool**. The following list shows the complete names of all existing categories today.
 
