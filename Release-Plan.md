@@ -166,7 +166,20 @@ Sixth release candidate.
 
 **Based on Eclipse 4.10. Each core plug-in will have 0.9.10 as version information.**
 
-## Final 1.0.0 (scheduled for 2019)
+## Final 1.0.0 (scheduled for 2020)
 First stable release 1.0.0.
-
+ 
 **Each core plug-in will have 1.0.0 as version information.**
+
+### Release v1.0 roadmap
+
+The release of version 1.0 is scheduled for the 19. February 2020.
+
+- **A)** *Issues lösen*: (Hr. Leischnig + ?) -- 31. Januar bis auf schwerwiegende Probleme. Im Febuar generell keine Änderungen mehr zulassen (nichts neues)
+- **B)** Währenddessen: **1)** *Tests minimaler Funktion auf allen Systemen*, **2)** *Weekly Builds monitoring* (Hr. Leischnig)
+- **C)** *Finale Tests* (Alle) - Unter Voraussetzung, wir haben in dieser Woche die benötigten Tester: 14.02.
+    -> Das WB vom 15. sollte den Inhalt des release beinhalten
+- **D)** *Signierung und Release v1.0*: (Hr. Groos + Hr. Kopal + Hr. Schadow) -> Wir erhalten signierte Exes zum 19.02.
+- **E)** *Deadline komplementärer Infos für Texte auf cryptool.org + Funktionsliste* -- sollte bis dahin erledigt sein / nicht mit extra Zeit bedacht
+- **F)** *Anpassung der Texte auf cryptool.org, github.com* (Hr. Esslinger, Schadow) -> 19.02.
+- **G)** *Wikipedia + cryptool.org news* (Esslinger/Schadow) -> 19.02.
