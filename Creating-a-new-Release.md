@@ -39,13 +39,13 @@ Open the **mvn.sh** file in MAVEN_HOME/bin and add the following line
 ## Starting the build
 Open the **org.jcryptool.releng** directory in a terminal. There are three different types of releases available:
 
-Enter and execute the following line to build a stable release for all supported platforms:
-
-    mvn clean package
-
-Enter and execute the following line to build a weekly build for all supported platforms (a weekly build contains the *weekly* in the release id in the about dialog):
+Enter and execute the following line to build a weekly build for all supported platforms (a weekly build is marked with the addition *weekly* in the titlebar and the about dialog to indicate it is a non-stable version):
 
     mvn clean package -P weekly
+
+Enter and execute the following line to build a release build for all supported platforms:
+
+    mvn clean package -P release
 
 Enter and execute the following line to build and sign all generated artifacts with the JCrypTool key (this key is not available in the GitHub repository):
 
