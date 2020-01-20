@@ -45,7 +45,7 @@ Enter and execute the following line to build a stable release for all supported
 
 Enter and execute the following line to build a weekly build for all supported platforms (a weekly build contains the *weekly* in the release id in the about dialog):
 
-    mvn clean package -Dbuild=weekly
+    mvn clean package -P weekly
 
 Enter and execute the following line to build and sign all generated artifacts with the JCrypTool key (this key is not available in the GitHub repository):
 
