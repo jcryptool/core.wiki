@@ -178,6 +178,7 @@ The release of version 1.0 is scheduled for the 19. February 2020.
 For progress in A, closing remaining critical issues, see the milestones https://github.com/jcryptool/core/milestone/2 and https://github.com/jcryptool/crypto/milestone/2.
 
 - **A)** *Issues lösen*: (Hr. Leischnig + ?) -- 31. Januar bis auf schwerwiegende Probleme. Im Febuar generell keine Änderungen mehr zulassen (nichts neues)
+    - Update 28.01.2020: Verschieben der Lösung aller Issues bis 04.02.2020 -- Abwesenheit, andere Aufgaben verbrauchten mehr Zeit ([org.jcryptool.functionlist](https://github.com/simlei/org.cryptool.functionlist/))
 - **B)** Währenddessen: **1)** *Tests minimaler Funktion auf allen Systemen*, **2)** *Weekly Builds monitoring* (Hr. Leischnig)
 - **C)** *Finale Tests* (Alle) - Unter Voraussetzung, wir haben in dieser Woche die benötigten Tester: 14.02.
     -> Das WB vom 15. sollte den Inhalt des Releases beinhalten
