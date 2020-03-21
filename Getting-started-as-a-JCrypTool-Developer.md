@@ -19,8 +19,7 @@ Install the Java Development Kit and Eclipse. No other plug-ins are required for
 ## Setting up your workspace
 When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not be the Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Otherwise you have to select **Other** and choose **UTF-8** in the drop down box. 
 
-![Select UTF-8 as workspace encoding](images/setup_workspace_encoding.png)
-
+![Select UTF-8 as workspace encoding](images/setup_workspace_encoding.png){:width="80%"}
 
 Click on **OK** to exit the preferences.
 
@@ -38,6 +37,7 @@ On the first page of the wizard select **Clone URI**. Then, on the second page, 
 At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Fill in your GitHub user name and your password (depending on your GitHub security settings your password might be an application specific token). Click **Next** to continue to the next page.
 
 ![Clone Git Repository (1)](images/git_clone_wizard_1.png)
+<p><img src="images/git_clone_wizard_1.png" width="80%"></p>
 
 The branches textfield will be updated with our branch information. Keep all selections and click on **Next** to continue.
 
