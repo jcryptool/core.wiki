@@ -19,7 +19,7 @@ Install the Java Development Kit and Eclipse. No other plug-ins are required for
 ## Setting up your workspace
 When setting up Eclipse for JCrypTool development for the first time, start your Eclipse IDE with a new (empty) workspace. As JCrypTool is developed on different platforms, it is important that all platforms use a common workspace encoding; which is **UTF-8**. Since this may not be the Eclipse default you might have to change this right away once for your workspace. Open the Eclipse **Preferences** and select the **Workspace** page in the **General** section. Locate the **Text file encoding** group. In case the default is already **UTF-8** you are already done. Otherwise you have to select **Other** and choose **UTF-8** in the drop down box. 
 
-![Select UTF-8 as workspace encoding](images/setup_workspace_encoding.png){:width="80%"}
+<p align=center><img src="images/setup_workspace_encoding.png" alt="Select UTF-8 as workspace encoding" width=90%"></p>
 
 Click on **OK** to exit the preferences.
 
@@ -36,16 +36,15 @@ On the first page of the wizard select **Clone URI**. Then, on the second page, 
 
 At first, copy and paste the **core** URI into the URI textfield, all the other fields are extracted automatically from this information. Do not change any of the values automatically generated. Fill in your GitHub user name and your password (depending on your GitHub security settings your password might be an application specific token). Click **Next** to continue to the next page.
 
-![Clone Git Repository (1)](images/git_clone_wizard_1.png)
-<p><img src="images/git_clone_wizard_1.png" width="80%"></p>
+<p align=center><img src="images/git_clone_wizard_1.png" alt="Clone Git Repository (1)" width=90%"></p>
 
 The branches textfield will be updated with our branch information. Keep all selections and click on **Next** to continue.
 
-![Clone Git Repository (2)](images/git_clone_wizard_2.png)
+<p align=center><img src="images/git_clone_wizard_2.png" alt="Clone Git Repository (2)" width=90%"></p>
 
 The third page asks for the directory to store the Git repository on your computer. You can keep the suggested default or change it. Do not use your current Eclipse workspace as Git repository; always store it in a different directory. You should activate the checkbox *Import all existing projects after clone finishes* which imports all projects right away. Keep the other information and click on **Finish**.
 
-![Clone Git Repository (3)](images/git_clone_wizard_3.png)
+<p align=center><img src="images/git_clone_wizard_3.png" alt="Clone Git Repository (3)" width=90%"></p>
 
 This updates the **Git Repositories** view with the repository just added. 
 
@@ -53,12 +52,11 @@ In case you have not checked the *Import all existing projects after clone finis
 
 Right click on the created entry and select **Import Projects...**.
 
-![Importing projects (1)](images/git_import_projects_1.png)
+<p align=center><img src="images/git_import_projects_1.png" alt="Importing projects (1)" width=90%"></p>
 
 The wizard pages lists all discovered projects. Since we need all of them click on **Finish** to start the import process.
 
-![Importing projects (2)](images/git_import_projects_2.png)
-
+<p align=center><img src="images/git_import_projects_2.png" alt="Importing projects (2)" width=90%"></p>
 
 
 **That's it!** All **core** projects are now available in your local workspace. In case you are interested in both JCrypTool repositories you need to clone the **crypto** repository as well; simply repeat all the steps described in the **Cloning our repositories** section above.
@@ -74,11 +72,11 @@ JCrypTool build is based on Eclipse Tycho, which requires Maven (M2E) and Eclips
 
 Until this is solved, you will see an error in the org.jcryptool.product/pom.xml file. To fix this, simply open this file in the **Maven POM Editor** and click on the error message in the title area. Click on of the two **Discover new m2e connectors** links. 
 
-![Adding new m2e connector for Eclipse Tycho](images/setup_discovery.png)
+<p align=center><img src="images/setup_discovery.png" alt="Adding new m2e connector for Eclipse Tycho" width=90%"></p>
 
 This will start a wizard. Simply keep the default and click on **Finish**.
 
-![Installing Tycho Configurator](images/setup_marketplace.png)
+<p align=center><img src="images/setup_marketplace.png" alt="Installing Tycho Configurator" width=90%"></p>
 
 Follow the installation instructions and restart Eclipse. The error in org.jcryptool.products/pom.xml will be gone after that.
 
@@ -89,7 +87,7 @@ JCrypTool needs a set-up target platform to use several special classes. For thi
 1. Open the **org.jcryptool.target.target** file in the **org.jcryptool.target** project. This will take some time since all required target plug-ins must be resolved first.
 2. After all plug-ins are resolved (see the progress indicator in the lower right), simply click the **Set as Target Platform** link in the upper right. This again will take some time.
 
-![Starting JCrypTool in your Eclipse environment (IDE)](images/setup_target_platform.png)
+<p align=center><img src="images/setup_target_platform.png" alt="Starting JCrypTool in your Eclipse environment (IDE)" width=90%"></p>
 
 At this point, the two features **org.jcryptool.core.dependencies.feature** and **org.jcryptool.core.dependencies.nl_de.feature** should be clear, no warnings left. Otherwise redo the first two steps from the list above.
 
@@ -98,15 +96,15 @@ At this point, the two features **org.jcryptool.core.dependencies.feature** and 
 ## Starting JCrypTool in your Eclipse environment (IDE)
 Open the file **jcryptool.product** file located in the **org.jcryptool.product** project with the **Product Configuration Editor**. Simply click on the **Launch an Eclipse application** link in the lower left on the first page. This starts JCrypTool and creates a run menu entry.
 
-![Setting up the product configuration](images/setup_product_configuration.png)
+<p align=center><img src="images/setup_product_configuration.png" alt="Setting up the product configuration" width=90%"></p>
 
 **This first run might stop with an error message.** To fix this, open the run menu in the eclipse menu bar and select **Run Configurations...**.
 
-![Open the Run Configurations...](images/run_configurations1.png)
+<p align=center><img src="images/run_configurations1.png" alt="Open the Run Configurations..." width=90%"></p>
 
 Switch to the **Plug-ins**  tab and click the **Add required plug-ins** button. This will add the platform dependent plug-ins to your configuration. Save your settings with a click on **Apply**. You can then start the JCT via **Run**. This step is only required the first time.
 
-![Add required Plugins](images/run_configurations2.png)
+<p align=center><img src="images/run_configurations2.png" alt="Add required Plugins" width=90%"></p>
 
 JCrypTool will be launched in the language defined in your operating systems regional settings. Follow the instructions provided [[here|Changing-the-JCrypTool-Runtime-Language]] to switch the active language.
 
