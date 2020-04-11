@@ -11,7 +11,7 @@ The Image Service contains the following icons. How to show them in your plugin 
 
 ![Help Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/help_contents.png) **ImageService.ICON_HELP** (platform:/plugin/org.eclipse.ui/icons/full/etool16/help_contents.png)
 
-![Reset Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/etool16/new_wiz.png) **ImageService.ICON_RESET** (platform:/plugin/org.eclipse.ui/icons/full/etool16/new_wiz.png)
+![Reset Icon](https://raw.githubusercontent.com/jcryptool/core/develop/org.jcryptool.core.util/icons/icon_reset%402x.png) **ImageService.ICON_RESET** (platform:/plugin/org.jcryptool.core.util/icons/icon_reset.png)
 
 ![Visualizations Icon](https://raw.githubusercontent.com/eclipse/eclipse.platform.ui/master/bundles/org.eclipse.ui/icons/full/eview16/defaultview_misc.png) **ImageService.ICON_VISUALIZATIONS** (platform:/plugin/org.eclipse.ui/icons/full/eview16/defaultview_misc.png)
 
