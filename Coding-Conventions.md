@@ -57,8 +57,6 @@ in your code is just wrong.
 
 The UI framework used in JCrypTool is SWT and JFace. For developers not comfortable with creating a UI solely with Java code  the IDE Eclipse provides the WindowBuilder plugin, which does quite a good job at the WYSIWYG approach. However, you will notice soon, that the more complicated your UI gets, the less useful WindowBuilder becomes, as the code parsing gets slow very quickly and it is prone to restructuring the code in a fashion not always comprehensible to the user.
 
-At this point, you should have gotten the basic idea of how to write UI code with SWT. An approach that always works is via the WindowBuilder wizards: Context menu "New..." > "Other..." > "WindowBuilder" > "SWT Designer" > "Jface or SWT", or just try to open an existing Java file with "Open with..." > "WindowBuilder".
-
 Regardless of how you approach your UI programming, here are some really important guidelines:
 
 * No fixed positioning and sizing of UI components. This means, no FormLayout and AbsoluteLayout. It is a well-known source of problems with OS DPI scaling and translations (non-English word being longer than the English one and getting cut-off, e.g.). No rule is without exceptions, but in general, it is a very bad idea to use these kinds of layouts.

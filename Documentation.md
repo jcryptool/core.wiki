@@ -16,7 +16,7 @@ Check out the **org.jcryptool.core.dependencies.nl_de.feature** project for a co
 
 ## Development
 * [[Extension Points|Extension-Points]]
-* [[ImageService|ImageService]]
+* [[Image Service|ImageService]]
 * [[Internationalization|Internationalization]]
 * [[License information|License-Information]]
 * [[Logging|Logging]]
