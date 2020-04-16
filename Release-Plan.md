@@ -173,7 +173,9 @@ First stable release 1.0.0.
 
 ### Release v1.0 roadmap
 
-The release of version 1.0 is scheduled for April 2020.
+~The release of version 1.0 is scheduled for April 2020.~
+
+The release of version 1.0 is scheduled for end of May 2020.
 
 For progress in A, closing remaining critical issues, see the milestones https://github.com/jcryptool/core/milestone/2 and https://github.com/jcryptool/crypto/milestone/2.
 
