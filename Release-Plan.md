@@ -173,11 +173,7 @@ First stable release 1.0.0.
 
 ### Release v1.0 roadmap
 
-~The release of version 1.0 is scheduled for April 2020.~
-
-The release of version 1.0 is scheduled for end of May 2020.
-
-For progress in A, closing remaining critical issues, see the milestones https://github.com/jcryptool/core/milestone/2 and https://github.com/jcryptool/crypto/milestone/2.
+For progress in A -- closing remaining critical issues -- see the milestones https://github.com/jcryptool/core/milestone/2 and https://github.com/jcryptool/crypto/milestone/2.
 
 - **A)** *Issues lösen*: (Hr. Leischnig + ?). Danach generell keine Änderungen mehr zulassen (d.h. nicht Neues)
 - **B)** Währenddessen: **1)** *Tests minimaler Funktion auf allen Systemen*, **2)** *Weekly Builds monitoring* (Hr. Leischnig)
@@ -186,3 +182,15 @@ For progress in A, closing remaining critical issues, see the milestones https:/
 - **E)** *Deadline komplementärer Infos für Texte auf cryptool.org + Funktionsliste
 - **F)** *Anpassung der Texte auf cryptool.org, github.com* (Hr. Esslinger, Schadow)
 - **G)** *Wikipedia + cryptool.org news* (Esslinger/Schadow)
+
+### Projections
+
+- Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for _???_
+
+**Release of the product**
+
+- ~The release of version 1.0 is scheduled for April 2020.~
+- ~The release of version 1.0 is scheduled for end of May 2020.~
+- The release of version 1.0 is scheduled for _???_.
+
+
