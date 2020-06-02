@@ -185,12 +185,12 @@ For progress in A -- closing remaining critical issues -- see the milestones htt
 
 ### Projections
 
-- Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for _???_
+- Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for end of July 2020
 
 **Release of the product**
 
 - ~The release of version 1.0 is scheduled for April 2020.~
 - ~The release of version 1.0 is scheduled for end of May 2020.~
-- The release of version 1.0 is scheduled for _???_.
+- The release of version 1.0 is scheduled for end of August 2020.
 
 
