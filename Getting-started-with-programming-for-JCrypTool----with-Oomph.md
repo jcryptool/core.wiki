@@ -15,9 +15,9 @@ The only prerequisite is Java. If you don't have Java installed already, [visit 
 
 **Download the Eclipse installer, called "Oomph"** -- [For Windows](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-win64.exe) **|** [For OS/X](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-mac64.dmg) **|** [For Linux](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-linux64.tar.gz)
 
-... and start it (it is often alternatively called "Eclipse-Installer")
+... and start it. Your operating system should find it via search for "Oomph" or "Eclipse installer".
 
-- Oomph is probably in the "simple mode". Go to the advanced mode via the top right corner <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
+- The "simple mode" is probably where you start. Go to the advanced mode via the top right corner <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
 - Copy this URL (right click → "Copy link address"): [↪ Setup File URL ↩](https://raw.githubusercontent.com/jcryptool/core/core-infrastructure/org.jcryptool.core/ide/JCTIDEConfiguration.setup). The following button should appear, top right: ![](images/OomphGetUrlBtn.png). Click it.
   - *This tells Oomph what to install, directly from a file in our git repositories on github!*
 - Configure the installation location. "Show all variables" (bottom left) can be useful.
