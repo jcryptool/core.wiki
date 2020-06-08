@@ -9,14 +9,11 @@ Overview of programs you will use:
 Both programs, Java and Eclipse, need to be installed. Git is integrated in Eclipse and has a graphical interface. 
 
 Don't worry, the whole process is almost fully automated.
+The only prerequisite is Java. If you don't have Java installed already, [visit this page for instructions](https://github.com/jcryptool/core/wiki/Install-the-Java-Software-Development-Kit)
 
 ## Install the Eclipse IDE for JCrypTool via Oomph:
 
-**Download Oomph**
-
-- [For Windows](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-win64.exe)
-- [For OS/X](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-mac64.dmg)
-- [For Linux](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-linux64.tar.gz)
+**Download the Eclipse installer, called "Oomph"** -- [For Windows](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-win64.exe) **|** [For OS/X](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-mac64.dmg) **|** [For Linux](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-linux64.tar.gz)
 
 ... and start it (it is often alternatively called "Eclipse-Installer")
 
