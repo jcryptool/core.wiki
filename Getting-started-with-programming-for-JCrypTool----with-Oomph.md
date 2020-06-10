@@ -17,14 +17,23 @@ The only prerequisite is Java. If you don't have Java installed already, [visit 
 
 ... and start it. Your operating system should find it via search for "Oomph" or "Eclipse installer".
 
-- The "simple mode" is probably where you start. Go to the advanced mode via the top right corner <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
-- Copy this URL (right click → "Copy link address"): [↪ Setup File URL ↩](https://raw.githubusercontent.com/jcryptool/core/core-infrastructure/org.jcryptool.core/ide/JCTIDEConfiguration.setup). The following button should appear, top right: ![](images/OomphGetUrlBtn.png). Click it.
-  - *This tells Oomph what to install, directly from a file in our git repositories on github!*
-- Configure the installation location. "Show all variables" (bottom left) can be useful.
-  - *The defaults should be fine. They install Eclipse under `<Your-Home-Folder>/rcp-latest`.* 
-  - *If you already have JCrypTool cloned with git at the specified location, it will not be overwritten. However, the branch "develop" may be checked out.*
+- The "simple mode" is probably where you start. Go to the advanced mode via the top right corner ![](images/menubtn.png) <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
+- [Copy this URL to your clipboard (right click → "Copy link address")](https://raw.githubusercontent.com/jcryptool/core/core-infrastructure/org.jcryptool.core/ide/JCTIDEConfiguration.setup)
+- In the installer, this button should be visible now, top right corner: ![](images/OomphGetUrlBtn.png). Click it. You should see the final configuration page now.
 
-Then, follow the instructions and accept all licenses. The fully configured IDE should start up some time down the road; when that happens, Oomph can be safely closed ("Finish"). After Eclipse starts up (5-10 seconds), it will continue with the automated setup; this can take quite some time. Tea time ☕  !
+----------------------- ------------------------------------
+The installer now is almost ready. You may choose 1) the "Installation
+folder name" (e.g. JCT-Eclipse) and the "Root install folder" (the
+location where JCT-Eclipse would be created).
+
+The checkbox "Show advanced variables" may be necessary to make some of
+these options visible. The safest approach would be not to change more
+variables than indicated here. It is also not a good idea to change
+folders to something like `C:\Program Files\<etc>`.
+
+----------------------------------------------------------------
+
+Then proceed ("Next" buttons on the following pages) follow any instructions and accept all licenses. The fully configured IDE should start up some time down the road; when that happens, Oomph can be safely closed ("Finish"). After Eclipse starts up (5-10 seconds), it will continue with the automated setup; this can take quite some time. Tea time ☕  !
 
 After the setup has completed, you can test whether JCrypTool can be started directly from the source code!
 In the left Navigation bar, locate the project **"org.jcryptool.product"** and open the file **"jcryptool.product"**. Click the following button: ![](images/launchbtn.png)
