@@ -18,18 +18,22 @@ The only prerequisite is Java 11. If you don't have Java installed already, [vis
 ... and start it. Your operating system should find it via search for "Oomph" or "Eclipse installer".
 
 - The "simple mode" is probably where you start. Go to the advanced mode via the top right corner ![](images/menubtn.png) <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
+  - *When asked if you wish to keep the installer in a permanent location, the safest option is to choose "No"*
 - [Copy this URL to your clipboard (right click → "Copy link address")](https://raw.githubusercontent.com/jcryptool/core/core-infrastructure/org.jcryptool.core/ide/JCTIDEConfiguration.setup)
 - In the installer, this button should be visible now, top right corner: ![](images/OomphGetUrlBtn.png). Click it. You should see the final configuration page now.
 
 ----------------------- ------------------------------------
-The installer now is almost ready. You may choose 1) the "Installation
-folder name" (e.g. JCT-Eclipse) and the "Root install folder" (the
-location where JCT-Eclipse would be created).
+The installer now is almost ready but wants to know where to install things on your computer. In the bottom left corner, check the box labeled "show advanced options".
 
-The checkbox "Show advanced variables" may be necessary to make some of
-these options visible. The safest approach would be not to change more
-variables than indicated here. It is also not a good idea to change
-folders to something like `C:\Program Files\<etc>`.
+You may choose 
+- the **"Installation folder name"** (*e.g. JCT-Eclipse*)
+- the **"Root install folder"** (*the location where JCT-Eclipse would be created*).
+- the **"JCT git root directory"**. If it is empty, `C:\Users\<Your-User>\git` is a fine choice. (*where the JCrypTool git repositories are cloned into. If you wish to use existing git clones, choose their containing folders. Their "develop" branches may get checked out in the process.*)
+
+The safest approach would be not to change more
+variables than indicated here, but advanced programmers can experiment with the other options. 
+
+**It not a good idea to change folders to something like `C:\Program Files\<etc>`.** Rather, let everything install itself into your Home directory, e.g. `C:\Users\<Your-User>\...`.
 
 ----------------------------------------------------------------
 
