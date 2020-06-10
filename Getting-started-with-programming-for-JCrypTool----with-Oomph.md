@@ -22,7 +22,7 @@ The only prerequisite is Java. If you don't have Java installed already, [visit 
   - *This tells Oomph what to install, directly from a file in our git repositories on github!*
 - Configure the installation location. "Show all variables" (bottom left) can be useful.
   - *The defaults should be fine. They install Eclipse under `<Your-Home-Folder>/rcp-latest`.* 
-  - *If you already have JCrypTool cloned with git at the specified location, it will not be overwritten.*
+  - *If you already have JCrypTool cloned with git at the specified location, it will not be overwritten. However, the branch "develop" may be checked out.*
 
 Then, follow the instructions and accept all licenses. The fully configured IDE should start up some time down the road; when that happens, Oomph can be safely closed ("Finish"). After Eclipse starts up (5-10 seconds), it will continue with the automated setup; this can take quite some time. Tea time ☕  !
 
