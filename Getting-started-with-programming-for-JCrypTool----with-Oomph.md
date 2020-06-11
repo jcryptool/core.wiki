@@ -15,7 +15,7 @@ The only prerequisite is Java 11. If you don't have Java installed already, [vis
 
 **Download the Eclipse installer, called "Oomph"** -- [For Windows](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-win64.exe) **|** [For OS/X](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-mac64.dmg) **|** [For Linux](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-linux64.tar.gz)
 
-... and start it. Your operating system should find it via search for "Oomph" or "Eclipse installer".
+... and start it.
 
 - The "simple mode" is probably where you start. Go to the advanced mode via the top right corner ![](images/menubtn.png) <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
   - *When asked if you wish to keep the installer in a permanent location, the safest option is to choose "No"*
