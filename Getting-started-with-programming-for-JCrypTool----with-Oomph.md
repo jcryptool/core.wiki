@@ -18,7 +18,7 @@ The only prerequisite is Java 11. If you don't have Java installed already, [vis
 ... and start it.
 
 - The "simple mode" is probably where you start. Go to the advanced mode via the top right corner ![](images/menubtn.png) <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
-  - *When asked if you wish to keep the installer in a permanent location, the safest option is to choose "No"*
+  - *When asked if you wish to keep the installer in a permanent location, click "No"*.
 - [Copy this URL to your clipboard (right click → "Copy link address")](https://raw.githubusercontent.com/jcryptool/core/core-infrastructure/org.jcryptool.core/ide/JCTIDEConfiguration.setup)
 - In the installer, this button should be visible now, top right corner: ![](images/OomphGetUrlBtn.png). Click it. You should see the final configuration page now.
 
