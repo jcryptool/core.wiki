@@ -50,6 +50,11 @@ From here on, you can change code in all the project and see the effect via clic
 
 You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see below).
 
+## Troubleshooting
+
+- With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`.
+- Some times, Eclipse fails to import every last one of the git projects (suspected hiccup because of the ~200 single plugin projects to be imported). *Workaround: go to the "Git repositories" view, right click both repositories, and complete "Import projects..." manually. if there are no projects left to be imported, the dialog will tell you so.*
+
 ## When in doubt...
 
 - You can reach us most of the time in our gitter channel: https://gitter.im/dschadow/jcryptool . This should be the quickest way to get help
