@@ -53,7 +53,9 @@ You will see, JCrypTool is a very big project with many subprojects. Don't hesit
 ## Troubleshooting
 
 - With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`.
-- Some times, Eclipse fails to import every last one of the git projects (suspected hiccup because of the ~200 single plugin projects to be imported). *Workaround: go to the "Git repositories" view, right click both repositories, and complete "Import projects..." manually. if there are no projects left to be imported, the dialog will tell you so.*
+- **Errors when compiling JCrypTool/Clicking the run button**: Sometimes, Eclipse fails to import every last one of the git projects (suspected hiccup because of the ~200 single plugin projects to be imported). This could be the reason for the errors. 
+  - ***Workaround**: go to the "Git repositories" view, right click both repositories, and complete "Import projects..." manually. if there are no projects left to be imported, the dialog will tell you so.*
+
 
 ## When in doubt...
 
