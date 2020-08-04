@@ -56,6 +56,11 @@ You will see, JCrypTool is a very big project with many subprojects. Don't hesit
 - **Errors when compiling JCrypTool/Clicking the run button**: Sometimes, Eclipse fails to import every last one of the git projects (suspected hiccup because of the ~200 single plugin projects to be imported). This could be the reason for the errors. 
   - ***Workaround**: go to the "Git repositories" view, right click both repositories, and complete "Import projects..." manually. if there are no projects left to be imported, the dialog will tell you so.*
 
+## FAQ
+
+- **Q:** How do I start JCrypTool in another language, e.g. in German?
+  - **A:** Next to the green "Run" button, click the downward arrow and select "Run Configurations...". Then, clone the current JCT run configuration and proceed as seen in this screenshot (i.e. put a command line argument `-data de` for German, `en` for English): [German launch configuration screenshot](https://raw.githubusercontent.com/wiki/jcryptool/core/images/german-launch-config.png)
+
 
 ## When in doubt...
 
