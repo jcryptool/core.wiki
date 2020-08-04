@@ -21,18 +21,14 @@ For progress in A -- closing remaining critical issues -- see the milestones htt
 ### Projections
 
 - Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for mid of September 2020.
+- ~The release of version 1.0 is scheduled for April 2020.~
+- ~The release of version 1.0 is scheduled for end of May 2020.~
+- The release of version 1.0 is scheduled for end of September 2020.
 
 ### Documents to be fixed before the release **(F)**
 
 - https://dev.cryptool.org/de/jct/volunteer oder https://dev.cryptool.org/de/jct/documentation/user-presentation
 - https://dev.cryptool.org/de/jct/screenshots
-
-**Release of the product**
-
-- ~The release of version 1.0 is scheduled for April 2020.~
-- ~The release of version 1.0 is scheduled for end of May 2020.~
-- The release of version 1.0 is scheduled for end of September 2020.
-
 
 ## Release Candidate 9 (2019-02-16)
 
