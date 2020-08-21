@@ -15,7 +15,7 @@ Eclipse offers only a basic spell check. Please use your text application in ord
 ## Screenshots
 If you include pictures in the online help please give them a width in %. This avoids ugly horizontal scrollbars in the online help on low-resolution displays. The following code centers images and displays them at 90% of the available width.
 
-```<p align=center><img src="setup2.png" width="90%"></p>```
+```<p align="center"><img src="setup2.png" width="90%"></p>```
 
 You can just paste it into an html document without having to worry about css or anything like that. Of course you have to replace `setup2.png` with the name of your image.
 
