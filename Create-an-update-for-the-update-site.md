@@ -4,12 +4,18 @@ In this tutorial it is shown how to create an update for the update site of the 
 
 ![Update the jcryptool.product file](create_update_images/update_product.PNG)
 
+## 1.2 Update the product version in [pom.xml](https://github.com/jcryptool/core/blob/develop/org.jcryptool.releng/pom.xml) in releng
+```<product.version>1.0.0</product.version>```
+
+https://github.com/jcryptool/core/blob/898123736611086bed0ac8c5b34d09982172c2c2/org.jcryptool.releng/pom.xml#L40
+
 ### 2. Step: Update the pom.xml in the core and crypto repositories
 Both pom.xml files are most likely not listed in the Project Explorer of eclipse. So, you have to manually navigate in your file browser to them. They are located in the git repository directly in the core/pom.xml and crypto/pom.xml directory.
 
 After you have changed them, they will appear in the git staging view in eclipse as unstaged changes, so you can push them later easily via the eclipse built-in git client to your fork.
 
 ![Update the version numbers in core/pom.xml and crypto/pom.xml](create_update_images/update_core_pom.PNG)
+
 
 ### 3. Step: Increase the features version numbers
 You have to update all version numbers of the features. The easiest way to this is to press strg+h (Search) and switch to the rider on the far left “File Search”. There, search for the current feature version. Additionally, specify the file type in which the term should be searched. This is feature.xml. The screenshot shows this for the update from version 1.0.0 to 1.0.1.
