@@ -23,7 +23,8 @@ For progress in A -- closing remaining critical issues -- see the milestones htt
 - Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for mid of September 2020.
 - ~The release of version 1.0 is scheduled for April 2020.~
 - ~The release of version 1.0 is scheduled for end of May 2020.~
-- The release of version 1.0 is scheduled for end of September 2020.
+- ~The release of version 1.0 is scheduled for end of September 2020.~
+- The release of version 1.0 is scheduled for end of November 2020.
 
 ### Documents to be fixed before the release **(F)**
 
