@@ -50,7 +50,9 @@ JCrypTool should now start:
 
 From here on, you can change code in all the project and see the effect via clicking that <img alt="Play" src="https://www.iconsdb.com/icons/preview/green/video-play-xxl.png" width="14px"/> button (or the one in the top bar)! 
 
-You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see below).
+You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see [below](https://github.com/jcryptool/core/wiki/Getting-started-as-a-JCrypTool-Developer#when-in-doubt)).
+
+----------------------------------------------------------------
 
 ## Troubleshooting
 
