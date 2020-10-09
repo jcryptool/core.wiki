@@ -42,6 +42,24 @@ Then proceed ("Next" buttons on the following pages) follow any instructions and
 After the setup has completed, you can test whether JCrypTool can be started directly from the source code!
 In the left Navigation bar, locate the project **"org.jcryptool.product"** and open the file **"jcryptool.product"**. Click the following button: ![](images/launchbtn.png)
 
+JCrypTool should now start:
+
+<center><img src="images/JCTStart.png"/></center>
+
+[(or see this Troubleshooting entry)](https://github.com/jcryptool/core/wiki/Getting-started-as-a-JCrypTool-Developer#the-run-button-does-not-work-directly)
+
+From here on, you can change code in all the project and see the effect via clicking that <img alt="Play" src="https://www.iconsdb.com/icons/preview/green/video-play-xxl.png" width="14px"/> button (or the one in the top bar)! 
+
+You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see below).
+
+## Troubleshooting
+
+### Workspace location
+
+- With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`. An alternative for `eclipse-inst` is `JCT-eclipse`.
+
+### The "Run" button does not work directly
+
 **Maybe the run button needs a bit of starting help:** If there is a warning like this:
 
 ![](images/jctstart_warning.png)
@@ -50,17 +68,6 @@ Then click the **drop-down next to the green start button in the Menu bar**, sel
 
 ![](images/jctstart-features.png)
 
-JCrypTool should now start:
-
-<center><img src="images/JCTStart.png"/></center>
-
-From here on, you can change code in all the project and see the effect via clicking that <img alt="Play" src="https://www.iconsdb.com/icons/preview/green/video-play-xxl.png" width="14px"/> button (or the one in the top bar)! 
-
-You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see below).
-
-## Troubleshooting
-
-- With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`. An alternative for `eclipse-inst` is `JCT-eclipse`.
 
 ## FAQ
 
