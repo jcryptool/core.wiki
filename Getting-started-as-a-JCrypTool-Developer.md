@@ -25,15 +25,7 @@ The only prerequisite is Java 11. If you don't have Java installed already, [vis
 ----------------------- ------------------------------------
 The installer now is almost ready but wants to know where to install things on your computer. In the bottom left corner, check the box labeled "show advanced options".
 
-You may choose 
-- the **"Installation folder name"** (*e.g. JCT-Eclipse*)
-- the **"Root install folder"** (*the location where JCT-Eclipse would be created*).
-- the **"JCT git root directory"**. If it is empty, `C:\Users\<Your-User>\git` is a fine choice. (*where the JCrypTool git repositories are cloned into. If you wish to use existing git clones, choose their containing folders. Their "develop" branches may get checked out in the process.*)
-
-The safest approach would be not to change more
-variables than indicated here, but advanced programmers can experiment with the other options. 
-
-**It not a good idea to change folders to something like `C:\Program Files\<etc>`.** Rather, let everything install itself into your Home directory, e.g. `C:\Users\<Your-User>\...`.
+You may choose some options as to installation location. Pragmatically though, don't change anything, just **try to remember the default locations to be able to find eclipse again on the second time.** For this, look at the "Advanced options" checkbox. In 99% of cases, you don't need to change an option. **It is especially not a good idea to change folders to something like `C:\Program Files\<etc>`.**.
 
 ----------------------------------------------------------------
 
