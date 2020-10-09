@@ -9,27 +9,31 @@ Overview of programs you will use:
 Both programs, Java and Eclipse, need to be installed. Git is integrated in Eclipse and has a graphical interface. 
 
 Don't worry, the whole process is almost fully automated.
-The only prerequisite is Java. If you don't have Java installed already, [visit this page for instructions](https://github.com/jcryptool/core/wiki/Install-the-Java-Software-Development-Kit).
+The only prerequisite is Java 11. If you don't have Java installed already, [visit this page for instructions](https://github.com/jcryptool/core/wiki/Install-the-Java-Software-Development-Kit).
 
 ## Install the Eclipse IDE for JCrypTool via Oomph:
 
 **Download the Eclipse installer, called "Oomph"** -- [For Windows](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-win64.exe) **|** [For OS/X](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-mac64.dmg) **|** [For Linux](http://www.eclipse.org/downloads/download.php?file=/oomph/products/eclipse-inst-linux64.tar.gz)
 
-... and start it. Your operating system should find it via search for "Oomph" or "Eclipse installer".
+... and start it.
 
 - The "simple mode" is probably where you start. Go to the advanced mode via the top right corner ![](images/menubtn.png) <a href="https://raw.githubusercontent.com/wiki/jcryptool/core/images/OomphAdvanced.gif" target="_blank">(or see this GIF)</a>.
-- [Copy this URL to your clipboard (right click → "Copy link address")](https://raw.githubusercontent.com/jcryptool/core/core-infrastructure/org.jcryptool.core/ide/JCTIDEConfiguration.setup)
+  - *When asked if you wish to keep the installer in a permanent location, click "No"*.
+- [Copy this URL to your clipboard (right click → "Copy link address")](https://raw.githubusercontent.com/jcryptool/core/core-infrastructure/org.jcryptool.core/ide/JCTIDEConfiguration.setup). There is no need to paste it anywhere -- the installer will detect it in your clipboard.
 - In the installer, this button should be visible now, top right corner: ![](images/OomphGetUrlBtn.png). Click it. You should see the final configuration page now.
 
 ----------------------- ------------------------------------
-The installer now is almost ready. You may choose 1) the "Installation
-folder name" (e.g. JCT-Eclipse) and the "Root install folder" (the
-location where JCT-Eclipse would be created).
+The installer now is almost ready but wants to know where to install things on your computer. In the bottom left corner, check the box labeled "show advanced options".
 
-The checkbox "Show advanced variables" may be necessary to make some of
-these options visible. The safest approach would be not to change more
-variables than indicated here. It is also not a good idea to change
-folders to something like `C:\Program Files\<etc>`.
+You may choose 
+- the **"Installation folder name"** (*e.g. JCT-Eclipse*)
+- the **"Root install folder"** (*the location where JCT-Eclipse would be created*).
+- the **"JCT git root directory"**. If it is empty, `C:\Users\<Your-User>\git` is a fine choice. (*where the JCrypTool git repositories are cloned into. If you wish to use existing git clones, choose their containing folders. Their "develop" branches may get checked out in the process.*)
+
+The safest approach would be not to change more
+variables than indicated here, but advanced programmers can experiment with the other options. 
+
+**It not a good idea to change folders to something like `C:\Program Files\<etc>`.** Rather, let everything install itself into your Home directory, e.g. `C:\Users\<Your-User>\...`.
 
 ----------------------------------------------------------------
 
@@ -45,6 +49,13 @@ JCrypTool should now start:
 From here on, you can change code in all the project and see the effect via clicking that <img alt="Play" src="https://www.iconsdb.com/icons/preview/green/video-play-xxl.png" width="14px"/> button (or the one in the top bar)! 
 
 You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see below).
+
+## Troubleshooting
+
+- With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`.
+- **Errors when compiling JCrypTool/Clicking the run button**: Sometimes, Eclipse fails to import every last one of the git projects (suspected hiccup because of the ~200 single plugin projects to be imported). This could be the reason for the errors. 
+  - ***Workaround**: go to the "Git repositories" view, right click both repositories, and complete "Import projects..." manually. if there are no projects left to be imported, the dialog will tell you so.*
+
 
 ## When in doubt...
 
