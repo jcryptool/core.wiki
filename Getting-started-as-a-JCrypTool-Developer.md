@@ -46,7 +46,7 @@ In the left Navigation bar, locate the project **"org.jcryptool.product"** and o
 
 ![](images/jctstart_warning.png)
 
-Then click the drop-down next to the green start button, select "Run Configurations...", switch to the Tab "Plugins", select the following drop-down menu entry, and then "Apply" (and "Run"):
+Then click the **drop-down next to the green start button in the Menu bar**, select "Run Configurations...", switch to the Tab "Plugins", select the following drop-down menu entry, and then "Apply" (and "Run"):
 
 ![](images/jctstart-features.png)
 
@@ -60,9 +60,7 @@ You will see, JCrypTool is a very big project with many subprojects. Don't hesit
 
 ## Troubleshooting
 
-- With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`.
-- **Errors when compiling JCrypTool/Clicking the run button**: Sometimes, Eclipse fails to import every last one of the git projects (suspected hiccup because of the ~200 single plugin projects to be imported). This could be the reason for the errors. 
-  - ***Workaround**: go to the "Git repositories" view, right click both repositories, and complete "Import projects..." manually. if there are no projects left to be imported, the dialog will tell you so.*
+- With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`. An alternative for `eclipse-inst` is `JCT-eclipse`.
 
 ## FAQ
 
