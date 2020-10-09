@@ -42,6 +42,14 @@ Then proceed ("Next" buttons on the following pages) follow any instructions and
 After the setup has completed, you can test whether JCrypTool can be started directly from the source code!
 In the left Navigation bar, locate the project **"org.jcryptool.product"** and open the file **"jcryptool.product"**. Click the following button: ![](images/launchbtn.png)
 
+**Maybe the run button needs a bit of starting help:** If there is a warning like this:
+
+![](images/jctstart_warning.png)
+
+Then click the drop-down next to the green start button, select "Run Configurations...", switch to the Tab "Plugins", select the following drop-down menu entry, and then "Apply" (and "Run"):
+
+![](images/jctstart-features.png)
+
 JCrypTool should now start:
 
 <center><img src="images/JCTStart.png"/></center>
