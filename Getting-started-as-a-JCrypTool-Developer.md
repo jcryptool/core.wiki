@@ -58,10 +58,10 @@ You will see, JCrypTool is a very big project with many subprojects. Don't hesit
 
 ### I don't find the IDE when trying to start it up the second time / it looks different
 
-With the default settings, your Eclipse workspace and the git repositories are installed in `<Home-Directory>/JCT-Eclipse`.
+With the default settings, your Eclipse workspace and the git repositories are installed in `<Home-Directory>/JCT-Eclipse`. Verify this or look for a similar location. This depends on what you put into the wizard before.
 
-- Eclipse should be located directly underneath this folder
-- If you are asked for a workspace at startup of Eclipse, try putting `<Home-Directory>/JCT-Eclipse/ws` or `/workspace`.
+- Start eclipse as such: `<Home-Directory>/JCT-Eclipse/eclipse/eclipse` (or similar).
+- If you are asked for a workspace at startup of Eclipse, try putting `<Home-Directory>/JCT-Eclipse/ws` or `/workspace` (or similar).
 
 
 
