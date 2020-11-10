@@ -10,17 +10,34 @@ First stable release 1.0.0.
 
 For progress in A -- closing remaining critical issues -- see the milestones https://github.com/jcryptool/core/milestone/2 and https://github.com/jcryptool/crypto/milestone/2.
 
-- **A)** *Issues lösen*: (Hr. Leischnig + ?). Danach generell keine Änderungen mehr zulassen (d.h. nicht Neues)
-- **B)** Währenddessen: **1)** *Tests minimaler Funktion auf allen Systemen*, **2)** *Weekly Builds monitoring* (Hr. Leischnig)
-- **C)** *Finale Tests* (Alle)
-- **D)** *Signierung und Release v1.0*: (Hr. Groos + Hr. Kopal + Hr. Schadow) -> Wir erhalten signierte Executables
-- **E)** *Deadline komplementärer Infos für Texte auf cryptool.org + Funktionsliste
-- **F)** *Anpassung der Texte auf cryptool.org, github.com* (Hr. Esslinger, Schadow)
-- **G)** *Wikipedia + cryptool.org news* (Esslinger/Schadow)
+## Zeitplan
+
+(+0) KW 46: Deadline Open tasks — letzte Umsetzungen; letzte Tests anfragen, vorbereiten
+
+****
+
+(+1) KW 47: Tests + Fixes, Release-Aufgaben s.u.
+(+2) KW 48: Tests + Fixes, Release-Aufgaben s.u.
+
+**28.11.**: Release
+
+- letzte 2 Wochen
+    - Finale Tests (Alle)
+        - Signierung und Release v1.0/finaltest: (Hr. Groos + Hr. Kopal) -> Wir erhalten signierte Executables
+            - Signieren: Thorben schickt Windows-Version an Kopal -> signiert
+        - JCrypTool build: `mvn clean verify/package <stable-flag>`
+    - Weekly Builds stoppen (@ Thorben)
+    - Deadline komplementärer Infos für Texte auf cryptool.org + Funktionsliste
+        - Userpräsentation
+    - Trackerpflege (ab Datum des endgültigen Release)
+    - Anpassung der Texte auf cryptool.org, Download area, github.com (Hr. Esslinger, Schadow)
+    - Wikipedia + cryptool.org news (Esslinger/Schadow/Winkel/Scherf)
+        - Leischnig: Vorschlag
+
 
 ### Projections
 
-- Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for mid of November 2020.
+- Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for mid of November 2020 (on track: Nov 17 2020).
 - ~The release of version 1.0 is scheduled for April 2020.~
 - ~The release of version 1.0 is scheduled for end of May 2020.~
 - ~The release of version 1.0 is scheduled for end of September 2020.~
