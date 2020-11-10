@@ -12,12 +12,14 @@ For progress in A -- closing remaining critical issues -- see the milestones htt
 
 ## Zeitplan
 
-(+0) KW 46: Deadline Open tasks — letzte Umsetzungen; letzte Tests anfragen, vorbereiten
+- (+0) KW 46: Deadline Open tasks — letzte Umsetzungen; letzte Tests anfragen, vorbereiten
 
 ****
 
-(+1) KW 47: Tests + Fixes, Release-Aufgaben s.u.
-(+2) KW 48: Tests + Fixes, Release-Aufgaben s.u.
+- (+1) KW 47: Tests + Fixes, Release-Aufgaben s.u.
+- (+2) KW 48: Tests + Fixes, Release-Aufgaben s.u.
+
+****
 
 **28.11.**: Release
 
@@ -37,7 +39,7 @@ For progress in A -- closing remaining critical issues -- see the milestones htt
 
 ### Projections
 
-- Finishing **A)** (solving all remaining milestone-1.0 issues) is scheduled for mid of November 2020 (on track: Nov 17 2020).
+- Solving all remaining milestone-1.0 issues is scheduled for mid of November 2020 (on track: Nov 17 2020).
 - ~The release of version 1.0 is scheduled for April 2020.~
 - ~The release of version 1.0 is scheduled for end of May 2020.~
 - ~The release of version 1.0 is scheduled for end of September 2020.~
