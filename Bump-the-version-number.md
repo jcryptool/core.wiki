@@ -1,5 +1,5 @@
 # How to bump the version number
-This tutorial shows how to bump the version number before the release of a new JCT version. An increased version number is necessary for the update site to work. This tutorial shows bumping the version number from 1.0.0 to 1.0.1.
+This tutorial shows how to bump the version number before releasing a new JCT version. An increased version number is necessary for the update site to work. This tutorial shows bumping the version number from 1.0.0 to 1.0.1.
 
 ### 1. Step: Update the product version
 
