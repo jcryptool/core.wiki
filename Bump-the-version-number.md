@@ -29,7 +29,7 @@ Now press the “Replace” button. In the following window you have to enter wh
 
 Now all features are updated. Maybe eclipse will show several error stating there are version conflicts. We will fix this now.
 
-### 4. Step: Update all other pom.xml files
+### 4. Step: Update all other pom.xml's 
 Update all pom.xml files to the new version number. The procedure is very similar to the procedure for updating the features. Search with ctrl + h for "<version> 1.0.0 </ version>" in all pom.xml and press "Replace".
 
 ![Search for the version numbers in all pom.xml's](create_update_images/search_pom.PNG)
