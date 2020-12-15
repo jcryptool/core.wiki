@@ -58,10 +58,19 @@ Now you can adjust the MANIFEST.MF. Therefore, open the plugin.xml the plugin th
 
 ![Fix issues in MANIFEST.MF's](create_update_images/ehep_MANIFEST.PNG)
 
-### 7. Step: Push your changes to your fork and create a Pull Request
+### 7. Step: Update the [.travis.yml](https://github.com/jcryptool/core/blob/develop/.travis.yml)
+The [.travis.yml](https://github.com/jcryptool/core/blob/develop/.travis.yml) is responsible for the continious integration and automatic build of the Weekly Builds. It has to be updated, because there are hard coded version numbers in it. You have to increase the version numbers to the new version number.The following lines of code requiere changes.
+
+https://github.com/jcryptool/core/blob/5e6cb66b3357284cc14874cd2c56dda8b650e1c0/.travis.yml#L19-L27
+
+https://github.com/jcryptool/core/blob/5e6cb66b3357284cc14874cd2c56dda8b650e1c0/.travis.yml#L34-L36
+
+https://github.com/jcryptool/core/blob/5e6cb66b3357284cc14874cd2c56dda8b650e1c0/.travis.yml#L46-L54
+
+### 8. Step: Push your changes
 Push your changes to your fork. This is described here (https://github.com/jcryptool/core/wiki/Git-Basics), if you do not now to do this. Create a Pull Request and wait untill Travis has tried a test build based on your Pull Request. If this has gone through successfully you can merge your changes.
 
-### 8. Step: Copy the repository folder to https://www.cryptool.org/jct/update
+### 9. Step: Copy the repository folder to https://www.cryptool.org/jct/update
 Copy the repository folder that is created during the build by maven to the update site. Now everybody who starts his JCT will get a notification that updates are available, like in the following screenshot.
 
 ![Notification for updates available](create_update_images/updates_available.png)
