@@ -20,6 +20,8 @@ As most of our current developers speak German, please forgive that sometimes wh
 - [ ] Frequency analysis with n-grams: https://github.com/jcryptool/crypto/issues/264
 - [ ] JCT command line console: Provide means to recall the last command, e.g. via arrow-up-key.
 - [ ] classical algorithms provide an "generate key" button next to the resp. text field. see e.g.https://github.com/jcryptool/crypto/issues/247
+- [ ] Analysis/Viterbi: switchable hex/char display/edit controls
+    - There should be a toolbar button which centrally switches, for all fields and table rows in all tabs, the representation of characters, both plain- and ciphertext. In essence, it should be displayable against the alphabet of characters, and of bytes. That would give more power to the notion of "using XOR" mentioned throughout the UI.
 - [ ] The keys of all encryption methods should be storable. *(this was issue crypto/#224, but it's scope ("encryption methods"?) was somewhat lacking in specificity)*
 - [ ] Algorithm-Plugins should be able to process files
 - [ ] implement about page with more info about JCT developers
