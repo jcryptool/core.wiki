@@ -13,7 +13,7 @@ As most of our current developers speak German, please forgive that sometimes wh
 ## Found bugs and discussed improvement ideas
 
 
-- [ ] Re-implement old "RSA" + "ElGamal" plugins
+- [ ] Re-implement old "RSA" + "ElGamal" plugins. Former El-Gamal-Plugin feedback document: https://github.com/jcryptool/crypto/files/4368282/JCT-Feedback-before-Release_BE_v01_ElGamal.pdf
 - [ ] Replace existing n-gram statistics implementations throughout JCT with the one in `org.jcryptool.crypto.classic.model`.
 - [ ] Numbershark: Add a button in the toolbar that reads, checks and executes a series of moves (number choices) from a textfield. Example of a move sequence input: `516::[509,361,437,...,444]`.
 - [ ] JCT command line console: Provide means to recall the last command, e.g. via arrow-up-key.
