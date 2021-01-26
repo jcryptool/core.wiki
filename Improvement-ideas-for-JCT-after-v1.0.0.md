@@ -20,6 +20,7 @@ As most of our current developers speak German, please forgive that sometimes wh
 - [ ] Frequency analysis with n-grams: https://github.com/jcryptool/crypto/issues/264
 - [ ] JCT command line console: Provide means to recall the last command, e.g. via arrow-up-key.
 - [ ] classical algorithms provide an "generate key" button next to the resp. text field. see e.g.https://github.com/jcryptool/crypto/issues/247
+- [ ] The keys of all encryption methods should be storable. *(this was issue crypto/#224, but it's scope ("encryption methods"?) was somewhat lacking in specificity)*
 - [ ] Algorithm-Plugins should be able to process files
 - [ ] implement about page with more info about JCT developers
 - [ ] Operation view: after restart of JCT: only load existing operations on click of button in View
