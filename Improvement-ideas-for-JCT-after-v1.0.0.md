@@ -37,7 +37,7 @@ As most of our current developers speak German, please forgive that sometimes wh
 - [ ] Konsistenz des workspace nach Sprachänderung
 - [ ]  passende Schlüssel in Algorithmen-Perspektive sollten vorgefiltert werden
 - [ ]  Favicon Onlinehilfe (Aber noch keine Idee wo zu fixen)
-- [ ]  Scrollen in Chinesischer Restsatz (?)
+- [x]  Scrollen in Chinesischer Restsatz (@grthor: Wurde als wontfix eingeordnet. Die nicht scrollbaren Bereiche sind ScrolledComposites.)
 - [ ] Mac OS/X: Wenn (wie zB MacVim) eine app als Standard für HTML-Dateien eingetragen ist, so wird die Hilfe nicht im Browser geöffnet.
 - [ ] Fiat-Shamir: "Mehrmals ausführen"-Button bringt einen Dialog mit schlechtem (wrsl. nicht-Grid-) Layout hervor
 - [ ] Alle Visualisierungsplugins vom Resize / 1. Startup untersuchen und fixen
