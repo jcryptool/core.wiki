@@ -4,6 +4,8 @@ This page tracks improvement ideas and problems, questions the JCT team finds du
 - [mailto: simonjena@gmail.com](simonjena@gmail.com)
 - Open one of these as their own issue in our trackers: https://github.com/jcryptool/crypto/issues https://github.com/jcryptool/core/issues — this is also encouraged.
 
+As most of our current developers speak German, please forgive that sometimes whole sentences are in German. We plan to translate this page.
+
 ## Open questions
 
 - Was passiert, wenn Nutzer den entpackten Ordner mit einem vorhandenen mergen? kann fehler geben oder JCT startet nicht...
