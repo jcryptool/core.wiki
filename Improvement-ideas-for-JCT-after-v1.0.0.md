@@ -12,7 +12,10 @@ As most of our current developers speak German, please forgive that sometimes wh
 
 ## Found bugs and discussed improvement ideas
 
+
 - [ ] Re-implement old "RSA" + "ElGamal" plugins
+- [ ] Replace existing n-gram statistics implementations throughout JCT with the one in `org.jcryptool.crypto.classic.model`.
+- [ ] Numbershark: Add a button in the toolbar that reads, checks and executes a series of moves (number choices) from a textfield. Example of a move sequence input: `516::[509,361,437,...,444]`.
 - [ ] implement about page with more info about JCT developers
 - [ ] Operation view: after restart of JCT: only load existing operations on click of button in View
 - [ ] nice2have html page source path anzeigen (kleiner footer)
