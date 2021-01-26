@@ -16,6 +16,7 @@ As most of our current developers speak German, please forgive that sometimes wh
 - [ ] Re-implement old "RSA" + "ElGamal" plugins. Former El-Gamal-Plugin feedback document: https://github.com/jcryptool/crypto/files/4368282/JCT-Feedback-before-Release_BE_v01_ElGamal.pdf
 - [ ] Replace existing n-gram statistics implementations throughout JCT with the one in `org.jcryptool.crypto.classic.model`.
 - [ ] Numbershark: Add a button in the toolbar that reads, checks and executes a series of moves (number choices) from a textfield. Example of a move sequence input: `516::[509,361,437,...,444]`.
+- [ ] Multipartite Key Exchange: Provide ability to set parameters in main GUI (https://github.com/jcryptool/crypto/issues/230)
 - [ ] Frequency analysis with n-grams: https://github.com/jcryptool/crypto/issues/264
 - [ ] JCT command line console: Provide means to recall the last command, e.g. via arrow-up-key.
 - [ ] classical algorithms provide an "generate key" button next to the resp. text field. see e.g.https://github.com/jcryptool/crypto/issues/247
