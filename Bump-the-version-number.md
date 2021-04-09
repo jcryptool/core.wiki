@@ -5,7 +5,7 @@ This tutorial shows how to bump the version number before releasing a new JCT ve
 
 ![Update the jcryptool.product file](create_update_images/update_product.PNG)
 
-## 1.2 Update the product version in [pom.xml](https://github.com/jcryptool/core/blob/develop/org.jcryptool.releng/pom.xml) in releng
+### 1.2 Update the product version in [pom.xml](https://github.com/jcryptool/core/blob/develop/org.jcryptool.releng/pom.xml) in releng
 ```<product.version>1.0.0</product.version>```
 
 https://github.com/jcryptool/core/blob/898123736611086bed0ac8c5b34d09982172c2c2/org.jcryptool.releng/pom.xml#L40
