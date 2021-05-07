@@ -6,7 +6,7 @@ In order to use the EPL correctly, you have to integrate an EPL hint in all your
 
     // -----BEGIN DISCLAIMER-----
      **************************************************************************************************
-     * Copyright (c) 2014 JCrypTool Team and Contributors
+     * Copyright (c) 2014, 2021 JCrypTool Team and Contributors
      *
      * All rights reserved. This program and the accompanying materials are made available under the
      * terms of the Eclipse Public License v1.0 which accompanies this distribution, and is available at    
