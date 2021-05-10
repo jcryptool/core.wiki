@@ -25,7 +25,15 @@ The only prerequisite is Java 11. If you don't have Java installed already, [vis
 ----------------------- ------------------------------------
 The installer now is almost ready but wants to know where to install things on your computer. In the bottom left corner, check the box labeled "show advanced options".
 
-You may choose some options as to installation location. Pragmatically though, don't change anything, just **try to remember the default locations to be able to find eclipse again on the second time.** For this, look at the "Advanced options" checkbox. In 99% of cases, you don't need to change an option. **It is especially not a good idea to change folders to something like `C:\Program Files\<etc>`.**.
+You may choose 
+- the **"Installation folder name"** (*e.g. JCT-Eclipse*)
+- the **"Root install folder"** (*the location where JCT-Eclipse would be created*).
+- the **"JCT git root directory"**. If it is empty, `C:\Users\<Your-User>\git` is a fine choice. (*where the JCrypTool git repositories are cloned into. If you wish to use existing git clones, choose their containing folders. Their "develop" branches may get checked out in the process.*)
+
+The safest approach would be not to change more
+variables than indicated here, but advanced programmers can experiment with the other options. 
+
+**It not a good idea to change folders to something like `C:\Program Files\<etc>`.** Rather, let everything install itself into your Home directory, e.g. `C:\Users\<Your-User>\...`.
 
 ----------------------------------------------------------------
 
@@ -38,40 +46,15 @@ JCrypTool should now start:
 
 <center><img src="images/JCTStart.png"/></center>
 
-[(or see this Troubleshooting entry)](https://github.com/jcryptool/core/wiki/Getting-started-as-a-JCrypTool-Developer#the-run-button-does-not-work-directly)
-
 From here on, you can change code in all the project and see the effect via clicking that <img alt="Play" src="https://www.iconsdb.com/icons/preview/green/video-play-xxl.png" width="14px"/> button (or the one in the top bar)! 
 
-You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see [below](https://github.com/jcryptool/core/wiki/Getting-started-as-a-JCrypTool-Developer#when-in-doubt)).
-
-----------------------------------------------------------------
+You will see, JCrypTool is a very big project with many subprojects. Don't hesitate to ask for help in our gitter channel (basically a chatroom; see below).
 
 ## Troubleshooting
 
-### I don't find the IDE when trying to start it up the second time / it looks different
-
-With the default settings, your Eclipse workspace and the git repositories are installed in `<Home-Directory>/JCT-Eclipse`. Verify this or look for a similar location. This depends on what you put into the wizard before.
-
-- Start eclipse as such: `<Home-Directory>/JCT-Eclipse/eclipse/eclipse` (or similar).
-- If you are asked for a workspace at startup of Eclipse, try putting `<Home-Directory>/JCT-Eclipse/ws` or `/workspace` (or similar).
-
-
-
-### The "Run" button does not work directly
-
-**Maybe the run button needs a bit of starting help:** If there is a warning like this:
-
-![](images/jctstart_warning.png)
-
-Then click the **drop-down next to the green start button in the Menu bar**, select "Run Configurations...", switch to the Tab "Plugins", select the following drop-down menu entry, and then "Apply" (and "Run"):
-
-![](images/jctstart-features.png)
-
-
-## FAQ
-
-- **Q:** How do I start JCrypTool in another language, e.g. in German?
-  - **A:** Next to the green "Run" button, click the downward arrow and select "Run Configurations...". Then, clone the current JCT run configuration and proceed as seen in this screenshot (i.e. put a command line argument `-data de` for German, `en` for English): [German launch configuration screenshot](https://raw.githubusercontent.com/wiki/jcryptool/core/images/german-launch-config.png)
+- With the default settings, your Eclipse workspace and the git repositories are installed in `~/eclipse-inst/{git,ws}`. Under Windows, that would be `C:\Users\<Your User>\eclipse-inst\{git,ws}`.
+- **Errors when compiling JCrypTool/Clicking the run button**: Sometimes, Eclipse fails to import every last one of the git projects (suspected hiccup because of the ~200 single plugin projects to be imported). This could be the reason for the errors. 
+  - ***Workaround**: go to the "Git repositories" view, right click both repositories, and complete "Import projects..." manually. if there are no projects left to be imported, the dialog will tell you so.*
 
 
 ## When in doubt...
