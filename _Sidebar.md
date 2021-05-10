@@ -14,4 +14,3 @@
 
 **Releases**
 * [[Release Plan|Release-Plan]]
-* [[Release Information|Release-Information]]

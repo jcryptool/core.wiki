@@ -10,7 +10,7 @@ This wiki is intended for plug-in developers. Basic information for end-users on
 Interested in developing a plug-in for JCrypTool and in becoming part of the growing JCrypTool community? Have a look at our [[Project Ideas|project-Ideas]] page to see what's already going on and where we are looking for help.
 
 ## Release Overview
-Our [[Release Plan|Release-Plan]] shows an overview, the [[Release Information|Release-Information]] shows details about each JCrypTool release.
+Our [[Release Plan|Release-Plan]] shows details about each JCrypTool release.
 
 ## Developers
 JCrypTool developers should have a look at the following pages in our [[Documentation|Documentation]] section before developing their first plug-in.
